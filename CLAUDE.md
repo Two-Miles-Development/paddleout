@@ -12,6 +12,9 @@ non-technical, and show him what changed in plain words.
   are edits to this file only.
 - `index.html` — layout, styles and code. Change only when the request is about
   design, layout or behavior.
+- Cheer button (top of `index.html`, `#cheer`): shows "God bless you!" and counts one cheer per
+  browser per day. The shared total is kept by `netlify/functions/cheer.mjs` (`/api/cheer`) in
+  Netlify Blobs; deploy previews use a separate test total. `package.json` exists only for this.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions

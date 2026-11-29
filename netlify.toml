@@ -4,6 +4,11 @@
 [build]
   publish = "."
 
+# Server code for the cheer counter (see netlify/functions/cheer.mjs)
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -26,6 +31,18 @@
 
 [[redirects]]
   from = "/README.md"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
   to = "/404"
   status = 404
   force = true
