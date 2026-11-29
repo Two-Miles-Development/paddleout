@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paddleout | コアメンバー募集</title>
+<meta name="description" content="信じる軸をもって、楽しく、アクティブに。クリスチャン同士がつながり、その輪を広げていく集まり「Paddleout」を一緒に立ち上げてくださるコアメンバーを募集しています。">
+<!-- Sample page: remove the next line when the page is ready to be found by search engines -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-70%20-70%20140%20140%22%3E%3Ccircle%20r%3D%2262%22%20fill%3D%22%23ff5b2e%22/%3E%3Cg%20transform%3D%22rotate%28-38%29%22%3E%3Cpath%20d%3D%22M0%20-52%20C14%20-31%2015%2010%2010%2040%20Q0%2048%20-10%2040%20C-15%2010%20-14%20-31%200%20-52Z%22%20fill%3D%22%23141210%22/%3E%3Cpath%20d%3D%22M0%20-44%20V38%22%20stroke%3D%22%23ff5b2e%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cpath%20d%3D%22M-50%2026%20Q-37.5%2012%20-25%2026%20T0%2026%20T25%2026%20T50%2026%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10303c;--sea:#0b7fa3;--deep:#075f7a;--navy:#0a4357;--sky:#eaf6fa;--sky2:#cfeaf3;--sun:#ffd23f;--mute:#4f6770}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;line-height:1.9;-webkit-text-size-adjust:100%}
+html[lang="ja"] .en,html[lang="en"] .ja{display:none!important}
+.a{font-family:Anton,"Zen Kaku Gothic New",sans-serif;font-weight:400;text-transform:uppercase;line-height:.9;letter-spacing:.005em}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto}
+section{padding:13vh 5vw}
+.k{font-family:Anton,"Zen Kaku Gothic New",sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--sea);font-size:.95rem;margin:0 0 14px}
+h2.a{font-size:clamp(3rem,9vw,6.6rem);margin:0 0 26px;color:var(--navy)}
+h2.a span{display:block}
+h2.a .l{color:transparent;-webkit-text-stroke:2px var(--navy)}
+.sea{background:var(--sea);color:#fff}
+.sea .k,.deep .k{color:var(--sun)}
+.sea h2.a,.deep h2.a{color:#fff}
+.sea h2.a .l,.deep h2.a .l{-webkit-text-stroke-color:#fff}
+.deep{background:var(--deep);color:#fff}
+.skyb{background:var(--sky)}
+.lead2{max-width:40em;font-size:1.08rem;margin:0 0 1em}
+
+/* top bar */
+.top{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;color:#fff}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.brand .mk{width:40px;height:40px;background:#fff;border-radius:50%;padding:3px}
+.brand .a{font-size:1.7rem;text-shadow:0 1px 10px rgba(0,0,0,.25)}
+.lang{display:inline-flex;gap:6px}
+.lang button{font:inherit;font-weight:900;font-size:.85rem;padding:7px 14px;border-radius:99px;border:2px solid #fff;background:rgba(7,95,122,.25);color:#fff;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:120px 5vw 7vh;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:saturate(1.1) brightness(1.06)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,127,163,.3) 0%,rgba(11,127,163,.08) 38%,rgba(7,95,122,.86) 100%)}
+.hero>div{position:relative;z-index:1;width:100%;max-width:1100px;margin:0 auto}
+.badge{display:inline-block;background:var(--sun);color:var(--navy);font-weight:900;font-size:.9rem;letter-spacing:.06em;padding:6px 16px;border-radius:99px;margin:0 0 18px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(4.2rem,15vw,12rem);margin:0 0 3vh}
+.hero h1 span{display:block}
+.hero h1 .l{color:transparent;-webkit-text-stroke:2px #fff}
+.hero .lead{max-width:40em;font-weight:700;font-size:1.12rem;margin:0 0 26px;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.btn{display:inline-block;background:var(--sun);color:var(--navy);font-weight:900;padding:14px 30px;border-radius:99px;text-decoration:none;border:0;font-family:inherit;font-size:1rem;cursor:pointer}
+.btn:hover{background:#fff}
+
+/* start rule */
+.rule{display:flex;align-items:center;gap:16px;margin:0 0 26px}
+.rule b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(3.6rem,8vw,5rem);line-height:1;color:var(--sun);text-shadow:0 2px 14px rgba(0,0,0,.25)}
+.rule p{margin:0;font-weight:900;font-size:1.05rem;line-height:1.5;text-shadow:0 1px 12px rgba(0,0,0,.4)}
+
+/* story */
+.story .txt{max-width:40em;font-size:1.05rem}
+.story .txt p{margin:0 0 1.2em}
+.story .sig{font-weight:900;color:var(--sea);margin:0}
+blockquote{margin:5vh 0 0;padding:22px 28px;border-left:6px solid var(--sun);background:var(--sky);border-radius:0 14px 14px 0;max-width:40em}
+blockquote p{margin:0;font-weight:900;font-size:1.15rem;line-height:1.7;color:var(--navy)}
+blockquote cite{display:block;margin-top:6px;font-style:normal;font-weight:700;color:var(--mute);font-size:.92rem}
+
+/* ripple diagram */
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;margin-top:3vh}
+.dia{position:relative;width:100%;max-width:500px;margin:0 auto;padding:7%}
+.ring{position:relative;border-radius:50%;aspect-ratio:1;display:flex;align-items:center;justify-content:center;margin:auto}
+.ring>.rl{position:absolute;top:3.2%;left:0;right:0;text-align:center;font-weight:900;font-size:clamp(.72rem,1.6vw,.95rem);line-height:1.25;padding:0 18%}
+.r4{width:100%;background:var(--sky2);color:var(--navy);z-index:1}
+.r3{width:74%;background:var(--sea);color:#fff}
+.r2{width:64%;background:var(--navy);color:#fff}
+.r2>.rl{top:5%;padding:0 4%;white-space:nowrap}
+.r1{width:52%;background:var(--sun);color:var(--navy);flex-direction:column;box-shadow:0 0 0 5px rgba(255,210,63,.4),0 0 18px 4px rgba(255,210,63,.45)}
+.r1 svg{width:28%;height:auto}
+.r1 b{font-size:clamp(.95rem,2.2vw,1.25rem);line-height:1.2;margin-top:4px}
+.ring .no{display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:#fff;color:var(--navy);font-family:Anton,sans-serif;font-weight:400;font-size:.95em;margin-right:5px;vertical-align:middle}
+.r4>.rl .no{background:var(--navy);color:#fff}
+.r1 .no{background:var(--navy);color:#fff;margin:0 0 4px}
+.wave{position:absolute;inset:7%;border-radius:50%;border:3px solid var(--sea);opacity:0;animation:wave 4.5s ease-out infinite;z-index:0}
+.wave.w2{animation-delay:1.5s}.wave.w3{animation-delay:3s}
+@keyframes wave{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.15);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wave{animation:none;opacity:.25;transform:scale(1.07)}}
+.out{text-align:center;font-weight:900;color:var(--sea);margin:14px 0 0;font-size:.95rem}
+.rsteps{list-style:none;margin:0;padding:0}
+.rsteps li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(11,127,163,.2)}
+.rsteps li:last-child{border-bottom:0}
+.rsteps .n{width:36px;height:36px;border-radius:50%;font-family:Anton,sans-serif;display:grid;place-items:center;font-size:1.05rem;margin-top:2px}
+.rsteps b{display:block;font-size:1.12rem;line-height:1.5;color:var(--navy)}
+.rsteps span.d{display:block;color:var(--mute);font-size:.97rem;line-height:1.75;margin-top:2px}
+.rnote{margin:5vh auto 0;font-weight:900;font-size:1.15rem;text-align:center;color:var(--navy);max-width:34em}
+@media (max-width:820px){.rgrid{grid-template-columns:1fr}.dia{max-width:440px}}
+
+/* plan it */
+.dos{list-style:none;padding:0;margin:4vh 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.dos li{background:rgba(255,255,255,.12);border-radius:16px;padding:18px 20px;font-weight:700;display:flex;align-items:flex-start;gap:12px;line-height:1.7}
+.dos li i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:.95rem}
+.dos li.y i{background:var(--sun);color:var(--navy)}
+.dos li.n{background:rgba(0,0,0,.12)}
+.dos li.n i{background:rgba(255,255,255,.85);color:var(--sea)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:3vh 0 0;padding:0;list-style:none}
+.chips li{border:2px solid #fff;border-radius:99px;padding:9px 18px;font-weight:900}
+.chips li:nth-child(3n+1){border-color:var(--sun);color:var(--sun)}
+.h3{font-size:1.3rem;font-weight:900;margin:6vh 0 0}
+.grow{margin:5vh 0 0;background:#fff;color:var(--navy);border-radius:20px;padding:24px 28px;max-width:44em;box-shadow:10px 10px 0 var(--sun)}
+.grow b{display:block;font-size:1.15rem;margin-bottom:6px}
+.grow p{margin:0}
+
+/* roles */
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:4vh}
+.role{border-radius:22px;padding:30px 28px;background:#fff;border:3px solid var(--sea);position:relative}
+.role.core{background:var(--navy);color:#fff;border-color:var(--navy)}
+.role .tag{display:inline-block;font-weight:900;font-size:.82rem;padding:4px 12px;border-radius:99px;background:var(--sky);color:var(--sea);margin:0 0 12px}
+.role.core .tag{background:var(--sun);color:var(--navy)}
+.role h3{font-family:Anton,sans-serif;font-weight:400;font-size:2.3rem;line-height:1;margin:0 0 4px;letter-spacing:.01em;color:var(--navy)}
+.role.core h3{color:#fff}
+.role .sub{font-weight:900;margin:0 0 14px;font-size:1.05rem;color:var(--sea)}
+.role.core .sub{color:var(--sun)}
+.role ul{margin:0;padding-left:1.2em}
+.role li{margin:4px 0}
+.role .big{position:absolute;top:22px;right:24px;font-family:Anton,sans-serif;font-size:3.6rem;line-height:1;color:var(--sun)}
+.role .big small{font-size:.4em;margin-left:2px}
+.role .big .pre{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:.8rem;text-align:right;margin:0 0 2px}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:5vh 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.steps li{background:#fff;border-radius:18px;padding:26px 24px;position:relative}
+.steps li.now{background:var(--sea);color:#fff}
+.steps .sn{font-family:Anton,sans-serif;letter-spacing:.12em;color:var(--sea);font-size:1rem}
+.steps li.now .sn{color:var(--sun)}
+.steps h3{font-size:1.3rem;font-weight:900;margin:6px 0 8px;line-height:1.4}
+.steps p{margin:0;opacity:.92}
+.steps .here{position:absolute;top:-12px;right:18px;background:var(--sun);color:var(--navy);font-weight:900;font-size:.8rem;padding:4px 12px;border-radius:99px;transform:rotate(3deg)}
+
+/* who */
+.who ul{list-style:none;padding:0;margin:4vh 0 0;max-width:40em}
+.who li{padding:14px 0 14px 38px;border-bottom:1px solid rgba(11,127,163,.22);position:relative;font-weight:700}
+.who li::before{content:"";position:absolute;left:4px;top:23px;width:18px;height:10px;border-left:4px solid var(--sea);border-bottom:4px solid var(--sea);transform:rotate(-45deg)}
+.who .side{margin:4vh 0 0;max-width:40em;background:var(--sky);border-radius:14px;padding:20px 24px}
+
+/* faq */
+.faq details{border-top:2px solid rgba(255,255,255,.3);padding:18px 0}
+.faq details:last-child{border-bottom:2px solid rgba(255,255,255,.3)}
+.faq summary{font-weight:900;font-size:1.1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--sun);font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:12px 0 0;opacity:.95;max-width:42em}
+
+/* form */
+.card{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,4vw,44px);max-width:720px;box-shadow:14px 14px 0 var(--sun)}
+.card label,.card legend{display:block;font-weight:900;margin:18px 0 6px}
+.card label:first-of-type{margin-top:0}
+.card .opt{font-weight:700;color:var(--mute);font-size:.85rem;margin-left:6px}
+.card input[type=text],.card input[type=email],.card textarea{width:100%;font:inherit;padding:12px 14px;border:2px solid #9cc4d1;border-radius:12px;background:#fff;color:var(--ink)}
+.card input:focus,.card textarea:focus{border-color:var(--sea);outline:none;box-shadow:0 0 0 3px rgba(11,127,163,.2)}
+.card textarea{min-height:110px;resize:vertical}
+.card fieldset{border:0;padding:0;margin:0}
+.card .radio{display:flex;align-items:flex-start;gap:10px;font-weight:700;margin:8px 0;cursor:pointer}
+.card .radio input{margin-top:7px;accent-color:var(--sea);width:18px;height:18px;flex:none}
+.card .radio small{display:block;font-weight:400;color:var(--mute);font-size:.85rem;line-height:1.5}
+.card .btn{margin-top:24px;font-size:1.05rem;padding:15px 34px;background:var(--sea);color:#fff}
+.card .btn:hover{background:var(--navy)}
+.card .btn[disabled]{opacity:.6;cursor:wait}
+.card .small{font-size:.85rem;color:var(--mute);margin:14px 0 0}
+.err{color:#b3261e;font-weight:900;margin:14px 0 0}
+.done{text-align:center;padding:20px 0}
+.done b{display:block;font-family:Anton,sans-serif;font-size:3rem;line-height:1;margin-bottom:12px;color:var(--sea)}
+.hp{position:absolute;left:-9999px}
+
+/* footer */
+footer{background:var(--navy);color:#fff;padding:8vh 5vw;text-align:center}
+footer p{margin:0 0 14px}
+footer .share{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 26px}
+footer .share button,footer .share a{font:inherit;font-weight:900;border:2px solid #fff;color:#fff;background:transparent;border-radius:99px;padding:10px 20px;cursor:pointer;text-decoration:none}
+footer .share button:hover,footer .share a:hover{background:#fff;color:var(--navy)}
+footer .home{color:var(--sun);font-weight:900;text-decoration:none}
+@media (max-width:600px){.hero .lead br{display:none}.brand .a{font-size:1.35rem}.brand .mk{width:34px;height:34px}.lang button{padding:6px 11px;font-size:.8rem}section{padding:10vh 6vw}.role .big{font-size:2.8rem}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<a class="brand" href="/" aria-label="Paddleout"><svg class="mk" viewBox="-70 -70 140 140" aria-hidden="true"><circle r="62" fill="#ff5b2e"/><g transform="rotate(-38)"><path d="M0 -52 C14 -31 15 10 10 40 Q0 48 -10 40 C-15 10 -14 -31 0 -52Z" fill="#141210"/><path d="M0 -44 V38" stroke="#ff5b2e" stroke-width="2.5"/></g><path d="M-50 26 Q-37.5 12 -25 26 T0 26 T25 26 T50 26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg><span class="a">Paddleout</span></a>
+<span class="lang" role="group" aria-label="Language"><button type="button" data-lang="ja" aria-pressed="true" lang="ja">日本語</button><button type="button" data-lang="en" aria-pressed="false" lang="en">English</button></span>
+</header>
+
+<div class="hero">
+<img src="img/qa.jpg" alt="Friends playing guitar on the beach">
+<div>
+<p class="badge"><span class="ja">コアメンバー募集中</span><span class="en">Looking for core members</span></p>
+<h1 class="a"><span>Paddleout</span><span class="l">Together.</span></h1>
+<p class="lead"><span class="ja">信じる軸をもって、楽しく、アクティブに。<br>クリスチャン同士がつながり、その輪を広げていく集まりを、立ち上げたいと思っています。<br>住んでいる国ごとに、一緒に会をつくってくださるコアメンバーを募集しています。ぜひ、力を貸してください。</span><span class="en">Anchored in faith. Living with joy and energy.<br>We’d love to start a circle where Christians connect and let that circle grow.<br>We’re looking for core members in each country to build it with us. We’d be so grateful for your help.</span></p>
+<div class="rule"><b>5</b><p><span class="ja">住んでいる国ごとに、<br>5名そろったら、その国でスタート！</span><span class="en">In each country,<br>we start once 5 people are in!</span></p></div>
+<a class="btn" href="#join"><span class="ja">コアメンバーに応募する ↓</span><span class="en">Apply to be a core member ↓</span></a>
+</div>
+</div>
+
+<section class="story">
+<div class="wrap">
+<p class="k"><span class="ja">はじまりのストーリー</span><span class="en">How it started</span></p>
+<h2 class="a"><span>It began with</span><span class="l">one person.</span></h2>
+<div class="txt">
+<p class="ja">わたしがこの集まりを立ち上げたいと思ったきっかけは、あるスタッフの一言でした。</p>
+<p class="en">The idea for this circle began with something one of my staff said.</p>
+<p class="ja">そのスタッフはクリスチャンではなく、聖書のこともまったく知りません。それでも、このサイトを運営している、クリスチャンのわたしの言葉や行動、その在り方から、大きな影響を受けてきたと言ってくれたのです。</p>
+<p class="en">That staff member isn’t a Christian and knows nothing about the Bible. Even so, they told me they’ve been deeply influenced by my words, actions and way of life. I’m the Christian who runs this site.</p>
+<p class="ja">一人のクリスチャンの在り方が、まわりの人の心を動かす。それなら、そんなクリスチャンたちがつながり、楽しく、生き生きと動いたら、その輪はもっと大きく広がっていくのではないか。そう考えました。</p>
+<p class="en">One Christian’s way of living can move the hearts of the people around them. So what if Christians like that connected and got moving, joyfully and full of life? I believe the circle could grow much wider.</p>
+<p class="sig"><span class="ja">— Paddleout 運営者</span><span class="en">— The founder of Paddleout</span></p>
+</div>
+<blockquote><p class="ja">このように、あなたがたの光を人々の前で輝かせなさい。</p><p class="en">In the same way, let your light shine before others.</p><cite><span class="ja">— マタイの福音書 5章16節</span><span class="en">— Matthew 5:16</span></cite></blockquote>
+</div>
+</section>
+
+<section class="skyb">
+<div class="wrap">
+<p class="k"><span class="ja">広がっていく輪</span><span class="en">The ripple</span></p>
+<h2 class="a"><span>Make</span><span class="l">waves.</span></h2>
+<div class="rgrid">
+<div>
+<div class="dia" role="img" aria-label="神様を中心に、クリスチャン、つながる仲間、共感する人たちへと輪が広がっていく図 / A circle spreading out from God, to Christians, to friends connecting, to people who relate">
+<span class="wave"></span><span class="wave w2"></span><span class="wave w3"></span>
+<div class="ring r4"><span class="rl"><span class="no">4</span><span class="ja">共感・理解する人たち</span><span class="en">People who relate</span></span>
+<div class="ring r3"><span class="rl"><span class="no">3</span><span class="ja">つながる仲間</span><span class="en">Friends connecting</span></span>
+<div class="ring r2"><span class="rl"><span class="no">2</span><span class="ja">クリスチャン</span><span class="en">Christians</span></span>
+<div class="ring r1"><span class="no">1</span><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 2v28M3 10h18" stroke="#0a4357" stroke-width="4" stroke-linecap="round" fill="none"/></svg><b><span class="ja">神様</span><span class="en">God</span></b></div>
+</div></div></div>
+</div>
+<p class="out"><span class="ja">⑤ そして、輪が広がっていく</span><span class="en">⑤ And the circle keeps growing</span></p>
+</div>
+<ol class="rsteps">
+<li><span class="n" style="background:var(--sun);color:var(--navy)">1</span><div><b><span class="ja">中心に、神様がいる</span><span class="en">God is at the center</span></b><span class="d"><span class="ja">すべてのはじまりは、神様とそのご加護です。</span><span class="en">Everything begins with God and His care.</span></span></div></li>
+<li><span class="n" style="background:var(--navy);color:#fff">2</span><div><b><span class="ja">信じるクリスチャン</span><span class="en">Christians who believe</span></b><span class="d"><span class="ja">神様のご加護を信じて生きる、一人ひとりのクリスチャン。</span><span class="en">Each Christian, living with trust in God’s care.</span></span></div></li>
+<li><span class="n" style="background:var(--sea);color:#fff">3</span><div><b><span class="ja">つながる仲間</span><span class="en">Friends who connect</span></b><span class="d"><span class="ja">クリスチャン同士がつながり、イベントを企画する試行錯誤を一緒に重ねるなかで、つながりが深まっていく。楽しく、軸をもって、生き生きと。</span><span class="en">Christians connect, and as we work through the trial and error of planning events together, our bond grows deeper. Joyful, anchored and full of life.</span></span></div></li>
+<li><span class="n" style="background:var(--sky2);color:var(--navy)">4</span><div><b><span class="ja">共感・理解する人たち</span><span class="en">People who relate and understand</span></b><span class="d"><span class="ja">その姿にふれたノンクリスチャンの人たちが、共感したり、クリスチャンへの理解を深めたりする。</span><span class="en">People who aren’t Christians see it, relate to it, and come to understand Christians a little more.</span></span></div></li>
+<li><span class="n" style="background:#fff;color:var(--sea);border:3px solid var(--sea)">5</span><div><b><span class="ja">輪が広がっていく</span><span class="en">The circle keeps growing</span></b><span class="d"><span class="ja">そして、その輪がどんどん大きくなっていく。</span><span class="en">And the circle grows wider and wider.</span></span></div></li>
+</ol>
+</div>
+<p class="rnote"><span class="ja">クリスチャンになるかどうかは、関係ありません。<br>信じること、軸をもつことの良さが、自然に伝わっていけばいいと思っています。</span><span class="en">Whether anyone becomes a Christian isn’t the point.<br>We simply hope the value of faith and of having an anchor comes through naturally.</span></p>
+</div>
+</section>
+
+<section class="sea">
+<div class="wrap">
+<p class="k"><span class="ja">企画して、実行する会</span><span class="en">A circle that makes things happen</span></p>
+<h2 class="a"><span>Plan it.</span><span class="l">Do it.</span></h2>
+<p class="lead2"><span class="ja">この会は、何かを学ぶための会ではなく、楽しいことを企画し、実行するための会にしたいと考えています。</span><span class="en">We don’t want this to be a circle for studying. We want it to be a circle for planning great things and making them happen.</span></p>
+<ul class="dos">
+<li class="y"><i>✓</i><span><span class="ja">みんなが楽しめるイベントを企画・実行する</span><span class="en">Plan and run events everyone can enjoy</span></span></li>
+<li class="y"><i>✓</i><span><span class="ja">フォーラムなどを開き、牧師さんやゲストを招いて、お話を聞いたり学んだりする</span><span class="en">Host forums and invite pastors and guests to share and teach</span></span></li>
+<li class="n"><i>×</i><span><span class="ja">定期的な勉強会やセミナーをする会ではありません</span><span class="en">It isn’t a regular study group or seminar series</span></span></li>
+<li class="n"><i>×</i><span><span class="ja">説教や、勧誘・布教はしません</span><span class="en">No preaching, recruiting or evangelizing</span></span></li>
+</ul>
+<div class="grow"><b><span class="ja">試行錯誤を、一緒に。</span><span class="en">Trial and error, together.</span></b><p><span class="ja">アイデアを出し合い、うまくいかないことも含めて、試行錯誤を一緒に重ねていく。その過程を分かち合うなかで、仲間とのつながりは、きっと深まっていくと思っています。</span><span class="en">Sharing ideas, and working through the trial and error together, including what doesn’t go well. We believe that sharing this process is what will deepen our bond.</span></p></div>
+<p class="h3"><span class="ja">たとえば、こんなイベント</span><span class="en">Event ideas</span></p>
+<ul class="chips">
+<li><span class="ja">フォーラム（牧師さん・ゲストを招いて）</span><span class="en">Forums with pastors &amp; guests</span></li>
+<li><span class="ja">ビーチBBQ</span><span class="en">Beach BBQ</span></li>
+<li><span class="ja">サーフィン・SUP体験</span><span class="en">Surfing &amp; SUP</span></li>
+<li><span class="ja">ビーチクリーン</span><span class="en">Beach cleanups</span></li>
+<li><span class="ja">ハイキング</span><span class="en">Hiking</span></li>
+<li><span class="ja">ボランティア</span><span class="en">Volunteering</span></li>
+<li><span class="ja">カフェ・ブランチ会</span><span class="en">Café &amp; brunch meetups</span></li>
+<li><span class="ja">季節のパーティー</span><span class="en">Seasonal parties</span></li>
+</ul>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="k"><span class="ja">2つの関わり方</span><span class="en">Two ways to be part of it</span></p>
+<h2 class="a"><span>Core</span><span class="l">&amp; supporters.</span></h2>
+<div class="roles">
+<div class="role core"><span class="big"><small class="pre"><span class="ja">各国</span><span class="en">per country</span></small>5<small><span class="ja">名</span><span class="en">people</span></small></span><p class="tag"><span class="ja">いま募集中</span><span class="en">Recruiting now</span></p><h3>CORE MEMBERS</h3><p class="sub"><span class="ja">コアメンバー</span><span class="en">The founding core</span></p>
+<ul>
+<li><span class="ja">一緒に会を立ち上げ、イベントを企画・実行していく中心メンバー</span><span class="en">The heart of the circle: you’ll launch it with us and plan and run events together</span></li>
+<li><span class="ja">自分から考え、自分から動ける方</span><span class="en">People who think for themselves and take the initiative</span></li>
+<li><span class="ja">住んでいる国ごとに募集し、5名そろった国から活動をスタートします</span><span class="en">We recruit in each country, and start wherever 5 people have joined</span></li>
+<li><span class="ja">会の運営や企画に、継続して関わっていただけるようお願いしたいと考えています</span><span class="en">We’d like to ask for an ongoing commitment to running the circle and its events</span></li>
+</ul></div>
+<div class="role"><p class="tag"><span class="ja">発足後に募集</span><span class="en">After launch</span></p><h3>SUPPORTERS</h3><p class="sub"><span class="ja">サポーター・協力者</span><span class="en">Supporters and helpers</span></p>
+<ul>
+<li><span class="ja">会がスタートしたら、イベントへの参加や応援、協力をしてくださる方を募集します</span><span class="en">Once we’ve launched, we’ll welcome people who join events, cheer us on, or lend a hand</span></li>
+<li><span class="ja">関わり方はライトで大丈夫です。来られるときに、できる範囲で</span><span class="en">A light touch is perfectly fine. Come when you can, help as you’re able</span></li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<section class="skyb">
+<div class="wrap">
+<p class="k"><span class="ja">発足までの流れ</span><span class="en">How we’ll get started</span></p>
+<h2 class="a"><span>Paddle</span><span class="l">out.</span></h2>
+<ol class="steps">
+<li class="now"><span class="here"><span class="ja">いまここ</span><span class="en">We’re here</span></span><span class="sn">STEP 1</span><h3><span class="ja">コアメンバーを募集</span><span class="en">Gather the core</span></h3><p><span class="ja">住んでいる国ごとに、一緒に会をつくってくださるコアメンバーを募集しています。</span><span class="en">In each country, we’re looking for core members to build the circle with us.</span></p></li>
+<li><span class="sn">STEP 2</span><h3><span class="ja">キックオフ</span><span class="en">Kickoff</span></h3><p><span class="ja">その国で5名そろったら、顔合わせの会を開きます。進め方や最初の企画を、一緒に考えましょう。</span><span class="en">Once 5 people are in for a country, we’ll meet up. Let’s work out how we’ll run things and plan our first event together.</span></p></li>
+<li><span class="sn">STEP 3</span><h3><span class="ja">企画・実行、そして輪を広げる</span><span class="en">Plan, launch, and grow</span></h3><p><span class="ja">イベントを形にしながら、サポーターや協力者も募集して、一緒に輪を広げていきましょう。</span><span class="en">As our events take shape, we’ll welcome supporters and helpers. Let’s widen the circle together.</span></p></li>
+</ol>
+</div>
+</section>
+
+<section class="who">
+<div class="wrap">
+<p class="k"><span class="ja">こんな方と一緒にやっていきたいです</span><span class="en">Who we’d love to work with</span></p>
+<h2 class="a"><span>Join</span><span class="l">the core.</span></h2>
+<ul>
+<li><span class="ja">クリスチャンの方（教会・教派は問いません）</span><span class="en">Christians from any church or denomination</span></li>
+<li><span class="ja">自分から考え、積極的に動ける方</span><span class="en">People who think for themselves and get things moving</span></li>
+<li><span class="ja">他の人の意見を尊重できる方</span><span class="en">People who respect other people’s opinions</span></li>
+<li><span class="ja">ときにはリーダーとして、ときにはフォロワーとして動ける方</span><span class="en">People who can lead when needed, and follow when needed</span></li>
+<li><span class="ja">イベントを企画したり、形にしたりするのが好きな方</span><span class="en">People who love planning events and making them real</span></li>
+<li><span class="ja">この活動に、継続して時間とエネルギーを注いでいただける方</span><span class="en">People who can give their time and energy to this on an ongoing basis</span></li>
+</ul>
+<p class="side"><span class="ja">サポーターとして応援してくださる方、クリスチャンではないけれど興味がある方も、フォームからご連絡ください。会がスタートしたら、ご案内をお送りします。</span><span class="en">Would you like to support us, or are you curious even though you aren’t a Christian? Please get in touch through the form too. We’ll let you know once we’ve launched.</span></p>
+</div>
+</section>
+
+<section class="deep faq">
+<div class="wrap">
+<p class="k">FAQ</p>
+<h2 class="a"><span>Good</span><span class="l">questions.</span></h2>
+<details><summary><span class="ja">コアメンバーには、どのくらいの関わりが必要ですか？</span><span class="en">How much involvement does a core member need?</span></summary><p><span class="ja">会の立ち上げや、イベントの企画・運営に、継続して関わっていただけるとありがたいです。具体的な役割や進め方は、キックオフで一緒に決めましょう。</span><span class="en">We’d be grateful if you could stay involved in launching the circle and planning and running events. Let’s decide the specific roles and how we work together at the kickoff.</span></p></details>
+<details><summary><span class="ja">教会に通っていなくても応募できますか？</span><span class="en">Can I apply if I don’t go to church right now?</span></summary><p><span class="ja">はい。今は教会から少し離れている方も歓迎です。</span><span class="en">Yes. You’re welcome even if you’ve drifted from church for now.</span></p></details>
+<details><summary><span class="ja">クリスチャンではなくても関われますか？</span><span class="en">Can I be involved if I’m not a Christian?</span></summary><p><span class="ja">はい。会がスタートしたら、サポーターやイベントの参加者として、ぜひ一緒に楽しんでください。</span><span class="en">Yes. Once we’ve launched, please join in and enjoy it with us as a supporter or at our events.</span></p></details>
+<details><summary><span class="ja">日本以外に住んでいても応募できますか？</span><span class="en">Can I apply if I don’t live in Japan?</span></summary><p><span class="ja">はい。住んでいる国ごとにコアメンバーを募集し、5名そろった国から活動をスタートします。</span><span class="en">Yes. We recruit core members in each country, and start in each country once 5 people have joined.</span></p></details>
+<details><summary><span class="ja">どこで、どのくらいの頻度で活動しますか？</span><span class="en">Where and how often will we meet?</span></summary><p><span class="ja">その国のコアメンバーがそろってから、みんなの住んでいる地域や都合をもとに、一緒に決めていきます。</span><span class="en">We’ll decide together once the core members for that country are in place, based on where everyone lives and what works.</span></p></details>
+<details><summary><span class="ja">費用はかかりますか？</span><span class="en">Does it cost anything?</span></summary><p><span class="ja">応募は無料です。イベントにかかる実費（食事代など）は、その都度お知らせします。</span><span class="en">Applying is free. If an event has costs, like food, we’ll let you know each time.</span></p></details>
+</div>
+</section>
+
+<section class="sea" id="join">
+<div class="wrap">
+<p class="k"><span class="ja">ご応募・お問い合わせ</span><span class="en">Apply or get in touch</span></p>
+<h2 class="a"><span>Are you</span><span class="l">in?</span></h2>
+<p class="lead2"><span class="ja">少しでも「やってみたい」と思ったら、ぜひご連絡ください。一緒にやっていきましょう。</span><span class="en">If you feel even a little “I’d like to try this,” please get in touch. Let’s do this together.</span></p>
+<div class="card" id="card">
+<form id="jf" name="crew-join" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+<input type="hidden" name="form-name" value="crew-join">
+<input type="hidden" name="lang" id="f-lang" value="ja">
+<p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="f-name"><span class="ja">お名前</span><span class="en">Name</span></label>
+<input type="text" id="f-name" name="name" autocomplete="name" required>
+<label for="f-email"><span class="ja">メールアドレス</span><span class="en">Email</span></label>
+<input type="email" id="f-email" name="email" autocomplete="email" required>
+<label for="f-area"><span class="ja">お住まいの国・都市</span><span class="en">Country and city you live in</span></label>
+<input type="text" id="f-area" name="area" autocomplete="country-name" required placeholder="例：アメリカ・トーランス、日本・東京 など">
+<fieldset>
+<legend><span class="ja">関わり方</span><span class="en">How would you like to be involved?</span></legend>
+<label class="radio"><input type="radio" name="type" value="core" checked><span><span class="ja">コアメンバーとして応募したい</span><span class="en">I’d like to apply as a core member</span><small><span class="ja">一緒に会を立ち上げ、企画・運営に継続して関わる</span><span class="en">Launch the circle with us and stay involved in planning and running it</span></small></span></label>
+<label class="radio"><input type="radio" name="type" value="talk"><span><span class="ja">コアメンバーに興味がある。まずは話を聞きたい</span><span class="en">I’m interested in the core team, but I’d like to talk first</span></span></label>
+<label class="radio"><input type="radio" name="type" value="supporter"><span><span class="ja">サポーターとして応援したい</span><span class="en">I’d like to be a supporter</span><small><span class="ja">会がスタートしたら、ご案内をお送りします（クリスチャンでない方も歓迎）</span><span class="en">We’ll let you know once we’ve launched (whatever you believe)</span></small></span></label>
+</fieldset>
+<label for="f-church"><span class="ja">通っている教会</span><span class="en">Your church</span><span class="opt ja">任意</span><span class="opt en">optional</span></label>
+<input type="text" id="f-church" name="church">
+<label for="f-msg"><span class="ja">やってみたい企画や、得意なこと</span><span class="en">Event ideas or things you’re good at</span><span class="opt ja">任意</span><span class="opt en">optional</span></label>
+<textarea id="f-msg" name="message"></textarea>
+<button class="btn" type="submit" id="f-btn"><span class="ja">送信する</span><span class="en">Send</span></button>
+<p class="err" id="f-err" hidden></p>
+<p class="small"><span class="ja">いただいた情報は、この集まりに関するご連絡にのみ使用します。</span><span class="en">We’ll only use your details to contact you about this circle.</span></p>
+</form>
+<div class="done" id="done" hidden><b>THANK YOU!</b><p><span class="ja">ありがとうございます！<br>内容を確認して、メールでご連絡します。</span><span class="en">Thank you!<br>We’ll read your message and get back to you by email.</span></p></div>
+</div>
+</div>
+</section>
+
+<footer>
+<p><span class="ja">一緒に動いてくれそうなクリスチャンの友人がいたら、ぜひこのページを教えてあげてください。ご協力をお願いします。</span><span class="en">Know a Christian friend who’d love to get involved? Please share this page with them. Thank you for your help.</span></p>
+<div class="share"><button type="button" id="copy"><span class="ja">リンクをコピー</span><span class="en">Copy link</span></button><a id="line" href="#" target="_blank" rel="noopener">LINE</a></div>
+<p><a class="home" href="/">← paddleout.life</a></p>
+</footer>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var T={
+  req:['お名前、メールアドレス、お住まいの国を入力してください。','Please enter your name, email and country.'],
+  mail:['メールアドレスの形式をご確認ください。','Please check your email address.'],
+  ng:['送信できませんでした。時間をおいて、もう一度お試しください。','Sorry, that didn’t go through. Please try again in a moment.'],
+  copied:['リンクをコピーしました','Link copied'],
+  ph:['例：アメリカ・トーランス、日本・東京 など','e.g. USA, Torrance / Japan, Tokyo'],
+  share:['クリスチャン同士がつながり、その輪を広げていく集まり「Paddleout」を一緒に立ち上げてくださるコアメンバーを募集しています。','Paddleout is looking for core members to help start a circle where Christians connect and let that circle grow.']
+};
+var L='ja';
+function t(k,n){return T[k][L==='en'?1:0].replace('{n}',n)}
+function setLang(l){L=l==='en'?'en':'ja';document.documentElement.lang=L;
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===L?'true':'false')});
+  $('f-lang').value=L;$('f-area').placeholder=t('ph');
+  try{localStorage.setItem('crew-lang',L)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
+var saved='';try{saved=localStorage.getItem('crew-lang')||''}catch(e){}
+setLang(saved||'ja');
+
+var url=location.origin+location.pathname;
+$('line').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url);
+$('copy').addEventListener('click',function(){var b=this,txt=t('share')+' '+url,old=b.innerHTML;
+  var ok=function(){b.textContent=t('copied');setTimeout(function(){b.innerHTML=old},2400)};
+  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(ok,function(){prompt('',url)});else prompt('',url)});
+
+$('jf').addEventListener('submit',function(e){e.preventDefault();var f=this,err=$('f-err'),btn=$('f-btn');err.hidden=true;
+  var name=$('f-name').value.trim(),mail=$('f-email').value.trim(),area=$('f-area').value.trim();
+  if(!name||!mail||!area){err.textContent=t('req');err.hidden=false;return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){err.textContent=t('mail');err.hidden=false;return}
+  var p=new URLSearchParams(new FormData(f));
+  btn.disabled=true;
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:p.toString()})
+  .then(function(r){if(!r.ok)throw new Error(r.status);f.hidden=true;$('done').hidden=false;$('card').scrollIntoView({behavior:'smooth',block:'center'})})
+  .catch(function(){err.textContent=t('ng');err.hidden=false})
+  .then(function(){btn.disabled=false})});
+})();
+</script>
+</body>
+</html>
