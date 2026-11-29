@@ -12,9 +12,10 @@ non-technical, and show him what changed in plain words.
   are edits to this file only.
 - `index.html` — layout, styles and code. Change only when the request is about
   design, layout or behavior.
-- `club.html` — separate page: core-member (10 people) sign-up for the Paddleout circle.
+- `club.html` — separate page: core-member sign-up for the Paddleout circle (5 people per country
+  to start). On hold: kept in its own draft pull request, not merged.
   Text is written directly in this file (Japanese in `class="ja"`, English in `class="en"`).
-  The member counter is `data-now` / `data-goal` on `#count`. Marked `noindex` while it is a sample.
+  Marked `noindex` while it is a sample.
 - Cheer button (top of `index.html`, `#cheer`): shows "God bless you!" and counts one cheer per
   browser per day. The shared total is kept by `netlify/functions/cheer.mjs` (`/api/cheer`) in
   Netlify Blobs; deploy previews use a separate test total. `package.json` exists only for this.
