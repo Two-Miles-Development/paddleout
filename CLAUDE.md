@@ -12,6 +12,9 @@ non-technical, and show him what changed in plain words.
   are edits to this file only.
 - `index.html` — layout, styles and code. Change only when the request is about
   design, layout or behavior.
+- `club.html` — separate page: founding-member sign-up for Paddleout Crew (working name).
+  Text is written directly in this file (Japanese in `class="ja"`, English in `class="en"`).
+  The member counter is `data-now` / `data-goal` on `#count`. Marked `noindex` while it is a sample.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
@@ -59,6 +62,7 @@ them: **if you add or rename a field, update both places**.
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
 | `contacts` | `contact` | contact form (currently not linked; "Contact us" shows the email address) |
+| (club.html, direct) | `crew-join` | Paddleout Crew sign-up form in `club.html` (its own `<form>`, no `storeRow`) |
 
 ## Rules
 
