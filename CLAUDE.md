@@ -15,6 +15,9 @@ non-technical, and show him what changed in plain words.
 - `club.html` — separate page: core-member (10 people) sign-up for the Paddleout circle.
   Text is written directly in this file (Japanese in `class="ja"`, English in `class="en"`).
   The member counter is `data-now` / `data-goal` on `#count`. Marked `noindex` while it is a sample.
+- Cheer button (top of `index.html`, `#cheer`): shows "God bless you!" and counts one cheer per
+  browser per day. The shared total is kept by `netlify/functions/cheer.mjs` (`/api/cheer`) in
+  Netlify Blobs; deploy previews use a separate test total. `package.json` exists only for this.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
