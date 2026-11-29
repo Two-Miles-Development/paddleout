@@ -8,7 +8,7 @@
 <!-- Sample page: remove the next line when the page is ready to be found by search engines -->
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-70%20-70%20140%20140%22%3E%3Ccircle%20r%3D%2262%22%20fill%3D%22%23ff5b2e%22/%3E%3Cg%20transform%3D%22rotate%28-38%29%22%3E%3Cpath%20d%3D%22M0%20-52%20C14%20-31%2015%2010%2010%2040%20Q0%2048%20-10%2040%20C-15%2010%20-14%20-31%200%20-52Z%22%20fill%3D%22%23141210%22/%3E%3Cpath%20d%3D%22M0%20-44%20V38%22%20stroke%3D%22%23ff5b2e%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cpath%20d%3D%22M-50%2026%20Q-37.5%2012%20-25%2026%20T0%2026%20T25%2026%20T50%2026%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,500&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#10303c;--sea:#0b7fa3;--deep:#075f7a;--navy:#0a4357;--sky:#eaf6fa;--sky2:#cfeaf3;--sun:#ffd23f;--mute:#4f6770}
 *{box-sizing:border-box}
@@ -63,9 +63,25 @@ h2.a .l{color:transparent;-webkit-text-stroke:2px var(--navy)}
 .story .txt{max-width:40em;font-size:1.05rem}
 .story .txt p{margin:0 0 1.2em}
 .story .sig{font-weight:900;color:var(--sea);margin:0}
-blockquote{margin:5vh 0 0;padding:22px 28px;border-left:6px solid var(--sun);background:var(--sky);border-radius:0 14px 14px 0;max-width:40em}
-blockquote p{margin:0;font-weight:900;font-size:1.15rem;line-height:1.7;color:var(--navy)}
-blockquote cite{display:block;margin-top:6px;font-style:normal;font-weight:700;color:var(--mute);font-size:.92rem}
+
+/* verse */
+.verse{position:relative;background:var(--navy);color:#fff;text-align:center;padding:16vh 6vw;overflow:hidden}
+.verse::before{content:"";position:absolute;left:50%;top:-30%;width:900px;height:900px;max-width:160vw;transform:translateX(-50%);background:radial-gradient(circle,rgba(255,210,63,.28) 0%,rgba(255,210,63,.08) 35%,transparent 62%);pointer-events:none}
+.vin{position:relative;max-width:820px;margin:0 auto}
+.vk{font-family:Anton,sans-serif;letter-spacing:.42em;font-size:.8rem;color:var(--sun);margin:0 0 4vh}
+.vt{margin:0;font-family:"Shippori Mincho",serif;font-weight:500;font-size:clamp(1.6rem,4.4vw,2.9rem);line-height:1.75;letter-spacing:.08em}
+.vt.en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.3;letter-spacing:.01em}
+.vc{display:inline-flex;align-items:center;gap:16px;margin:5vh 0 0;font-family:"Shippori Mincho",serif;font-size:.95rem;letter-spacing:.2em;color:rgba(255,255,255,.8)}
+html[lang="en"] .vc{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.25rem;letter-spacing:.06em}
+.vc::before,.vc::after{content:"";width:46px;height:1px;background:var(--sun)}
+
+/* stair */
+.stair{list-style:none;margin:3vh 0 0;padding:0;display:flex;align-items:flex-end;gap:10px}
+.stair li{flex:1;min-width:0;height:calc(84px + var(--h)*38px);border-radius:14px 14px 4px 4px;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;background:rgba(255,255,255,calc(.06 + var(--h)*.045));border:1px solid rgba(255,255,255,.25)}
+.stair li:last-child{background:var(--sun);color:var(--navy);border-color:var(--sun)}
+.stair b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(1.1rem,2.2vw,1.7rem);line-height:1;text-transform:uppercase;letter-spacing:.02em}
+.stair span{font-size:.82rem;font-weight:700;line-height:1.45;margin-top:6px;opacity:.92}
+@media (max-width:700px){.stair{flex-direction:column;align-items:stretch;gap:8px}.stair li{height:auto;width:calc(64% + var(--h)*7.2%);min-width:max-content;max-width:100%;flex-direction:row;align-items:baseline;gap:12px;justify-content:flex-start;border-radius:4px 14px 14px 4px;padding:12px 16px}.stair span{margin:0}}
 
 /* ripple diagram */
 .rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;margin-top:3vh}
@@ -195,7 +211,7 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <div>
 <p class="badge"><span class="ja">コアメンバー募集中</span><span class="en">Looking for core members</span></p>
 <h1 class="a"><span>Paddleout</span><span class="l">Together.</span></h1>
-<p class="lead"><span class="ja">信じる軸をもって、楽しく、アクティブに。<br>クリスチャン同士がつながり、その輪を広げていく集まりを、立ち上げたいと思っています。<br>住んでいる国ごとに、一緒に会をつくってくださるコアメンバーを募集しています。ぜひ、力を貸してください。</span><span class="en">Anchored in faith. Living with joy and energy.<br>We’d love to start a circle where Christians connect and let that circle grow.<br>We’re looking for core members in each country to build it with us. We’d be so grateful for your help.</span></p>
+<p class="lead"><span class="ja">信じる軸をもって、楽しく、アクティブに。<br>その土地その土地で、クリスチャン同士のつながりを広げていく集まりを、立ち上げたいと思っています。<br>住んでいる国ごとに、一緒に会をつくってくださるコアメンバーを募集しています。ぜひ、力を貸してください。</span><span class="en">Anchored in faith. Living with joy and energy.<br>Wherever we live, we’d love to start a circle that grows the connections between Christians, place by place.<br>We’re looking for core members in each country to build it with us. We’d be so grateful for your help.</span></p>
 <div class="rule"><b>5</b><p><span class="ja">住んでいる国ごとに、<br>5名そろったら、その国でスタート！</span><span class="en">In each country,<br>we start once 5 people are in!</span></p></div>
 <a class="btn" href="#join"><span class="ja">コアメンバーに応募する ↓</span><span class="en">Apply to be a core member ↓</span></a>
 </div>
@@ -214,7 +230,15 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <p class="en">One Christian’s way of living can move the hearts of the people around them. So what if Christians like that connected and got moving, joyfully and full of life? I believe the circle could grow much wider.</p>
 <p class="sig"><span class="ja">— Paddleout 運営者</span><span class="en">— The founder of Paddleout</span></p>
 </div>
-<blockquote><p class="ja">このように、あなたがたの光を人々の前で輝かせなさい。</p><p class="en">In the same way, let your light shine before others.</p><cite><span class="ja">— マタイの福音書 5章16節</span><span class="en">— Matthew 5:16</span></cite></blockquote>
+</div>
+</section>
+
+<section class="verse">
+<div class="vin">
+<p class="vk">THE WORD</p>
+<p class="vt ja">このように、<br>あなたがたの光を<br>人々の前で輝かせなさい。</p>
+<p class="vt en">In the same way,<br>let your light shine<br>before others.</p>
+<p class="vc"><span class="ja">マタイの福音書 5章16節</span><span class="en">Matthew 5:16</span></p>
 </div>
 </section>
 
@@ -242,7 +266,7 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <li><span class="n" style="background:#fff;color:var(--sea);border:3px solid var(--sea)">5</span><div><b><span class="ja">輪が広がっていく</span><span class="en">The circle keeps growing</span></b><span class="d"><span class="ja">そして、その輪がどんどん大きくなっていく。</span><span class="en">And the circle grows wider and wider.</span></span></div></li>
 </ol>
 </div>
-<p class="rnote"><span class="ja">クリスチャンになるかどうかは、関係ありません。<br>信じること、軸をもつことの良さが、自然に伝わっていけばいいと思っています。</span><span class="en">Whether anyone becomes a Christian isn’t the point.<br>We simply hope the value of faith and of having an anchor comes through naturally.</span></p>
+<p class="rnote"><span class="ja">クリスチャンになるかどうかは、関係ありません。<br>信じること、軸をもつことの素晴らしさが、自然に伝わっていけばいいと思っています。</span><span class="en">Whether anyone becomes a Christian isn’t the point.<br>We simply hope the beauty of faith and of having an anchor comes through naturally.</span></p>
 </div>
 </section>
 
@@ -250,25 +274,22 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <div class="wrap">
 <p class="k"><span class="ja">企画して、実行する会</span><span class="en">A circle that makes things happen</span></p>
 <h2 class="a"><span>Plan it.</span><span class="l">Do it.</span></h2>
-<p class="lead2"><span class="ja">この会は、何かを学ぶための会ではなく、楽しいことを企画し、実行するための会にしたいと考えています。</span><span class="en">We don’t want this to be a circle for studying. We want it to be a circle for planning great things and making them happen.</span></p>
+<p class="lead2"><span class="ja">この会は、みんなで企画し、実行していく会です。勉強会やセミナーも、会議室ではなく、おしゃれなカフェのような心地よい場所で。学ぶことも、楽しく。</span><span class="en">This is a circle where we plan things together and make them happen. Even our study groups and seminars will meet not in conference rooms, but somewhere that feels good, like a stylish café. Learning should be fun, too.</span></p>
 <ul class="dos">
-<li class="y"><i>✓</i><span><span class="ja">みんなが楽しめるイベントを企画・実行する</span><span class="en">Plan and run events everyone can enjoy</span></span></li>
-<li class="y"><i>✓</i><span><span class="ja">フォーラムなどを開き、牧師さんやゲストを招いて、お話を聞いたり学んだりする</span><span class="en">Host forums and invite pastors and guests to share and teach</span></span></li>
-<li class="n"><i>×</i><span><span class="ja">定期的な勉強会やセミナーをする会ではありません</span><span class="en">It isn’t a regular study group or seminar series</span></span></li>
+<li class="y"><i>✓</i><span><span class="ja">小さな勉強会やセミナーから、フェスやカンファレンスまで、企画・実行する</span><span class="en">Plan and run everything from small study groups and seminars to festivals and conferences</span></span></li>
+<li class="y"><i>✓</i><span><span class="ja">牧師さんやゲストを招いて、お話を聞いたり学んだりする</span><span class="en">Invite pastors and guests to share and teach</span></span></li>
+<li class="y"><i>✓</i><span><span class="ja">会議室ではなく、おしゃれなカフェなど、心地よい場所で</span><span class="en">Not in conference rooms, but in places that feel good, like a stylish café</span></span></li>
 <li class="n"><i>×</i><span><span class="ja">説教や、勧誘・布教はしません</span><span class="en">No preaching, recruiting or evangelizing</span></span></li>
 </ul>
 <div class="grow"><b><span class="ja">試行錯誤を、一緒に。</span><span class="en">Trial and error, together.</span></b><p><span class="ja">アイデアを出し合い、うまくいかないことも含めて、試行錯誤を一緒に重ねていく。その過程を分かち合うなかで、仲間とのつながりは、きっと深まっていくと思っています。</span><span class="en">Sharing ideas, and working through the trial and error together, including what doesn’t go well. We believe that sharing this process is what will deepen our bond.</span></p></div>
-<p class="h3"><span class="ja">たとえば、こんなイベント</span><span class="en">Event ideas</span></p>
-<ul class="chips">
-<li><span class="ja">フォーラム（牧師さん・ゲストを招いて）</span><span class="en">Forums with pastors &amp; guests</span></li>
-<li><span class="ja">ビーチBBQ</span><span class="en">Beach BBQ</span></li>
-<li><span class="ja">サーフィン・SUP体験</span><span class="en">Surfing &amp; SUP</span></li>
-<li><span class="ja">ビーチクリーン</span><span class="en">Beach cleanups</span></li>
-<li><span class="ja">ハイキング</span><span class="en">Hiking</span></li>
-<li><span class="ja">ボランティア</span><span class="en">Volunteering</span></li>
-<li><span class="ja">カフェ・ブランチ会</span><span class="en">Café &amp; brunch meetups</span></li>
-<li><span class="ja">季節のパーティー</span><span class="en">Seasonal parties</span></li>
-</ul>
+<p class="h3"><span class="ja">小さく始めて、一歩ずつ。</span><span class="en">Start small. One step at a time.</span></p>
+<ol class="stair">
+<li style="--h:1"><b>Study</b><span><span class="ja">カフェでの小さな勉強会</span><span class="en">Small study groups at a café</span></span></li>
+<li style="--h:2"><b>Seminar</b><span><span class="ja">ゲストを招いたセミナー</span><span class="en">Seminars with guests</span></span></li>
+<li style="--h:3"><b>Meetup</b><span><span class="ja">みんなで楽しむイベント</span><span class="en">Events for everyone</span></span></li>
+<li style="--h:4"><b>Fes</b><span><span class="ja">音楽や食を楽しむフェス</span><span class="en">Festivals with music and food</span></span></li>
+<li style="--h:5"><b>Conference</b><span><span class="ja">大規模なカンファレンス</span><span class="en">Large conferences</span></span></li>
+</ol>
 </div>
 </section>
 
