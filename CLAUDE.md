@@ -32,6 +32,7 @@ non-technical, and show him what changed in plain words.
   Paragraphs in `body` are separated by a blank line (`\n\n`); the first paragraph
   is the lead shown on the page. `question` is an optional question to readers.
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
+  When no video is published, the Talk section shows "Coming soon" instead.
 - `qa`: **newest at the top.** In `answer`, a paragraph starting with `> ` is a Bible
   quote (next line `— Book chapter`), a paragraph starting with `## ` is a subheading.
 - `drill_info`: the first published entry is "this month's drill".
