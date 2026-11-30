@@ -111,10 +111,10 @@ html[lang="en"] .mix-eq b{font-family:"Cormorant Garamond",serif;font-style:ital
 .wave.w2{animation-delay:1.5s}.wave.w3{animation-delay:3s}
 @keyframes wave{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.15);opacity:0}}
 @media (prefers-reduced-motion:reduce){.wave{animation:none;opacity:.25;transform:scale(1.07)}}
-.out{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto 0;width:max-content;max-width:100%;padding:10px 22px 10px 10px;border-radius:99px;background:#fff;color:var(--navy);font-weight:900;font-size:1rem;box-shadow:0 8px 22px rgba(11,127,163,.18)}
-.out-n{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:var(--sea);border:3px solid var(--sea);font-family:Anton,sans-serif;font-size:1.05rem;flex:none}
-.out-ar{width:26px;height:2px;background:var(--sea);position:relative;flex:none}
-.out-ar::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-right:0;border-left:8px solid var(--sea)}
+.r5{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--sea);opacity:.55;z-index:0}
+.out{position:absolute;left:50%;bottom:0;transform:translate(-50%,50%);z-index:3;display:flex;align-items:center;gap:10px;margin:0;white-space:nowrap;padding:6px 18px 6px 6px;border-radius:99px;background:var(--sea);color:#fff;font-weight:900;font-size:.95rem;box-shadow:0 8px 22px rgba(11,127,163,.3)}
+.out-n{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--sea);font-family:Anton,sans-serif;font-size:1rem;flex:none}
+.dia{margin-bottom:28px}
 .rsteps{list-style:none;margin:0;padding:0}
 .rsteps li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(11,127,163,.2)}
 .rsteps li:last-child{border-bottom:0}
@@ -220,23 +220,11 @@ html[lang="en"] .tl-q{font-family:"Cormorant Garamond",serif;font-style:italic;f
 .pass h2.a{color:var(--navy)}
 .pass-t{font-size:clamp(1.05rem,2.2vw,1.3rem);font-weight:700;line-height:1.9;margin:0 auto 5vh;max-width:32em}
 .pass-t b{display:inline-block;margin-top:8px;font-size:1.15em;font-weight:900;border-bottom:3px solid var(--navy)}
-.pass .share{display:flex;flex-direction:column;align-items:center;gap:18px}
-.sh-main{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:900;font-size:1.15rem;padding:18px 38px;border-radius:99px;border:0;cursor:pointer;background:var(--navy);color:#fff;box-shadow:0 12px 28px rgba(10,67,87,.3);transition:transform .2s ease}
-.sh-main[hidden]{display:none}
-.sh-main:hover{transform:translateY(-3px)}
-.sh-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.sh-ic{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:900;font-size:.92rem;padding:12px 18px;border-radius:99px;border:0;cursor:pointer;text-decoration:none;background:#fff;color:var(--navy);box-shadow:0 6px 16px rgba(10,67,87,.15);transition:transform .2s ease}
-.sh-ic:hover{transform:translateY(-2px)}
-.sh-line{background:#06c755;color:#fff}
-.sh-x{background:#141210;color:#fff}
-.sh-fb{background:#1877f2;color:#fff}
-.sh-qrbox{background:#fff;border-radius:18px;padding:20px;display:flex;align-items:center;gap:18px;max-width:440px;text-align:left;box-shadow:0 10px 26px rgba(10,67,87,.18)}
-.sh-qrbox[hidden]{display:none}
-#sh-qrc{flex:none;width:132px;height:132px}
-#sh-qrc svg{width:100%;height:100%;display:block}
-.sh-qrbox p{margin:0;font-size:.88rem;font-weight:700;line-height:1.6}
-.sh-prev{max-width:36em;margin:4px auto 0;font-size:.82rem;opacity:.8;line-height:1.6}
-.sh-prev i{font-style:normal}
+.pass .share{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.pass .share a,.pass .share button{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:900;font-size:1.05rem;padding:16px 30px;border-radius:99px;cursor:pointer;text-decoration:none;transition:transform .2s ease}
+.pass .share a:hover,.pass .share button:hover{transform:translateY(-3px)}
+.sh-line{background:#06c755;color:#fff;border:0;box-shadow:0 10px 24px rgba(6,199,85,.35)}
+.sh-copy{background:var(--navy);color:#fff;border:0;box-shadow:0 10px 24px rgba(10,67,87,.3)}
 footer{background:var(--navy);color:#fff;padding:5vh 5vw;text-align:center}
 footer p{margin:0 0 14px}
 footer .home{color:var(--sun);font-weight:900;text-decoration:none}
@@ -293,14 +281,15 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <div class="rgrid">
 <div>
 <div class="dia" role="img" aria-label="神様を中心に、クリスチャン、つながる仲間、共感する人たちへと輪が広がっていく図 / A circle spreading out from God, to Christians, to friends connecting, to people who relate">
-<span class="wave"></span><span class="wave w2"></span><span class="wave w3"></span>
+<span class="r5" aria-hidden="true"></span><span class="wave"></span><span class="wave w2"></span><span class="wave w3"></span>
 <div class="ring r4"><span class="rl"><span class="no">4</span><span class="ja">共感・理解する人たち</span><span class="en">People who relate</span></span>
 <div class="ring r3"><span class="rl"><span class="no">3</span><span class="ja">つながる仲間</span><span class="en">Friends connecting</span></span>
 <div class="ring r2"><span class="rl"><span class="no">2</span><span class="ja">クリスチャン</span><span class="en">Christians</span></span>
 <div class="ring r1"><span class="no">1</span><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 2v28M3 10h18" stroke="#0a4357" stroke-width="4" stroke-linecap="round" fill="none"/></svg><b><span class="ja">神様</span><span class="en">God</span></b></div>
 </div></div></div>
+<p class="out"><span class="out-n">5</span><span><span class="ja">そして、輪が広がっていく</span><span class="en">And the circle keeps growing</span></span></p>
 </div>
-<p class="out"><span class="out-n">5</span><span class="out-ar" aria-hidden="true"></span><span><span class="ja">そして、輪が広がっていく</span><span class="en">And the circle keeps growing</span></span></p>
+
 </div>
 <ol class="rsteps">
 <li><span class="n" style="background:var(--sun);color:var(--navy)">1</span><div><b><span class="ja">中心に、神様がいる</span><span class="en">God is at the center</span></b><span class="d"><span class="ja">すべてのはじまりは、神様とそのご加護です。</span><span class="en">Everything begins with God and His care.</span></span></div></li>
@@ -455,19 +444,7 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <p class="k">PASS IT ON</p>
 <h2 class="a"><span>Share</span><span class="l">the wave.</span></h2>
 <p class="pass-t"><span class="ja">一緒に動いてくれそうなクリスチャンの友人がいたら、<br>ぜひこのページを教えてあげてください。<br><b>ご協力をお願いします。</b></span><span class="en">Know a Christian friend who’d love to get involved?<br>Please share this page with them.<br><b>Thank you for your help.</b></span></p>
-<div class="share">
-<button type="button" id="sh-native" class="sh-main" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span class="ja">友だちにシェアする</span><span class="en">Share with a friend</span></button>
-<div class="sh-row">
-<a id="line" class="sh-ic sh-line" href="#" target="_blank" rel="noopener" aria-label="LINE"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg><span>LINE</span></a>
-<a id="sh-x" class="sh-ic sh-x" href="#" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg><span>X</span></a>
-<a id="sh-fb" class="sh-ic sh-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.2H8v3.4h2.6V22H14v-10.1h2.7l.4-3.4H14z"/></svg><span>Facebook</span></a>
-<a id="sh-mail" class="sh-ic sh-mail" href="#" aria-label="Email"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg><span class="ja">メール</span><span class="en">Email</span></a>
-<button type="button" id="copy" class="sh-ic sh-copy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg><span class="ja">メッセージ付きでコピー</span><span class="en">Copy with message</span></button>
-<button type="button" id="sh-qr" class="sh-ic sh-qrb" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm8-2h2v2h-2v-2zm4 0h4v2h-2v2h-2v-4zm-4 4h2v4h-2v-4zm4 2h2v2h-2v-2zm2-2h2v2h-2v-2zm0 4h2v2h-2v-2z"/></svg><span class="ja">QRコード</span><span class="en">QR code</span></button>
-</div>
-<div class="sh-qrbox" id="sh-qrbox" hidden><div id="sh-qrc" role="img" aria-label="QR code"></div><p><span class="ja">スマホのカメラで読み取ると、このページが開きます。会ったときに見せてあげてください。</span><span class="en">Scan with a phone camera to open this page. Show it to a friend when you meet.</span></p></div>
-<p class="sh-prev"><span class="ja">コピーされるメッセージ：</span><span class="en">The message you’ll copy:</span> <i id="sh-msgprev"></i></p>
-</div>
+<div class="share"><a id="line" class="sh-line" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg><span class="ja">LINEで送る</span><span class="en">Send on LINE</span></a><button type="button" id="copy" class="sh-copy"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg><span class="ja">リンクをコピー</span><span class="en">Copy link</span></button></div>
 </div>
 </section>
 
@@ -482,8 +459,7 @@ var T={
   req:['お名前、メールアドレス、お住まいの国（都市）を入力してください。','Please enter your name, email and country.'],
   mail:['メールアドレスの形式をご確認ください。','Please check your email address.'],
   ng:['送信できませんでした。時間をおいて、もう一度お試しください。','Sorry, that didn’t go through. Please try again in a moment.'],
-  copied:['コピーしました！LINEやメールに貼り付けて送ってください','Copied! Paste it into a chat or email'],
-  subj:['Paddleout のコアメンバー募集','Paddleout is looking for core members'],
+  copied:['リンクをコピーしました','Link copied'],
   ph:['例：アメリカ・トーランス、日本・東京 など','e.g. USA, Torrance / Japan, Tokyo'],
   share:['その土地その土地で、クリスチャン同士のつながりを広げていく集まり「Paddleout」のコアメンバーを募集しています。よかったら見てみてください！','Paddleout is looking for core members to grow connections between Christians, place by place. Take a look!']
 };
@@ -491,29 +467,17 @@ var L='ja';
 function t(k,n){return T[k][L==='en'?1:0].replace('{n}',n)}
 function setLang(l){L=l==='en'?'en':'ja';document.documentElement.lang=L;
   document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===L?'true':'false')});
-  $('f-lang').value=L;$('f-area').placeholder=t('ph');if(window.setLinksRef)setLinksRef();
+  $('f-lang').value=L;$('f-area').placeholder=t('ph');
   try{localStorage.setItem('crew-lang',L)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
 var saved='';try{saved=localStorage.getItem('crew-lang')||''}catch(e){}
 setLang(saved||'ja');
 
 var url=location.origin+location.pathname;
-var enc=encodeURIComponent;
-function shareText(){return t('share')}
-function setLinks(){var tx=shareText();
-  $('line').href='https://line.me/R/share?text='+enc(tx+'\n'+url);
-  $('sh-x').href='https://twitter.com/intent/tweet?text='+enc(tx)+'&url='+enc(url);
-  $('sh-fb').href='https://www.facebook.com/sharer/sharer.php?u='+enc(url);
-  $('sh-mail').href='mailto:?subject='+enc(t('subj'))+'&body='+enc(tx+'\n\n'+url);
-  $('sh-msgprev').textContent=tx+' '+url}
-setLinks();window.setLinksRef=setLinks;
-if(navigator.share){var nb=$('sh-native');nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:document.title,text:shareText(),url:url}).catch(function(){})})}
-$('copy').addEventListener('click',function(){var b=this,txt=shareText()+'\n'+url,old=b.innerHTML;
+$('line').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url);
+$('copy').addEventListener('click',function(){var b=this,txt=t('share')+' '+url,old=b.innerHTML;
   var ok=function(){b.textContent=t('copied');setTimeout(function(){b.innerHTML=old},2400)};
-  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(ok,function(){prompt('',txt)});else prompt('',txt)});
-$('sh-qr').addEventListener('click',function(){var box=$('sh-qrbox'),open=box.hidden;box.hidden=!open;this.setAttribute('aria-expanded',open?'true':'false');if(!open)return;var c=$('sh-qrc');if(c.firstChild)return;
-  function go(){try{new QRCode(c,{text:url,width:132,height:132,colorDark:'#0a4357',colorLight:'#ffffff'})}catch(x){c.textContent=url}}
-  if(window.QRCode){go();return}var sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';sc.onload=go;sc.onerror=function(){c.textContent=url};document.head.appendChild(sc)});
+  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(ok,function(){prompt('',url)});else prompt('',url)});
 
 $('jf').addEventListener('submit',function(e){e.preventDefault();var f=this,err=$('f-err'),btn=$('f-btn');err.hidden=true;
   var name=$('f-name').value.trim(),mail=$('f-email').value.trim(),area=$('f-area').value.trim();
