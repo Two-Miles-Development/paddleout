@@ -62,7 +62,7 @@ them: **if you add or rename a field, update both places**.
 |---|---|---|
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
-| `contacts` | `contact` | contact form (currently not linked; "Contact us" shows the email address) |
+| `contacts` | `contact` | contact form, opened by the "Contact us" button |
 
 ## Rules
 
