@@ -73,3 +73,11 @@ them: **if you add or rename a field, update both places**.
   Connect: https://joinconnect.jp.
 - Content is faith-based (Biblical wisdom for business people) and welcoming to
   everyone, whatever they believe. Keep that tone in anything you draft.
+
+## Search engines
+
+paddleout.life is registered in Google Search Console (managed by Matt).
+- `index.html` `<head>` has the search description, canonical URL and share-preview
+  (`og:`) tags. Keep the description short and in line with `hero_lead_ja` / `hero_lead`.
+- `robots.txt` and `sitemap.xml` are for search engines. If you add a new public page,
+  add it to `sitemap.xml`. Draft or sample pages should carry `noindex` and stay out of it.
