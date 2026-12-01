@@ -86,9 +86,9 @@ h1.a{font-size:clamp(4.6rem,19vw,17rem);margin:0 0 4vh}
 html[lang="ja"] .ch-call b{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;letter-spacing:.02em}
 .c-opt{font-weight:700;opacity:.6;font-size:.85em;margin-left:4px}
 .ch-btn.done .ch-call,.ch-btn.done .ch-pulse{display:none}
-@media (prefers-reduced-motion:no-preference){.ch-pulse::before,.ch-pulse::after{animation:chpulse 2.4s ease-out infinite}.ch-pulse::after{animation-delay:1.2s}.ch-call{animation:chbob 1.6s ease-in-out infinite}}
+@media (prefers-reduced-motion:no-preference){.ch-pulse::before,.ch-pulse::after{animation:chpulse 2.4s ease-out infinite}.ch-pulse::after{animation-delay:1.2s}.ch-call{animation:chbob 1.2s cubic-bezier(.5,0,.5,1) infinite}}
 @keyframes chpulse{0%{transform:scale(1);opacity:.85}100%{transform:scale(1.75);opacity:0}}
-@keyframes chbob{0%,100%{transform:translateX(0)}50%{transform:translateX(-8px)}}
+@keyframes chbob{0%,100%{transform:translateX(-6px)}50%{transform:translateX(8px)}}
 @media (max-width:899px){.ch-call{display:none}.ch-tip{right:auto;left:5vw;bottom:calc(100% + 8px);width:auto;max-width:90vw}.ch-tip::after{right:auto;left:38px;bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:rgba(20,18,16,.88)}.ch-h{color:#ffd23f;font-weight:900;font-size:.9rem}.ch-h::before{content:"← ";}.ch-btn.done~.ch-tx .ch-h{color:#fff;font-weight:700}.ch-btn.done~.ch-tx .ch-h::before{content:""}}
 @media (max-width:899px) and (prefers-reduced-motion:no-preference){.ch-h{animation:chnudge 1.6s ease-in-out infinite}.ch-btn.done~.ch-tx .ch-h{animation:none}}
 @keyframes chnudge{0%,100%{transform:translateX(0)}50%{transform:translateX(-6px)}}
