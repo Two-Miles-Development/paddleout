@@ -15,6 +15,8 @@ non-technical, and show him what changed in plain words.
 - Cheer button (top of `index.html`, `#cheer`): shows "God bless you!" and counts one cheer per
   browser per day. The shared total is kept by `netlify/functions/cheer.mjs` (`/api/cheer`) in
   Netlify Blobs; deploy previews use a separate test total. `package.json` exists only for this.
+- Animations (cheer button, world map, Connect badge, headline) run even when a visitor's
+  computer has "reduce motion" turned on. Masa asked for this; don't add reduced-motion off-switches back.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
