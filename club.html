@@ -75,6 +75,20 @@ h2.a .l{color:transparent;-webkit-text-stroke:2px var(--navy)}
 html[lang="en"] .vc{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.25rem;letter-spacing:.06em}
 .vc::before,.vc::after{content:"";width:46px;height:1px;background:var(--sun)}
 
+/* ibasho */
+.ibasho{margin:0 0 6vh;padding:clamp(26px,4vw,48px);border-radius:24px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28)}
+.ib-k{margin:0 0 14px;font-family:Anton,sans-serif;letter-spacing:.32em;font-size:.8rem;color:var(--sun)}
+.ib-h{margin:0;font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.55;letter-spacing:.06em}
+html[lang="en"] .ib-h{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(2rem,4.8vw,3.2rem);line-height:1.2;letter-spacing:0}
+.ib-t{max-width:42em;margin:3vh 0 0;font-size:1.02rem;opacity:.95}
+.ib-flow{list-style:none;margin:4vh 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ib-flow li{display:inline-flex;align-items:center;gap:10px;padding:10px 20px 10px 10px;border-radius:99px;background:#fff;color:var(--navy);font-weight:900}
+.ib-flow li:last-child{background:var(--sun)}
+.ib-flow li b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-family:Anton,sans-serif;font-weight:400;font-size:.85rem}
+.ib-flow li.ib-ar{width:26px;height:2px;padding:0;border-radius:0;background:rgba(255,255,255,.75);position:relative}
+.ib-flow li.ib-ar::after{content:"";position:absolute;right:-2px;top:-5px;border:6px solid transparent;border-right:0;border-left:8px solid rgba(255,255,255,.9)}
+@media (max-width:600px){.ib-h{font-size:1.3rem;letter-spacing:.03em}.ib-flow{flex-direction:column;align-items:flex-start;gap:6px}.ib-flow li.ib-ar{width:2px;height:16px;margin-left:24px}.ib-flow li.ib-ar::after{right:auto;left:-5px;top:auto;bottom:-6px;border:6px solid transparent;border-bottom:0;border-top:8px solid rgba(255,255,255,.9)}}
+
 /* mix */
 .mix{margin:7vh 0 0}
 .mix-h{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:0 0 3vh}
@@ -309,6 +323,12 @@ footer .home{color:var(--sun);font-weight:900;text-decoration:none}
 <div class="wrap">
 <p class="k"><span class="ja">企画して、実行する会</span><span class="en">A circle that makes things happen</span></p>
 <h2 class="a"><span>Plan it.</span><span class="l">Do it.</span></h2>
+<div class="ibasho">
+<p class="ib-k">OUR THEME</p>
+<p class="ib-h"><span class="ja">自ら居場所を創る。<br>居場所を創る過程を楽しむ。</span><span class="en">Create your own place to belong.<br>Enjoy the process of creating it.</span></p>
+<p class="ib-t"><span class="ja">居場所は、どこかで見つけるのを待つものではなく、自分たちの手で創るもの。この会がイベントを企画し、実行するのはそのためです。ひとつのイベントが生まれるたびに、誰かにとっての新しい居場所がひとつ生まれる。そして、仲間と一緒にその居場所を創っていく過程そのものが、いちばん楽しい時間になると思っています。</span><span class="en">A place to belong isn’t something we wait to find somewhere. It’s something we create with our own hands. That’s why this circle plans events and makes them happen. Every event we create becomes a new place to belong for someone. And we believe the process of creating that place together, as friends, will be the most enjoyable part of all.</span></p>
+<ol class="ib-flow"><li><b>01</b><span class="ja">企画する</span><span class="en">Plan</span></li><li class="ib-ar" aria-hidden="true"></li><li><b>02</b><span class="ja">一緒に創る</span><span class="en">Build together</span></li><li class="ib-ar" aria-hidden="true"></li><li><b>03</b><span class="ja">居場所が生まれる</span><span class="en">A place is born</span></li></ol>
+</div>
 <p class="lead2"><span class="ja">この会は、みんなで企画し、実行していく会です。小さな集まりから、いつかは大きなフェスやカンファレンスまで。学ぶことも、心地よく、楽しく。</span><span class="en">This is a circle where we plan things together and make them happen, from small gatherings to, one day, big festivals and conferences. Learning should feel good and be fun, too.</span></p>
 <ul class="dos">
 <li class="y"><i>✓</i><span><span class="ja">小さな勉強会やセミナーから、フェスやカンファレンスまで、企画・実行する</span><span class="en">Plan and run everything from small study groups and seminars to festivals and conferences</span></span></li>
