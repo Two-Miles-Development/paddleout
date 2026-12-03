@@ -1,0 +1,32 @@
+{
+  "_how_to": "Newest puzzle goes at the TOP of the list. The first published one is shown as this time's puzzle; the rest are in the archive. publish: YES = shown, NO = hidden.",
+  "puzzles": [
+    {
+      "publish": "YES",
+      "id": "2026-12-samaria",
+      "date": "2026-12-03",
+      "title": "井戸のほとりの出会い",
+      "title_en": "The Meeting at the Well",
+      "image": "img/puzzles/2026-12-samaria.jpg",
+      "alt": "井戸のほとりで、イエスとサマリアの女性が話している絵",
+      "alt_en": "Jesus talking with a Samaritan woman beside a well",
+      "difficulty": 1,
+      "time": "30秒〜1分",
+      "time_en": "30 seconds to 1 minute",
+      "hint1": "全部で4つあります。",
+      "hint1_en": "There are 4 in total.",
+      "hint2": "人物・小物・動物、そして背景の壺に注目してください。",
+      "hint2_en": "Look closely at the people, the objects, the animals, and the jar in the background.",
+      "answers": "イエスが持っている水筒（ステンレスボトル）\n女性の腕のスマートウォッチ\nロバのサングラス\n後ろの壺に描かれた小さなハート",
+      "answers_en": "The stainless steel water bottle Jesus is holding\nThe smartwatch on the woman’s wrist\nThe donkey’s sunglasses\nThe little heart painted on the jar in the background",
+      "scene_ref": "ヨハネの福音書 4章",
+      "scene_ref_en": "John 4",
+      "scene_title": "サマリアの女性とイエスの会話",
+      "scene_title_en": "Jesus and the Samaritan Woman",
+      "scene": "昔、ユダヤ人とサマリア人という人々は、宗教や歴史的な事情から仲が悪く、基本的に交流を避けていました。\n\nある日、イエスは旅の途中でサマリア地方の井戸に立ち寄りました。そこへ、一人のサマリア人女性が水をくみに来ます。イエスは彼女に「水を飲ませてください」と話しかけました。\n\n女性は驚きます。普通なら、ユダヤ人の男性がサマリア人の女性に話しかけることなど考えられなかったからです。しかし、イエスは彼女と会話を続け、やがて「生きた水」について語ります。これは普通の水ではなく、神によって与えられる、心の渇きを満たすものを意味しています。\n\nこの女性はイエスとの出会いを通じて心を動かされ、町の人々にイエスのことを伝えに行きました。",
+      "scene_en": "Long ago, the Jews and the Samaritans did not get along, for religious and historical reasons, and they generally avoided each other.\n\nOne day, while traveling, Jesus stopped at a well in Samaria. A Samaritan woman came to draw water, and Jesus spoke to her: “Will you give me a drink?”\n\nThe woman was surprised. Normally, a Jewish man would never speak to a Samaritan woman. But Jesus kept talking with her, and before long he spoke about “living water.” This is not ordinary water, but something given by God that satisfies the thirst of the heart.\n\nMoved by this meeting with Jesus, the woman went into her town and told the people about him.",
+      "lessons": "人種や出身地、宗教などで人を区別しないこと\n周囲から避けられている人にも、敬意を持って接すること\n人間の心には、物質的な豊かさだけでは満たされない部分があること",
+      "lessons_en": "Don’t judge people by their race, where they come from or their religion\nTreat people with respect, even those others avoid\nThere is a part of the human heart that material wealth alone can’t satisfy"
+    }
+  ]
+}
