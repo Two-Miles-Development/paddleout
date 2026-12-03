@@ -36,8 +36,8 @@ a{color:inherit}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
 
 /* hero */
-.hero{background:linear-gradient(150deg,#fff1e2 0%,#ffd2a8 50%,#ff9f6e 100%);color:var(--ink);padding:7vh 0 9vh;position:relative;overflow:hidden}
-.hero::after{content:"?";position:absolute;right:-2vw;bottom:-8vw;font-family:Anton,sans-serif;font-size:42vw;line-height:1;color:rgba(255,255,255,.45);pointer-events:none}
+.hero{background:linear-gradient(150deg,#ffb36b 0%,#ff8a3d 50%,#f2632a 100%);color:var(--ink);padding:7vh 0 9vh;position:relative;overflow:hidden}
+.hero::after{content:"?";position:absolute;right:-2vw;bottom:-8vw;font-family:Anton,sans-serif;font-size:42vw;line-height:1;color:rgba(255,255,255,.28);pointer-events:none}
 .hero h1{font-size:clamp(3.4rem,11vw,8rem);margin:0 0 3vh}
 .hero h1 span{display:block}
 .hero h1 .l{color:transparent;-webkit-text-stroke:2px var(--ink)}
@@ -46,6 +46,8 @@ a{color:inherit}
 .how li{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:99px;background:rgba(255,255,255,.7);font-weight:700;font-size:.92rem}
 .how b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ac);color:#fff;font-family:Anton,sans-serif;font-weight:400}
 
+.hero .k{color:#fff}
+.hero::after{color:rgba(255,255,255,.22)!important}
 /* puzzle */
 .pz{padding:8vh 0 4vh}
 .pz-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 3vh}
@@ -83,7 +85,7 @@ html[lang="en"] .pz-head h2{font-family:"Zen Kaku Gothic New",sans-serif;font-we
 @media (max-width:760px){.rv{grid-template-columns:1fr}}
 
 /* scene */
-.scene{background:#fff3e8;color:var(--ink);padding:9vh 0;margin-top:7vh}
+.scene{background:#ffe2c6;color:var(--ink);padding:9vh 0;margin-top:7vh}
 .sc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:5vw;align-items:start}
 .sc-ref{display:inline-flex;align-items:center;gap:12px;font-family:"Shippori Mincho",serif;font-size:1rem;letter-spacing:.16em;color:#c2571f;margin:0 0 12px}
 .sc-ref::before{content:"";width:34px;height:1px;background:#c2571f}
