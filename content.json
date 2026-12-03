@@ -81,17 +81,6 @@
       "kind": "daily",
       "label": "",
       "date": "",
-      "title": "伝え方はひとつじゃない",
-      "body": "昨日初めてラップのコンサートに行きました。結構歌詞にメッセージ性がありました。色々なコミュニケーションの方法があるんだな、と考えさせられました。伝える人そして伝えたい内容、伝えたい人によってコミュニケーションを変えた方がいい事も考えないと。",
-      "question": "",
-      "title_en": "There’s More Than One Way to Communicate",
-      "body_en": "Yesterday I went to a rap concert for the first time. Many of the lyrics carried a real message. It made me think about how many different ways there are to communicate. Depending on who is speaking, what they want to say, and who they want to reach, we should think about changing the way we communicate, too."
-    },
-    {
-      "publish": "NO",
-      "kind": "daily",
-      "label": "",
-      "date": "",
       "title": "仕事を楽しむには",
       "body": "仕事をする必要がなく好きなように時間を使えるようになることはいいと思うけど何も創造的なことをすることがない人生は結構つまらないように思います。せっかくの仕事を楽しみながらするのはどうしたらいいかな？",
       "question": "",
@@ -108,6 +97,17 @@
       "question": "",
       "title_en": "How We Lived",
       "body_en": "Warren Buffett has passed away. It makes me think, once again, that what matters is not how much we leave behind, but how we lived."
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "伝え方はひとつじゃない",
+      "body": "初めてラップのコンサートに行きました。結構歌詞にメッセージ性がありました。色々なコミュニケーションの方法があるんだな、と考えさせられました。伝える人そして伝えたい内容、伝えたい人によってコミュニケーションを変えた方がいい事も考えないと。",
+      "question": "",
+      "title_en": "There’s More Than One Way to Communicate",
+      "body_en": "I went to a rap concert for the first time. Many of the lyrics carried a real message. It made me think about how many different ways there are to communicate. Depending on who is speaking, what they want to say, and who they want to reach, we should think about changing the way we communicate, too."
     }
   ],
   "videos": [
