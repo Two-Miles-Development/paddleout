@@ -19,7 +19,8 @@ non-technical, and show him what changed in plain words.
   computer has "reduce motion" turned on. Masa asked for this; don't add reduced-motion off-switches back.
 - `puzzle.html` + `puzzles.json` — Bible spot-the-difference page ("find what's off"; a short brain
   break for business people). Linked from the "Break Time" section (`#puzzle`) on the main page,
-  which shows the newest puzzle. To add a new puzzle: put the picture (without any answer panel) in
+  which always shows the first puzzle's picture as a fixed SAMPLE (it does not change with new puzzles).
+  The puzzle page has the same Google Analytics tag as `index.html`. To add a new puzzle: put the picture (without any answer panel) in
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them.
