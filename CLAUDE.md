@@ -28,7 +28,7 @@ non-technical, and show him what changed in plain words.
   clear English; translate Bible book names, e.g. マタイの福音書 7章 → Matthew 7),
   unless Masa says not to. Some sections use `_ja` for the Japanese version instead.
 - `articles`: `kind` is `daily` or `weekly`. **Newest goes at the end of the list.**
-  The latest two of each kind show on the page; older ones go to the archive.
+  The latest two of each kind show on the page, newest on top; older ones go to the archive (also newest first).
   If every article has a `date` (e.g. `2026-11-16`) they sort by date instead.
   `label` can stay empty (it becomes DAY 3 / VOL. 2 automatically).
   Paragraphs in `body` are separated by a blank line (`\n\n`); the first paragraph
