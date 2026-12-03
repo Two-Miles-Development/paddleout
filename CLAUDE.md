@@ -17,6 +17,11 @@ non-technical, and show him what changed in plain words.
   Netlify Blobs; deploy previews use a separate test total. `package.json` exists only for this.
 - Animations (cheer button, world map, Connect badge, headline) run even when a visitor's
   computer has "reduce motion" turned on. Masa asked for this; don't add reduced-motion off-switches back.
+- `puzzle.html` + `puzzles.json` — Bible spot-the-difference page. ON HOLD (draft pull request, not merged,
+  `noindex`, not in `sitemap.xml`). To add a new puzzle: put the picture (without any answer panel) in
+  `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
+  "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
+  until the visitor taps them.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
