@@ -88,3 +88,9 @@ paddleout.life is registered in Google Search Console (managed by Matt).
   (`og:`) tags. Keep the description short and in line with `hero_lead_ja` / `hero_lead`.
 - `robots.txt` and `sitemap.xml` are for search engines. If you add a new public page,
   add it to `sitemap.xml`. Draft or sample pages should carry `noindex` and stay out of it.
+
+## Google Analytics
+
+The Google Analytics tag (G-JSS8DPC0CZ, managed by Matt) is the first thing in `<head>` of
+`index.html`. It only runs on paddleout.life, so previews are not counted. Keep it at the top
+of `<head>`. A new public page needs the same tag.
