@@ -24,6 +24,15 @@ non-technical, and show him what changed in plain words.
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them.
+- `coaching.html` + `coaching.json` — Coaching Log (ON HOLD: draft pull request, `noindex`, not in
+  `sitemap.xml`). A-kun's posts are added through Claude at the TOP of `coaching.json` (Japanese + `_en`).
+  The founder's replies are NOT in the repo: he posts them on the page itself via `coaching.html?owner`
+  with the password stored as the `OWNER_KEY` environment variable in Netlify
+  (`netlify/functions/coach-reply.mjs`). `reply_sample` is only shown until he posts a real reply.
+  Visitor comments per exchange: `netlify/functions/coach-comments.mjs` (Netlify Blobs, 10 per day per
+  address, owner can hide). Previews use separate test data.
+  Drop-in guests: visitors send questions via the `coaching-request` Netlify form (emailed to the founder).
+  After review, add them to `coaching.json` with `"author": "guest"` (and optional `guest_name` / `guest_name_en`).
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
@@ -72,6 +81,7 @@ them: **if you add or rename a field, update both places**.
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
 | `contacts` | `contact` | contact form, opened by the "Contact us" button |
+| (coaching.html, direct) | `coaching-request` | Coaching Log drop-in form (hidden copy also in `index.html`) |
 
 ## Rules
 
