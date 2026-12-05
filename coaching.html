@@ -125,6 +125,37 @@ html[lang="en"] .bub blockquote{font-family:inherit;font-style:italic}
 .ed textarea{width:100%;min-height:160px;font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:10px}
 .ed .btn{margin-right:8px}
 
+.cverse{background:#fff;text-align:center;padding:12vh 0}
+.cv-k{font-family:Anton,sans-serif;letter-spacing:.42em;font-size:.8rem;color:var(--ac);margin:0 0 4vh}
+.cv-t{margin:0;font-family:"Shippori Mincho",serif;font-weight:500;font-size:clamp(1.5rem,4vw,2.6rem);line-height:1.75;letter-spacing:.08em}
+html[lang="en"] .cv-t{font-family:Georgia,serif;font-style:italic;letter-spacing:0;line-height:1.35}
+.cv-r{display:inline-flex;align-items:center;gap:16px;margin:4vh 0 0;font-family:"Shippori Mincho",serif;letter-spacing:.2em;opacity:.7}
+.cv-r::before,.cv-r::after{content:"";width:46px;height:1px;background:var(--ac)}
+.join{background:linear-gradient(140deg,#ff8a3d 0%,#ff5b2e 60%,#e8461f 100%);color:#fff;padding:10vh 0 12vh}
+.jn-hd{display:flex;align-items:center;gap:18px;margin:0 0 3vh}
+.jn-av{width:86px!important;height:86px!important;border:4px solid #fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.join h2{margin:0;font-weight:900;font-size:clamp(1.9rem,5vw,3rem);line-height:1.25}
+.jn-p{font-weight:700;font-size:1.05rem;max-width:40em;margin:0 0 4vh}
+.jn-f,.jn-done{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,4vw,40px);box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.jn-f label{display:block;font-weight:900;font-size:.9rem;margin:14px 0 6px}
+.jn-f label:first-of-type{margin-top:0}
+.jn-f label small{font-weight:700;color:var(--mute);margin-left:8px;font-size:.8rem}
+.jn-f input:not([type=checkbox]),.jn-f textarea{width:100%;font:inherit;padding:11px 13px;border:2px solid var(--line);border-radius:12px;background:var(--paper)}
+.jn-f input:focus,.jn-f textarea:focus{outline:none;border-color:var(--ac)}
+.jn-f textarea{min-height:150px;resize:vertical}
+.jn-f .hp{position:absolute;left:-9999px}
+.jn-ck{display:flex!important;gap:10px;align-items:flex-start;font-weight:700!important}
+.jn-ck input{margin-top:6px;width:18px;height:18px;accent-color:var(--ac);flex:none}
+.jn-btn{background:var(--ac);font-size:1.05rem;padding:14px 36px;margin-top:18px}
+.jn-note{font-size:.82rem;color:var(--mute);line-height:1.75;margin:16px 0 0}
+.jn-done{text-align:center}
+.jn-done b{display:block;font-family:Anton,sans-serif;font-size:3rem;color:var(--ac);line-height:1;margin-bottom:10px}
+.jn-jump{display:flex;align-items:center;gap:14px;margin:4vh 0 0;padding:14px 22px 14px 14px;border-radius:20px;background:linear-gradient(120deg,#ff8a3d,#ff5b2e);color:#fff;text-decoration:none;box-shadow:0 12px 28px rgba(255,91,46,.3);transition:transform .2s}
+.jn-jump:hover{transform:translateY(-3px)}
+.jn-jump .av{width:56px;height:56px;border:3px solid #fff}
+.jn-jump b{display:block;font-size:1.08rem}
+.jn-jump small{display:block;font-weight:700;opacity:.92}
+.msg.guest .bub{background:#fff7f1;border:2px solid #ffd2bd}
 footer{background:var(--cream);padding:6vh 5vw;text-align:center}
 footer a{color:var(--ac);font-weight:900;text-decoration:none}
 @media (max-width:600px){.msg{grid-template-columns:44px minmax(0,1fr);gap:10px}.msg.owner{grid-template-columns:minmax(0,1fr) 44px}.msg .av{width:44px;height:44px}.bub{padding:16px 18px}}
@@ -149,11 +180,35 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 <div class="cast">
 <div><span class="av" id="av-a"></span><span><b><span class="ja">Aくん</span><span class="en">A-kun</span></b><small><span class="ja">スタッフ（ノンクリスチャン）</span><span class="en">Staff member (not a Christian)</span></small></span></div>
 <div><span class="av"><img src="img/owner-face.jpg" alt=""></span><span><b><span class="ja">運営者</span><span class="en">The founder</span></b><small><span class="ja">Paddleout 運営者</span><span class="en">Founder of Paddleout</span></small></span></div>
+<div><span class="av" id="av-g"></span><span><b><span class="ja">とびいり参加</span><span class="en">Drop-in guest</span></b><small><span class="ja">あなたも参加できます</span><span class="en">You can join too</span></small></span></div>
 </div>
+<a class="jn-jump" href="#join"><span class="av" id="av-g3"></span><span><b><span class="ja">あなたも、とびいり参加しませんか？</span><span class="en">Join in as a drop-in guest!</span></b><small><span class="ja">質問や考えを送ると、運営者が公開コーチングします →</span><span class="en">Send a question or thought and get public coaching →</span></small></span></a>
 <div class="own" id="own" hidden></div>
 </div></section>
 
 <main id="main"><div class="wrap"><p class="note"><span class="ja">読み込み中…</span><span class="en">Loading…</span></p></div></main>
+
+<section class="cverse"><div class="wrap"><p class="cv-k">THE WORD</p><p class="cv-t"><span class="ja">鉄は鉄によって研がれ、<br>人はその友によって研がれる。</span><span class="en">As iron sharpens iron,<br>so one person sharpens another.</span></p><p class="cv-r"><span class="ja">箴言 27章17節</span><span class="en">Proverbs 27:17</span></p></div></section>
+
+<section class="join" id="join"><div class="wrap">
+<div class="jn-hd"><span class="av jn-av" id="av-g2"></span><div><p class="k" style="color:#fff">DROP-IN WELCOME!</p><h2><span class="ja">とびいり参加、大歓迎！</span><span class="en">Drop-ins welcome!</span></h2></div></div>
+<p class="jn-p"><span class="ja">Aくんのように、あなたも公開コーチングを受けてみませんか？ 仕事や生活の中の質問、悩み、自分なりの考えなど、なんでも送ってください。運営者に届き、内容を確認したうえで、「とびいり参加」としてこのページに掲載し、運営者がコメントします。</span><span class="en">Would you like public coaching too, like A-kun? Send us a question, a struggle, or your own thoughts about work or life. It goes to the founder, and after review it may be posted on this page as a “drop-in guest,” with the founder’s response.</span></p>
+<form class="jn-f" id="jf" name="coaching-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+<input type="hidden" name="form-name" value="coaching-request"><input type="hidden" name="lang" id="jf-lang" value="ja">
+<p class="hp"><label>bot<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="jf-name"><span class="ja">掲載するときのお名前（ニックネーム可）</span><span class="en">Name to show (nickname is fine)</span><small><span class="ja">任意・空欄なら「とびいり参加」</span><span class="en">optional</span></small></label>
+<input id="jf-name" name="name" maxlength="40">
+<label for="jf-email"><span class="ja">メールアドレス</span><span class="en">Email</span><small><span class="ja">任意・掲載しません</span><span class="en">optional, never shown</span></small></label>
+<input id="jf-email" name="email" type="email" autocomplete="email">
+<label for="jf-text"><span class="ja">質問・考えていること</span><span class="en">Your question or thoughts</span></label>
+<textarea id="jf-text" name="message" maxlength="4000" required></textarea>
+<label class="jn-ck"><input type="checkbox" name="agree" value="yes" id="jf-ok"><span><span class="ja">内容がこのページに公開される場合があることに同意します</span><span class="en">I agree that this may be published on this page</span></span></label>
+<button class="btn jn-btn" type="submit"><span class="ja">送信する</span><span class="en">Send</span></button>
+<p class="jn-note"><span class="ja">※ 送信内容は運営者に届きます。誹謗中傷を含むものや、公開するのに適切でないと運営者が判断したものは掲載しません。すべての投稿が掲載されるとは限りません。掲載する際、文章を読みやすく整えることがあります。</span><span class="en">* Your message goes to the founder. Anything containing personal attacks, or that the founder judges inappropriate to publish, will not be posted. Not every submission will be published, and we may lightly edit for readability.</span></p>
+<p class="err" id="jf-e" hidden></p>
+</form>
+<div class="jn-done" id="jf-done" hidden><b>THANK YOU!</b><p><span class="ja">送信しました。ありがとうございます！ 掲載されたら、このページでご確認ください。</span><span class="en">Sent. Thank you! If it’s published, you’ll find it on this page.</span></p></div>
+</div></section>
 
 <footer><p><a href="/">← paddleout.life</a></p></footer>
 
@@ -163,9 +218,9 @@ var $=function(id){return document.getElementById(id)};
 var L='ja',P=[],REPLIES={},COUNTS={},OPEN={},CMS={},KEY='';
 var OWNER=/[?&]owner\b/.test(location.search);
 var AVA='<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#cfe9f0"/><path d="M10 64c2-13 11-19 22-19s20 6 22 19z" fill="#2e6f8e"/><path d="M27 45h10l-5 7z" fill="#fff"/><circle cx="32" cy="29" r="13" fill="#f2c7a5"/><path d="M19 28c0-10 6-15 13-15 8 0 14 5 13 14-3-4-7-6-12-6-5 0-10 2-14 7z" fill="#2b2420"/><circle cx="27" cy="30" r="1.6" fill="#2b2420"/><circle cx="37" cy="30" r="1.6" fill="#2b2420"/><path d="M28 36c2 2 6 2 8 0" stroke="#2b2420" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="23" cy="34" r="2.2" fill="#f4a59a" opacity=".55"/><circle cx="41" cy="34" r="2.2" fill="#f4a59a" opacity=".55"/></svg>';
-$('av-a').innerHTML=AVA;
+$('av-a').innerHTML=AVA;var GUEST='<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#ffe1cf"/><path d="M10 64c2-13 11-19 22-19s20 6 22 19z" fill="#ff5b2e"/><circle cx="32" cy="29" r="13" fill="#f2c7a5"/><path d="M18 27c1-9 7-14 14-14s14 5 14 14c-4-3-9-4-14-4s-10 1-14 4z" fill="#5a3a26"/><path d="M17 25c2-11 28-11 30 0" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/><circle cx="27" cy="30" r="1.6" fill="#2b2420"/><circle cx="37" cy="30" r="1.6" fill="#2b2420"/><path d="M27 35.5c3 3 7 3 10 0" stroke="#2b2420" stroke-width="1.8" fill="none" stroke-linecap="round"/><text x="51" y="17" font-family="Anton,sans-serif" font-size="13" fill="#ff5b2e">!</text></svg>';$('av-g').innerHTML=GUEST;$('av-g2').innerHTML=GUEST;$('av-g3').innerHTML=GUEST;
 var T={
- a:['Aくん','A-kun'],a2:['スタッフ','Staff'],o:['運営者','The founder'],o2:['Paddleout 運営者','Founder'],
+ a:['Aくん','A-kun'],a2:['スタッフ','Staff'],g:['とびいり参加','Drop-in guest'],g2:['一般の方','Guest'],o:['運営者','The founder'],o2:['Paddleout 運営者','Founder'],
  sample:['サンプル','SAMPLE'],wait:['運営者のコメントは、まもなく掲載します。','The founder’s comment is coming soon.'],
  jaonly:['（英語版はまだありません）','(Japanese only for now)'],
  more:['続きを読む ↓','Read more ↓'],less:['閉じる ↑','Show less ↑'],
@@ -191,7 +246,7 @@ function render(){
  var h=P.map(function(p,i){var n=P.length-i,r=replyOf(p),stx=L==='en'?(p.staff_en||p.staff):p.staff,rtx=r?(L==='en'?(r.text_en||r.text):r.text):'';
   var jaOnly=r&&L==='en'&&!r.text_en;
   return'<article class="ex" id="ex-'+esc(p.id)+'"><div class="ex-hd"><div><span class="ex-no">'+fmtD(p.date)+'</span><h2>'+esc(L==='en'?(p.title_en||p.title):p.title)+'</h2></div></div>'
-  +'<div class="msg"><span class="av">'+AVA+'</span><div><p class="who">'+t('a')+'<small>'+t('a2')+'</small></p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
+  +'<div class="msg'+(p.author==='guest'?' guest':'')+'"><span class="av">'+(p.author==='guest'?GUEST:AVA)+'</span><div><p class="who">'+(p.author==='guest'?esc(p.guest_name||t('g'))+'<small>'+t('g')+'</small>':t('a')+'<small>'+t('a2')+'</small>')+'</p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
   +'<div class="msg owner"><span class="av"><img src="img/owner-face.jpg" alt=""></span><div><p class="who">'+(r&&r.sample?'<span class="tag">'+t('sample')+'</span> ':'')+t('o')+'<small>'+t('o2')+'</small></p>'
   +(r?'<div class="bub">'+(jaOnly?'<span class="jaonly">'+t('jaonly')+'</span>':'')+rich(rtx)+'</div>':'<div class="bub wait">'+t('wait')+'</div>')
   +(KEY?editor(p):'')+'</div></div>'
@@ -219,6 +274,13 @@ document.addEventListener('submit',function(e){var f=e.target.closest('[data-for
  btn.disabled=true;btn.textContent=t('sending');
  api('/api/coach-comments',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({post:id,name:f.name.value.trim(),text:text,website:f.website.value})}).then(function(d){CMS[id]=d.comments;COUNTS[id]=d.comments.length;refresh(id);var m2=$('cm-'+id).querySelector('[data-msg]');m2.className='ok';m2.textContent=t('cmOk')}).catch(function(err){btn.disabled=false;btn.textContent=t('send');m.className='err';m.textContent=err&&err.error==='limit'?t('eLimit'):err&&err.error==='too_short'?t('eShort'):t('eNet')})});
 
+(function(){var f=$('jf');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var er=$('jf-e');er.hidden=true;var tx=$('jf-text').value.trim(),em=$('jf-email').value.trim();
+ function bad(m){er.textContent=m;er.hidden=false}
+ if(tx.length<5)return bad(L==='en'?'Please write your question or thoughts.':'質問や考えを書いてください。');
+ if(em&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))return bad(L==='en'?'Please check your email address.':'メールアドレスの形式をご確認ください。');
+ if(!$('jf-ok').checked)return bad(L==='en'?'Please tick the box to agree.':'公開についての同意にチェックを入れてください。');
+ $('jf-lang').value=L;var b=f.querySelector('.jn-btn');b.disabled=true;
+ fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){if(!r.ok)throw 0;f.hidden=true;$('jf-done').hidden=false}).catch(function(){b.disabled=false;bad(t('eNet'))})})})();
 function ownerPanel(){var o=$('own');if(!OWNER)return;o.hidden=false;
  if(KEY){o.innerHTML='<h3>'+(L==='en'?'Owner mode is on':'運営者モード中')+'</h3><p class="note" style="margin:0">'+(L==='en'?'You can write or edit your comment under each post, and hide visitor comments.':'各投稿の下でコメントを書いたり直したり、みんなのコメントを非表示にしたりできます。')+'</p><button type="button" class="btn" id="own-out" style="margin:10px 0 0">'+(L==='en'?'Log out':'ログアウト')+'</button>';$('own-out').onclick=function(){KEY='';try{sessionStorage.removeItem('coach-key')}catch(x){}ownerPanel();render()};return}
  o.innerHTML='<h3>'+(L==='en'?'Owner login':'運営者ログイン')+'</h3><form id="own-f"><input type="password" id="own-k" autocomplete="current-password" placeholder="'+(L==='en'?'Password':'パスワード')+'"><button class="btn" type="submit">'+(L==='en'?'Log in':'ログイン')+'</button><p class="err" id="own-e"></p></form>';

@@ -31,6 +31,8 @@ non-technical, and show him what changed in plain words.
   (`netlify/functions/coach-reply.mjs`). `reply_sample` is only shown until he posts a real reply.
   Visitor comments per exchange: `netlify/functions/coach-comments.mjs` (Netlify Blobs, 10 per day per
   address, owner can hide). Previews use separate test data.
+  Drop-in guests: visitors send questions via the `coaching-request` Netlify form (emailed to the founder).
+  After review, add them to `coaching.json` with `"author": "guest"` (and optional `guest_name`).
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
@@ -79,6 +81,7 @@ them: **if you add or rename a field, update both places**.
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
 | `contacts` | `contact` | contact form, opened by the "Contact us" button |
+| (coaching.html, direct) | `coaching-request` | Coaching Log drop-in form (hidden copy also in `index.html`) |
 
 ## Rules
 
