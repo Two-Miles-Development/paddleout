@@ -20,7 +20,7 @@ gtag('js',new Date());gtag('config','G-JSS8DPC0CZ');})();
 :root{--ink:#141210;--paper:#fbf8f3;--cream:#f4efe8;--ac:#ff5b2e;--navy:#0a4357;--sky:#e7f3f6;--mute:#6b645c;--line:#e6ddd0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;line-height:1.9;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;line-height:1.9;-webkit-text-size-adjust:100%}
 html[lang="ja"] .en,html[lang="en"] .ja{display:none!important}
 .a{font-family:Anton,"Zen Kaku Gothic New",sans-serif;font-weight:400;text-transform:uppercase;line-height:.9}
 :focus-visible{outline:3px solid var(--ac);outline-offset:3px}
@@ -36,11 +36,16 @@ a{color:inherit}
 .lang button{font:inherit;font-weight:900;font-size:.82rem;padding:6px 13px;border-radius:99px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
 
-.hero{padding:9vh 0 7vh;background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:12vh 0 6vh}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 18%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,.05) 40%,rgba(10,30,45,.75) 100%)}
+.hero-in{position:relative;z-index:1;width:100%}
+.hero .k{color:#ffd23f}
+.intro{padding:6vh 0 2vh;background:#fff}
+.intro .lead{font-weight:700;font-size:1.06rem;max-width:40em;margin:0;line-height:2}
 .hero h1{font-size:clamp(3.6rem,12vw,8.4rem);margin:0 0 3vh}
 .hero h1 span{display:block}
-.hero h1 .l{color:transparent;-webkit-text-stroke:2px var(--ink)}
-.hero .lead{font-weight:700;font-size:1.08rem;max-width:36em;margin:0}
+.hero h1 .l{color:transparent;-webkit-text-stroke:2px #fff}
 .cast{display:flex;flex-wrap:wrap;gap:14px;margin:5vh 0 0}
 .cast div{display:flex;align-items:center;gap:12px;background:#fff;border-radius:99px;padding:6px 20px 6px 6px;box-shadow:0 4px 16px rgba(20,18,16,.06)}
 .cast b{display:block;font-size:.95rem;line-height:1.3}
@@ -52,8 +57,8 @@ a{color:inherit}
 .how b{color:var(--ink)}
 
 /* exchange */
-.ex{padding:5vh 0 7vh}
-.ex+.ex{border-top:1px solid var(--line)}
+main{background:linear-gradient(180deg,#fff 0%,var(--sky) 18%,var(--sky) 100%);padding:4vh 0 10vh}
+.ex{background:var(--paper);border-radius:26px;padding:clamp(22px,4vw,44px);margin:0 0 5vh;box-shadow:0 18px 40px rgba(10,67,87,.08)}
 .ex-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:0 0 3vh}
 .ex-no{font-family:Anton,sans-serif;letter-spacing:.12em;color:var(--ac);font-size:.95rem}
 .ex-hd h2{margin:4px 0 0;font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.4}
@@ -81,11 +86,13 @@ html[lang="en"] .bub blockquote{font-family:inherit;font-style:italic}
 .jaonly{display:block;font-size:.78rem;opacity:.7;margin-bottom:8px}
 
 /* comments */
-.cm{margin:26px 0 0;background:#fff;border-radius:18px;box-shadow:0 1px 0 var(--line)}
+.cm{margin:30px 0 0;background:#fff;border-radius:18px;border:2px solid var(--ac)}
 .cm-t{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;font:inherit;font-weight:900;padding:16px 22px;border:0;background:none;cursor:pointer;color:var(--ink);text-align:left}
 .cm-t i{font-style:normal;display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 8px;border-radius:99px;background:var(--ac);color:#fff;font-size:.85rem;margin-left:8px}
-.cm-t span.ar{font-size:1.2rem;transition:transform .2s}
-.cm-t[aria-expanded="true"] span.ar{transform:rotate(180deg)}
+.cm-tt b{display:block;font-size:1.05rem}
+.cm-tt small{display:block;font-weight:700;color:var(--mute);font-size:.85rem;margin-top:2px}
+.cm-go{flex:none;background:var(--ac);color:#fff;font-size:.85rem;padding:8px 16px;border-radius:99px;white-space:nowrap}
+.cm-t[aria-expanded="true"] .cm-go{background:var(--cream);color:var(--ink)}
 .cm-b{padding:0 22px 22px}
 .cm-b[hidden]{display:none}
 .cm-list{list-style:none;margin:0 0 18px;padding:0}
@@ -131,17 +138,20 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 </header>
 
 <section class="hero">
-<div class="wrap">
+<img class="hero-bg" src="img/coaching.jpg" alt="A coach showing a young baseball player how to hold the bat">
+<div class="wrap hero-in">
 <p class="k"><span class="ja">是々非々のコーチング</span><span class="en">Honest coaching, case by case</span></p>
 <h1 class="a"><span>Coaching</span><span class="l">Log.</span></h1>
-<p class="lead"><span class="ja">スタッフのAくんが、そのとき自分なりに考え抜いた本音を投稿します。それに対して、運営者が忖度なく、是々非々でコメントします。うなずける言葉も、少し浅い言葉も、あとから見れば変わっていく考えも、そのまま。リアルなコーチングと成長の記録から、あなた自身の働き方や生き方を重ねて考えてみてください。</span><span class="en">A-kun, one of our staff, posts what he honestly thinks, after thinking it through in his own way. The founder then responds candidly, agreeing where he agrees and pushing back where he doesn’t. Insightful words, shallow ones, and views that change over time are all left as they are. As you read this real record of coaching and growth, we hope you’ll see something of your own work and life in it.</span></p>
+</div>
+</section>
+<section class="intro"><div class="wrap">
+<p class="lead"><span class="ja">スタッフのAくんが、仕事やプライベートに関わらず、日々感じたことや考えたことを、自分なりに考え抜いて投稿します。うなずけることも、あとから読み返すと顔を覆いたくなるような浅いことも（笑）、そのまま載せています。それに対して、運営者が忖度なく、是々非々でコメントします。運営者によるリアルなコーチングと、スタッフの考え方の変化や成長の記録から、あなた自身の働き方や生き方を重ねて考えてみてください。</span><span class="en">A-kun, one of our staff, posts what he has felt and thought about all kinds of things, at work and in life, after thinking them through in his own way. Some posts will make you nod; others, looking back, are so shallow he’ll want to hide his face (ha!). We leave them all as they are. The founder then responds candidly, agreeing where he agrees and pushing back where he doesn’t. As you follow this real coaching, and how the staff member’s thinking changes and grows, we hope you’ll see something of your own work and life in it.</span></p>
 <div class="cast">
 <div><span class="av" id="av-a"></span><span><b><span class="ja">Aくん</span><span class="en">A-kun</span></b><small><span class="ja">スタッフ（ノンクリスチャン）</span><span class="en">Staff member (not a Christian)</span></small></span></div>
 <div><span class="av"><img src="img/owner-face.jpg" alt=""></span><span><b><span class="ja">運営者</span><span class="en">The founder</span></b><small><span class="ja">Paddleout 運営者</span><span class="en">Founder of Paddleout</span></small></span></div>
 </div>
 <div class="own" id="own" hidden></div>
-</div>
-</section>
+</div></section>
 
 <main id="main"><div class="wrap"><p class="note"><span class="ja">読み込み中…</span><span class="en">Loading…</span></p></div></main>
 
@@ -159,8 +169,8 @@ var T={
  sample:['サンプル','SAMPLE'],wait:['運営者のコメントは、まもなく掲載します。','The founder’s comment is coming soon.'],
  jaonly:['（英語版はまだありません）','(Japanese only for now)'],
  more:['続きを読む ↓','Read more ↓'],less:['閉じる ↑','Show less ↑'],
- cm:['みんなのコメント','Comments'],cmEmpty:['まだコメントはありません。最初のひとことをどうぞ。','No comments yet. Be the first.'],
- name:['お名前','Name'],opt:['任意','optional'],text:['感じたこと・考えたこと','What did this make you think?'],
+ cm:['このやりとりへのコメント','Comments on this exchange'],cmSub:['意見・共感・感想など、感じたことをここに書いてください。','Agree, disagree, relate? Share your thoughts here.'],cmGo:['コメントを書く・読む ↓','Read & write ↓'],cmEmpty:['まだコメントはありません。最初のひとことをどうぞ。','No comments yet. Be the first.'],
+ name:['お名前','Name'],opt:['任意','optional'],text:['このやりとりへの意見・共感・感想','Your thoughts on this exchange'],
  send:['コメントする','Post comment'],sending:['送信中…','Sending…'],anon:['匿名','Anonymous'],
  cmNote:['コメントはこのページに公開されます。ほかの方を傷つける内容は、運営者が非表示にすることがあります。','Comments are public. The founder may hide comments that are hurtful to others.'],
  cmOk:['コメントを投稿しました。ありがとうございます！','Thanks! Your comment has been posted.'],
@@ -180,12 +190,12 @@ function replyOf(p){var r=REPLIES[p.id];if(r&&r.text)return{text:r.text,text_en:
 function render(){
  var h=P.map(function(p,i){var n=P.length-i,r=replyOf(p),stx=L==='en'?(p.staff_en||p.staff):p.staff,rtx=r?(L==='en'?(r.text_en||r.text):r.text):'';
   var jaOnly=r&&L==='en'&&!r.text_en;
-  return'<article class="ex" id="ex-'+esc(p.id)+'"><div class="ex-hd"><div><span class="ex-no">'+t('no',n)+'</span><h2>'+esc(L==='en'?(p.title_en||p.title):p.title)+'</h2></div><span class="ex-date">'+fmtD(p.date)+'</span></div>'
+  return'<article class="ex" id="ex-'+esc(p.id)+'"><div class="ex-hd"><div><span class="ex-no">'+fmtD(p.date)+'</span><h2>'+esc(L==='en'?(p.title_en||p.title):p.title)+'</h2></div></div>'
   +'<div class="msg"><span class="av">'+AVA+'</span><div><p class="who">'+t('a')+'<small>'+t('a2')+'</small></p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
   +'<div class="msg owner"><span class="av"><img src="img/owner-face.jpg" alt=""></span><div><p class="who">'+(r&&r.sample?'<span class="tag">'+t('sample')+'</span> ':'')+t('o')+'<small>'+t('o2')+'</small></p>'
   +(r?'<div class="bub">'+(jaOnly?'<span class="jaonly">'+t('jaonly')+'</span>':'')+rich(rtx)+'</div>':'<div class="bub wait">'+t('wait')+'</div>')
   +(KEY?editor(p):'')+'</div></div>'
-  +'<section class="cm"><button type="button" class="cm-t" data-cm="'+esc(p.id)+'" aria-expanded="'+(OPEN[p.id]?'true':'false')+'"><span>💬 '+t('cm')+'<i>'+(COUNTS[p.id]||0)+'</i></span><span class="ar" aria-hidden="true">⌄</span></button><div class="cm-b" id="cm-'+esc(p.id)+'"'+(OPEN[p.id]?'':' hidden')+'>'+cmBody(p.id)+'</div></section></article>'}).join('');
+  +'<section class="cm"><button type="button" class="cm-t" data-cm="'+esc(p.id)+'" aria-expanded="'+(OPEN[p.id]?'true':'false')+'"><span class="cm-tt"><b>💬 '+t('cm')+'<i>'+(COUNTS[p.id]||0)+'</i></b><small>'+t('cmSub')+'</small></span><span class="cm-go">'+t('cmGo')+'</span></button><div class="cm-b" id="cm-'+esc(p.id)+'"'+(OPEN[p.id]?'':' hidden')+'>'+cmBody(p.id)+'</div></section></article>'}).join('');
  $('main').innerHTML='<div class="wrap">'+h+'</div>';
  document.querySelectorAll('[data-clip]').forEach(function(b){if(b.scrollHeight<=b.clientHeight+8){b.classList.remove('clip');b.nextElementSibling.hidden=true}});
 }
