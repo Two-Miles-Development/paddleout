@@ -202,9 +202,9 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 <input id="jf-email" name="email" type="email" autocomplete="email">
 <label for="jf-text"><span class="ja">質問・考えていること</span><span class="en">Your question or thoughts</span></label>
 <textarea id="jf-text" name="message" maxlength="4000" required></textarea>
-<label class="jn-ck"><input type="checkbox" name="agree" value="yes" id="jf-ok"><span><span class="ja">内容がこのページに公開される場合があることに同意します</span><span class="en">I agree that this may be published on this page</span></span></label>
+<label class="jn-ck"><input type="checkbox" name="agree" value="yes" id="jf-ok"><span><span class="ja">内容がこのページに日本語と英語で公開される場合があることに同意します</span><span class="en">I agree that this may be published on this page in Japanese and English</span></span></label>
 <button class="btn jn-btn" type="submit"><span class="ja">送信する</span><span class="en">Send</span></button>
-<p class="jn-note"><span class="ja">※ 送信内容は運営者に届きます。誹謗中傷を含むものや、公開するのに適切でないと運営者が判断したものは掲載しません。すべての投稿が掲載されるとは限りません。掲載する際、文章を読みやすく整えることがあります。</span><span class="en">* Your message goes to the founder. Anything containing personal attacks, or that the founder judges inappropriate to publish, will not be posted. Not every submission will be published, and we may lightly edit for readability.</span></p>
+<p class="jn-note"><span class="ja">※ 送信内容は運営者に届きます。誹謗中傷を含むものや、公開するのに適切でないと運営者が判断したものは掲載しません。すべての投稿が掲載されるとは限りません。掲載する際、文章を読みやすく整えることがあります。掲載される投稿と運営者のコメントは、日本語と英語の両方で公開されます（英語版はこちらで翻訳します）。</span><span class="en">* Your message goes to the founder. Anything containing personal attacks, or that the founder judges inappropriate to publish, will not be posted. Not every submission will be published, and we may lightly edit for readability. Published posts and the founder’s replies appear in both Japanese and English (we will translate them).</span></p>
 <p class="err" id="jf-e" hidden></p>
 </form>
 <div class="jn-done" id="jf-done" hidden><b>THANK YOU!</b><p><span class="ja">送信しました。ありがとうございます！ 掲載されたら、このページでご確認ください。</span><span class="en">Sent. Thank you! If it’s published, you’ll find it on this page.</span></p></div>
@@ -246,7 +246,7 @@ function render(){
  var h=P.map(function(p,i){var n=P.length-i,r=replyOf(p),stx=L==='en'?(p.staff_en||p.staff):p.staff,rtx=r?(L==='en'?(r.text_en||r.text):r.text):'';
   var jaOnly=r&&L==='en'&&!r.text_en;
   return'<article class="ex" id="ex-'+esc(p.id)+'"><div class="ex-hd"><div><span class="ex-no">'+fmtD(p.date)+'</span><h2>'+esc(L==='en'?(p.title_en||p.title):p.title)+'</h2></div></div>'
-  +'<div class="msg'+(p.author==='guest'?' guest':'')+'"><span class="av">'+(p.author==='guest'?GUEST:AVA)+'</span><div><p class="who">'+(p.author==='guest'?esc(p.guest_name||t('g'))+'<small>'+t('g')+'</small>':t('a')+'<small>'+t('a2')+'</small>')+'</p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
+  +'<div class="msg'+(p.author==='guest'?' guest':'')+'"><span class="av">'+(p.author==='guest'?GUEST:AVA)+'</span><div><p class="who">'+(p.author==='guest'?esc((L==='en'?(p.guest_name_en||p.guest_name):p.guest_name)||t('g'))+'<small>'+t('g')+'</small>':t('a')+'<small>'+t('a2')+'</small>')+'</p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
   +'<div class="msg owner"><span class="av"><img src="img/owner-face.jpg" alt=""></span><div><p class="who">'+(r&&r.sample?'<span class="tag">'+t('sample')+'</span> ':'')+t('o')+'<small>'+t('o2')+'</small></p>'
   +(r?'<div class="bub">'+(jaOnly?'<span class="jaonly">'+t('jaonly')+'</span>':'')+rich(rtx)+'</div>':'<div class="bub wait">'+t('wait')+'</div>')
   +(KEY?editor(p):'')+'</div></div>'

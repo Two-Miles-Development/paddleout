@@ -3,6 +3,20 @@
   "posts": [
     {
       "publish": "YES",
+      "id": "2026-12-butterfly",
+      "date": "2026-12-06",
+      "author": "guest",
+      "guest_name": "ダックスフンド",
+      "guest_name_en": "Dachshund",
+      "title": "人間の役目はなんだろう",
+      "title_en": "What Is the Role of Human Beings?",
+      "staff": "蝶がメキシコからアメリカに渡って産卵し、それを繰り返してカナダに到着する。そしてメキシコに戻る。それをひたすら繰り返している。\n\nこうしたいああしたいと、運命に逆らっているのは人間だけ。人間以外は、太古から役目を果たしている。人間の役目はなんだろう。",
+      "staff_en": "Butterflies cross from Mexico into the United States to lay their eggs, repeat that again and again until they reach Canada, and then return to Mexico. They just keep repeating this, over and over.\n\nOnly human beings go against their fate, saying “I want to do this, I want to do that.” Everything other than humans has been fulfilling its role since ancient times. What is the role of human beings?",
+      "reply_sample": "とても素敵な問いですね。オオカバマダラ（モナーク蝶）の旅は、何世代もかけて受け継がれていくそうです。どの一匹も旅の全体を見ることはないのに、それぞれが自分の区間をきちんと飛んでいる。本当に不思議で、美しいことだと思います。\n\nただ、「運命に逆らっているのは人間だけ」というところは、少し見方を変えてみてもいいかもしれません。人間が「こうしたい、ああしたい」と願うこと自体は、悪いことではないと思うんです。考え、選び、悩み、何かを生み出す。それは、人間だけに与えられた大切な力です。\n\n聖書には、人は神様のかたちに似せて造られた、と書かれています。蝶は本能のままに役目を果たします。人間は、自分で選ぶ自由を与えられている。だからこそ、その自由を何のために使うのかが問われるのだと思います。\n\nわたしは、人間の役目は「愛すること」だと思っています。神様を愛し、目の前の人を大切にする。仕事も、家族も、日々の小さな選択も、その役目を果たす場所です。蝶が自分の区間を飛ぶように、わたしたちも、与えられた場所で自分の区間を精一杯生きればいい。そう思うと、少し肩の力が抜けませんか。\n\n> 神はご自分のかたちとして人を創造された。\n— 創世記 1章27節",
+      "reply_sample_en": "What a beautiful question. I’ve heard that the monarch butterfly’s journey is passed down over several generations. Not one butterfly ever sees the whole trip, yet each one faithfully flies its own stretch. It really is a mysterious and beautiful thing.\n\nBut the part about “only human beings go against their fate” might be worth looking at from a slightly different angle. I don’t think it’s a bad thing in itself for people to wish, “I want to do this, I want to do that.” To think, to choose, to struggle, to create something: that is a precious ability given only to human beings.\n\nThe Bible says that people were made in the image of God. Butterflies fulfill their role by instinct. Human beings have been given the freedom to choose. That’s exactly why the question is what we use that freedom for.\n\nI believe the role of human beings is to love: to love God and to care for the person in front of us. Our work, our families and the small choices we make each day are all places to fulfill that role. Just as a butterfly flies its own stretch, we can live our own stretch to the fullest, right where we’ve been placed. Thinking of it that way, doesn’t it take a little weight off your shoulders?\n\n> So God created mankind in his own image.\n— Genesis 1:27"
+    },
+    {
+      "publish": "YES",
       "id": "2026-12-apology",
       "date": "2026-12-05",
       "title": "誰かの代わりに謝ること",

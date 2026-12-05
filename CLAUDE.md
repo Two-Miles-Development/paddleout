@@ -32,7 +32,7 @@ non-technical, and show him what changed in plain words.
   Visitor comments per exchange: `netlify/functions/coach-comments.mjs` (Netlify Blobs, 10 per day per
   address, owner can hide). Previews use separate test data.
   Drop-in guests: visitors send questions via the `coaching-request` Netlify form (emailed to the founder).
-  After review, add them to `coaching.json` with `"author": "guest"` (and optional `guest_name`).
+  After review, add them to `coaching.json` with `"author": "guest"` (and optional `guest_name` / `guest_name_en`).
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
