@@ -24,6 +24,13 @@ non-technical, and show him what changed in plain words.
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them.
+- `coaching.html` + `coaching.json` — Coaching Log (ON HOLD: draft pull request, `noindex`, not in
+  `sitemap.xml`). A-kun's posts are added through Claude at the TOP of `coaching.json` (Japanese + `_en`).
+  The founder's replies are NOT in the repo: he posts them on the page itself via `coaching.html?owner`
+  with the password stored as the `OWNER_KEY` environment variable in Netlify
+  (`netlify/functions/coach-reply.mjs`). `reply_sample` is only shown until he posts a real reply.
+  Visitor comments per exchange: `netlify/functions/coach-comments.mjs` (Netlify Blobs, 10 per day per
+  address, owner can hide). Previews use separate test data.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
