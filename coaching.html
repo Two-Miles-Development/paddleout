@@ -159,6 +159,45 @@ html[lang="en"] .cv-t{font-family:Georgia,serif;font-style:italic;letter-spacing
 footer{background:var(--cream);padding:6vh 5vw;text-align:center}
 footer a{color:var(--ac);font-weight:900;text-decoration:none}
 @media (max-width:600px){.msg{grid-template-columns:44px minmax(0,1fr);gap:10px}.msg.owner{grid-template-columns:minmax(0,1fr) 44px}.msg .av{width:44px;height:44px}.bub{padding:16px 18px}}
+
+/* ===== bold look ===== */
+body{background:#0d171d}
+.top{position:sticky;top:0;z-index:20;background:rgba(13,23,29,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.brand{color:#fff}.brand .mk{background:#fff}
+.lang button{border-color:#fff;color:#fff}.lang button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.hero{min-height:86vh}
+.hero::after{background:linear-gradient(180deg,rgba(13,23,29,.15) 0%,rgba(13,23,29,.05) 35%,rgba(13,23,29,.92) 100%)}
+.hero h1{font-size:clamp(4.4rem,15vw,11rem);letter-spacing:.01em}
+.hero h1 .l{-webkit-text-stroke:2px var(--ac)}
+.tick{background:var(--ac);color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0}
+.tick-in{display:inline-flex;gap:22px;align-items:center;animation:tick 32s linear infinite;font-family:Anton,sans-serif;letter-spacing:.14em;font-size:1.05rem}
+.tick-in i{font-style:normal;opacity:.7}
+@keyframes tick{to{transform:translateX(-50%)}}
+.intro{background:#0d171d;color:#e9eef0;padding:9vh 0 7vh}
+.intro .lead{font-size:1.1rem;font-weight:500;color:#cfd9dd}
+.cast div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);box-shadow:none;color:#fff}
+.cast small{color:rgba(255,255,255,.6)}
+.mhd{background:#0d171d;color:#fff;padding:4vh 0 2vh}
+.mhd-k{font-family:Anton,sans-serif;letter-spacing:.42em;font-size:.8rem;color:var(--ac);margin:0 0 14px}
+.mhd h2{font-size:clamp(3rem,9vw,6rem);margin:0}
+.mhd h2 span{display:block}.mhd h2 .l{color:transparent;-webkit-text-stroke:2px #fff}
+main{background:#0d171d;padding:4vh 0 12vh}
+.ex{position:relative;background:#fff;border-radius:28px;box-shadow:0 30px 70px rgba(0,0,0,.35);overflow:hidden}
+.ex::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(var(--ac),#ffb36b)}
+.ex::after{content:"“";position:absolute;right:20px;top:-40px;font-family:Georgia,serif;font-size:14rem;line-height:1;color:rgba(255,91,46,.07);pointer-events:none}
+.ex-no{display:inline-block;background:var(--ink);color:#fff;padding:3px 12px;border-radius:99px;font-size:.85rem}
+.ex-hd h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-top:12px}
+.lb{font-family:Anton,sans-serif;letter-spacing:.24em;font-size:.72rem;color:var(--mute);margin:0 0 8px 74px}
+.lb-o{text-align:right;margin:26px 74px 8px 0;color:var(--ac)}
+.bub{border:1px solid var(--line);box-shadow:none}
+.msg.owner .bub{background:linear-gradient(150deg,#0f2e3c 0%,#0a4357 100%);border:0;box-shadow:0 18px 40px rgba(10,67,87,.3)}
+.msg .av{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--line)}
+.msg.owner .av{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ac)}
+.cverse{background:#0d171d;color:#fff;border-top:1px solid rgba(255,255,255,.08)}
+.cv-r{opacity:.75}
+footer{background:#0d171d;border-top:1px solid rgba(255,255,255,.08)}
+.own{color:var(--ink)}
+@media (max-width:600px){.lb{margin-left:54px}.lb-o{margin-right:54px}.ex::after{font-size:9rem}}
 </style>
 </head>
 <body>
@@ -175,6 +214,7 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 <h1 class="a"><span>Coaching</span><span class="l">Log.</span></h1>
 </div>
 </section>
+<div class="tick" aria-hidden="true"><div class="tick-in"><span>REAL TALK</span><i>✦</i><span>HONEST COACHING</span><i>✦</i><span>NO FILTER</span><i>✦</i><span>GROWTH IN PUBLIC</span><i>✦</i><span>REAL TALK</span><i>✦</i><span>HONEST COACHING</span><i>✦</i><span>NO FILTER</span><i>✦</i><span>GROWTH IN PUBLIC</span><i>✦</i><span>REAL TALK</span><i>✦</i><span>HONEST COACHING</span><i>✦</i><span>NO FILTER</span><i>✦</i><span>GROWTH IN PUBLIC</span><i>✦</i><span>REAL TALK</span><i>✦</i><span>HONEST COACHING</span><i>✦</i><span>NO FILTER</span><i>✦</i><span>GROWTH IN PUBLIC</span><i>✦</i></div></div>
 <section class="intro"><div class="wrap">
 <p class="lead"><span class="ja">スタッフのAくんが、仕事やプライベートに関わらず、日々感じたことや考えたことを、自分なりに考え抜いて投稿します。うなずけることも、あとから読み返すと顔を覆いたくなるような浅いことも（笑）、そのまま載せています。それに対して、運営者が忖度なく、是々非々でコメントします。運営者によるリアルなコーチングと、スタッフの考え方の変化や成長の記録から、あなた自身の働き方や生き方を重ねて考えてみてください。</span><span class="en">A-kun, one of our staff, posts what he has felt and thought about all kinds of things, at work and in life, after thinking them through in his own way. Some posts will make you nod; others, looking back, are so shallow he’ll want to hide his face (ha!). We leave them all as they are. The founder then responds candidly, agreeing where he agrees and pushing back where he doesn’t. As you follow this real coaching, and how the staff member’s thinking changes and grows, we hope you’ll see something of your own work and life in it.</span></p>
 <div class="cast">
@@ -186,6 +226,7 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 <div class="own" id="own" hidden></div>
 </div></section>
 
+<div class="mhd"><div class="wrap"><p class="mhd-k">THE LOG</p><h2 class="a"><span>Real</span><span class="l">exchanges.</span></h2></div></div>
 <main id="main"><div class="wrap"><p class="note"><span class="ja">読み込み中…</span><span class="en">Loading…</span></p></div></main>
 
 <section class="cverse"><div class="wrap"><p class="cv-k">THE WORD</p><p class="cv-t"><span class="ja">鉄は鉄によって研がれ、<br>人はその友によって研がれる。</span><span class="en">As iron sharpens iron,<br>so one person sharpens another.</span></p><p class="cv-r"><span class="ja">箴言 27章17節</span><span class="en">Proverbs 27:17</span></p></div></section>
@@ -246,8 +287,8 @@ function render(){
  var h=P.map(function(p,i){var n=P.length-i,r=replyOf(p),stx=L==='en'?(p.staff_en||p.staff):p.staff,rtx=r?(L==='en'?(r.text_en||r.text):r.text):'';
   var jaOnly=r&&L==='en'&&!r.text_en;
   return'<article class="ex" id="ex-'+esc(p.id)+'"><div class="ex-hd"><div><span class="ex-no">'+fmtD(p.date)+'</span><h2>'+esc(L==='en'?(p.title_en||p.title):p.title)+'</h2></div></div>'
-  +'<div class="msg'+(p.author==='guest'?' guest':'')+'"><span class="av">'+(p.author==='guest'?GUEST:AVA)+'</span><div><p class="who">'+(p.author==='guest'?esc((L==='en'?(p.guest_name_en||p.guest_name):p.guest_name)||t('g'))+'<small>'+t('g')+'</small>':t('a')+'<small>'+t('a2')+'</small>')+'</p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
-  +'<div class="msg owner"><span class="av"><img src="img/owner-face.jpg" alt=""></span><div><p class="who">'+(r&&r.sample?'<span class="tag">'+t('sample')+'</span> ':'')+t('o')+'<small>'+t('o2')+'</small></p>'
+  +'<p class="lb">'+(p.author==='guest'?'DROP-IN POST':'STAFF POST')+'</p><div class="msg'+(p.author==='guest'?' guest':'')+'"><span class="av">'+(p.author==='guest'?GUEST:AVA)+'</span><div><p class="who">'+(p.author==='guest'?esc((L==='en'?(p.guest_name_en||p.guest_name):p.guest_name)||t('g'))+'<small>'+t('g')+'</small>':t('a')+'<small>'+t('a2')+'</small>')+'</p><div class="bub clip" data-clip>'+rich(stx)+'</div><button type="button" class="more" data-more>'+t('more')+'</button></div></div>'
+  +'<p class="lb lb-o">COACH’S TAKE</p><div class="msg owner"><span class="av"><img src="img/owner-face.jpg" alt=""></span><div><p class="who">'+(r&&r.sample?'<span class="tag">'+t('sample')+'</span> ':'')+t('o')+'<small>'+t('o2')+'</small></p>'
   +(r?'<div class="bub">'+(jaOnly?'<span class="jaonly">'+t('jaonly')+'</span>':'')+rich(rtx)+'</div>':'<div class="bub wait">'+t('wait')+'</div>')
   +(KEY?editor(p):'')+'</div></div>'
   +'<section class="cm"><button type="button" class="cm-t" data-cm="'+esc(p.id)+'" aria-expanded="'+(OPEN[p.id]?'true':'false')+'"><span class="cm-tt"><b>💬 '+t('cm')+'<i>'+(COUNTS[p.id]||0)+'</i></b><small>'+t('cmSub')+'</small></span><span class="cm-go">'+t('cmGo')+'</span></button><div class="cm-b" id="cm-'+esc(p.id)+'"'+(OPEN[p.id]?'':' hidden')+'>'+cmBody(p.id)+'</div></section></article>'}).join('');
