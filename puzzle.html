@@ -124,6 +124,25 @@ html[lang="en"] .scene h3{font-family:"Zen Kaku Gothic New",sans-serif;font-weig
 footer{background:var(--cream);color:var(--ink);padding:6vh 5vw;text-align:center}
 footer a{color:var(--ac);font-weight:900;text-decoration:none}
 .err-load{padding:12vh 5vw;text-align:center;font-weight:700}
+.tmr{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:10px 20px;margin:0 0 18px;padding:16px 20px;border-radius:18px;background:var(--ink);color:#fff;box-shadow:0 12px 30px rgba(20,18,16,.18)}
+.tmr-l small{display:block;font-size:.72rem;font-weight:900;letter-spacing:.14em;opacity:.7}
+.tmr-l b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(2.6rem,7vw,3.6rem);line-height:1;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.tmr-b{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.tmr-b button{font:inherit;font-weight:900;border:0;border-radius:99px;padding:12px 26px;cursor:pointer}
+.tmr-go{background:var(--ac);color:#fff;font-size:1.05rem}
+.tmr-rs{background:rgba(255,255,255,.14);color:#fff}
+.tmr-bar{grid-column:1/-1;height:6px;border-radius:99px;background:rgba(255,255,255,.15);overflow:hidden}
+.tmr-bar i{display:block;height:100%;background:var(--sun);border-radius:99px;transition:width .2s linear}
+.tmr.run .tmr-go{background:#fff;color:var(--ink)}
+.tmr.low .tmr-l b{color:var(--ac);animation:tblink .6s steps(2) infinite}
+@keyframes tblink{50%{opacity:.35}}
+.tmr.out .tmr-l b{color:var(--ac)}
+.tout{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(20,18,16,.62);color:#fff;text-align:center}
+.tout[hidden]{display:none}
+.tout b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(3.6rem,13vw,8rem);line-height:1;color:var(--sun);text-shadow:0 6px 30px rgba(0,0,0,.5);animation:tpop .6s cubic-bezier(.2,1.6,.4,1)}
+.tout span{font-weight:900;font-size:1.05rem}
+@keyframes tpop{from{transform:scale(.4);opacity:0}}
+@media (max-width:600px){.tmr{grid-template-columns:1fr}.tmr-b{justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -164,6 +183,12 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 (function(){
 var $=function(id){return document.getElementById(id)};
 var L='ja',P=[],cur=null;
+var TM={id:null,total:90,left:90,run:false,out:false,h:null};
+function fmtT(n){n=Math.max(0,Math.ceil(n));return Math.floor(n/60)+':'+('0'+n%60).slice(-2)}
+function tmrLabel(){return TM.run?both('一時停止','Pause'):(TM.left<TM.total&&!TM.out?both('再開','Resume'):both('スタート','Start'))}
+function tmrSet(p){clearInterval(TM.h);TM.id=p.id;TM.total=+p.limit_sec||90;TM.left=TM.total;TM.run=false;TM.out=false}
+function tmrPaint(){var d=document.getElementById('tmr-d');if(!d)return;d.textContent=fmtT(TM.left);document.getElementById('tmr-bar').style.width=(TM.left/TM.total*100)+'%';var t=document.getElementById('tmr');t.classList.toggle('run',TM.run);t.classList.toggle('low',TM.left<=10&&TM.left>0);t.classList.toggle('out',TM.out);document.getElementById('tmr-go').innerHTML=tmrLabel();document.getElementById('tout').hidden=!TM.out}
+function tmrTick(){var last=Date.now();TM.h=setInterval(function(){var n=Date.now();TM.left-=(n-last)/1000;last=n;if(TM.left<=0){TM.left=0;TM.run=false;TM.out=true;clearInterval(TM.h)}tmrPaint()},200)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function f(p,k){var v=L==='en'?(p[k+'_en']||p[k]):p[k];return v||''}
 function lines(t){return String(t||'').split('\n').map(function(x){return x.trim()}).filter(Boolean)}
@@ -174,13 +199,15 @@ function num(p){return P.length-P.indexOf(p)}
 function fmtDate(d){if(!d)return'';var m=String(d).match(/^(\d{4})-(\d{2})/);return m?m[1]+'.'+m[2]:d}
 function card(k,cls,ja,en,body){return'<button type="button" class="rv-b '+cls+'" aria-expanded="false" data-rv="'+k+'"><span class="rv-t"><span>'+both(ja,en)+'</span><i>'+both('タップで表示','Tap to show')+'</i></span><span class="rv-c" hidden>'+body+'</span></button>'}
 function render(){
+  if(cur&&TM.id!==cur.id)tmrSet(cur);
   var p=cur,el=$('main');if(!p){el.innerHTML='';return}
   var isNew=P.indexOf(p)===0;
   var ans='<p class="rv-warn">'+both('※ 答えが表示されます','Spoiler: this shows the answer')+'</p><ol>'+lines(f(p,'answers')).map(function(a){return'<li>'+esc(a)+'</li>'}).join('')+'</ol>';
   el.innerHTML='<section class="pz"><div class="wrap">'
   +'<div class="pz-head"><div><span class="pz-new'+(isNew?'':' pz-old')+'">'+both('第'+num(p)+'回','No. '+num(p))+(isNew?' <small>'+both('最新','LATEST')+'</small>':'')+'</span><h2>'+esc(f(p,'title'))+'</h2></div><span class="pz-date">'+esc(fmtDate(p.date))+'</span></div>'
-  +'<div class="frame" id="frame" role="button" tabindex="0" aria-label="'+esc(L==='en'?'Enlarge the picture':'絵を拡大する')+'"><img src="'+esc(p.image)+'" alt="'+esc(f(p,'alt'))+'"><span class="zoom">⤢ '+both('拡大して見る','Zoom in')+'</span></div>'
-  +'<div class="meta"><div><small>'+both('難易度','DIFFICULTY')+'</small>'+stars(p.difficulty)+'<span>'+esc(p.difficulty)+' / 10</span></div>'+(f(p,'time')?'<div><small>'+both('目標時間','TARGET TIME')+'</small><span>'+esc(f(p,'time'))+'</span></div>':'')+'</div>'
+  +'<div class="tmr" id="tmr"><div class="tmr-l"><small>'+both('制限時間タイマー','TIMER')+'</small><b id="tmr-d">'+fmtT(TM.left)+'</b></div><div class="tmr-b"><button type="button" class="tmr-go" id="tmr-go">'+tmrLabel()+'</button><button type="button" class="tmr-rs" id="tmr-rs">'+both('リセット','Reset')+'</button></div><div class="tmr-bar"><i id="tmr-bar" style="width:'+(TM.total?TM.left/TM.total*100:100)+'%"></i></div></div>'
+  +'<div class="frame" id="frame" role="button" tabindex="0" aria-label="'+esc(L==='en'?'Enlarge the picture':'絵を拡大する')+'"><img src="'+esc(p.image)+'" alt="'+esc(f(p,'alt'))+'"><div class="tout" id="tout"'+(TM.out?'':' hidden')+'><b>Time out!!</b><span>'+both('時間切れ！ 答えをチェックしてみよう','Time’s up! Check the answer')+'</span></div><span class="zoom">⤢ '+both('拡大して見る','Zoom in')+'</span></div>'
+  +'<div class="meta"><div><small>'+both('難易度','DIFFICULTY')+'</small>'+stars(p.difficulty)+'<span>'+esc(p.difficulty)+' / 10</span></div>'+(f(p,'time')?'<div><small>'+both('制限時間','TIME LIMIT')+'</small><span>'+esc(f(p,'time'))+'</span></div>':'')+'</div>'
   +'<div class="rv">'
   +card('h1','h1','ヒント 1','Hint 1',esc(f(p,'hint1')))
   +card('h2','h2','ヒント 2','Hint 2',esc(f(p,'hint2')))
@@ -197,6 +224,7 @@ function renderArc(){
   var old=P.filter(function(x){return x!==cur});
   $('arc').innerHTML=old.length?old.map(function(p){var i=P.indexOf(p);return'<a class="arc-i" href="?p='+encodeURIComponent(p.id)+'" data-id="'+esc(p.id)+'"><img src="'+esc(p.image)+'" alt="" loading="lazy"><div><small>'+both('第'+num(p)+'回','No. '+num(p))+(i===0?' · '+both('最新','LATEST'):'')+' · '+esc(fmtDate(p.date))+'</small><b>'+esc(f(p,'title'))+'</b></div></a>'}).join(''):'<p class="arc-empty">'+both('過去の問題は、次回から少しずつ増えていきます。','Past puzzles will appear here as new ones are added.')+'</p>';
 }
+document.addEventListener('click',function(e){if(e.target.closest('#tmr-go')){if(TM.out){tmrSet(cur)}if(TM.run){TM.run=false;clearInterval(TM.h)}else{TM.run=true;TM.out=false;tmrTick()}tmrPaint();return}if(e.target.closest('#tmr-rs')){tmrSet(cur);tmrPaint()}});
 function pick(id){cur=P.filter(function(x){return x.id===id})[0]||P[0];render()}
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-rv]');if(b){var c=b.querySelector('.rv-c'),o=c.hidden;c.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.querySelector('.rv-t i').innerHTML=o?both('閉じる','Hide'):both('タップで表示','Tap to show');return}

@@ -23,7 +23,8 @@ non-technical, and show him what changed in plain words.
   The puzzle page has the same Google Analytics tag as `index.html`. To add a new puzzle: put the picture (without any answer panel) in
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
-  until the visitor taps them.
+  until the visitor taps them. `limit_sec` sets the time limit; the puzzle page has a countdown timer that
+  shows “Time out!!” at 0.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
@@ -40,6 +41,16 @@ non-technical, and show him what changed in plain words.
   `label` can stay empty (it becomes DAY 3 / VOL. 2 automatically).
   Paragraphs in `body` are separated by a blank line (`\n\n`); the first paragraph
   is the lead shown on the page. `question` is an optional question to readers.
+- `news`: site announcements shown above the daily articles. **Newest at the top.**
+  When Masa says to archive one, set `"archive": "YES"` (it moves to “過去のお知らせ”). `link` jumps to a section (e.g. `#bar`).
+- `cocktails` (Night Cap section `#bar`): **newest at the top**; older ones appear as “これまでのカクテル”.
+  Fields: name, image (`img/cocktails/`), taste, levels (`name|1-5` per line), mixed, concept, verse, verse_ref,
+  meaning, recipe (`ingredient|amount` per line), steps, tips, abv_note (+ `_en` for each). Always imaginary cocktails.
+- `questions` (“Your Answer” section `#question`, replaced the old Q&A, which is kept but hidden):
+  a new question every two weeks, **newest at the top** with `start` (date) and `days` (14).
+  The remaining days are shown; older questions and their answers move to the archive automatically.
+  Visitors' anonymous answers are stored by `netlify/functions/answers.mjs` (Netlify Blobs); the founder can
+  remove answers on `index.html?owner` with the `OWNER_KEY` password.
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
   When no video is published, the Talk section shows "Coming soon" (the subtitle guide stays).
 - `qa`: **newest at the top.** In `answer`, a paragraph starting with `> ` is a Bible
