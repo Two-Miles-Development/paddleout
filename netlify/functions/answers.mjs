@@ -1,6 +1,6 @@
 // Anonymous answers to "A Question from the Founder" (main page, #question).
 // GET  /api/answers?q=ID                 -> { answers: [{ id, text, at }] }
-// POST /api/answers  { q, text, website } -> adds an answer (website = spam trap, must be empty)
+// POST /api/answers  { q, text, name, website } -> adds an answer (name optional; empty = anonymous) (website = spam trap, must be empty)
 // POST /api/answers  { key, q, remove }   -> owner hides an answer (OWNER_KEY in Netlify)
 // Answers are only accepted while the question is open (start + days in content.json).
 import { getStore } from "@netlify/blobs";
@@ -65,7 +65,8 @@ export default async (req, context) => {
   const used = Number(await s.get(capKey)) || 0;
   if (used >= MAX_PER_DAY) return reply({ error: "limit" }, 429);
   await s.set(capKey, String(used + 1));
-  const a = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), text, at: new Date().toISOString() };
+  const name = String(b.name || "").replace(/\s+/g, " ").trim().slice(0, 30);
+  const a = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), name, text, at: new Date().toISOString() };
   try { return reply({ ok: true, answers: await update(s, "q/" + b.q, (arr) => arr.concat([a]).slice(-1000)) }); }
   catch { return reply({ error: "busy" }, 503); }
 };
