@@ -473,5 +473,78 @@
     "catch": "少人数のグループで、\nたくさんの人と話せる。",
     "catch_en": "Small groups, led by a facilitator.\nLots of people to meet.",
     "notice_en": "Japanese speakers only. The meetup is held entirely in Japanese."
-  }
+  },
+  "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-06",
+      "title": "新しいコンテンツ「運営者からの質問」を追加しました。2週間ごとに届く問いに、匿名で自由に答えてみてください。",
+      "title_en": "New: “A Question from the Founder.” A new question every two weeks. Answer freely and anonymously.",
+      "link": "#question"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-06",
+      "title": "新しいコンテンツ「Night Cap」を追加しました。聖書の言葉をテーマにしたカクテルを、仕事帰りの静かな時間にどうぞ。",
+      "title_en": "New: “Night Cap.” Cocktails inspired by words from the Bible, for a quiet moment after work.",
+      "link": "#bar"
+    }
+  ],
+  "cocktails": [
+    {
+      "publish": "YES",
+      "id": "2026-12-light-of-hope",
+      "no": 1,
+      "date": "2026-12-06",
+      "name": "希望の光",
+      "name_en": "Light of Hope",
+      "image": "img/cocktails/2026-12-light-of-hope.jpg",
+      "alt": "黄金色のカクテルと聖書、白いユリ",
+      "alt_en": "A golden cocktail beside a Bible and white lilies",
+      "theme": "希望・光・神の愛",
+      "theme_en": "Hope, light and God’s love",
+      "color": "黄金色",
+      "color_en": "Golden",
+      "glass": "クープグラス",
+      "glass_en": "Coupe glass",
+      "image_note": "暗闇の中に差し込む、温かな光",
+      "image_note_en": "A warm light breaking into the darkness",
+      "taste": "レモンの爽やかな酸味と、はちみつの柔らかな甘さが調和したカクテル。口に含むと最初に柑橘の明るい香りが広がり、後からジンのボタニカルな香りとはちみつの余韻が残ります。暗い場所に小さな光が灯るような、穏やかで前向きな味わいです。",
+      "taste_en": "A cocktail where the fresh tartness of lemon meets the gentle sweetness of honey. The first sip opens with bright citrus, followed by the botanical notes of gin and a lingering touch of honey. A calm, hopeful flavor, like a small light glowing in a dark place.",
+      "levels": "甘さ|3\n酸味|3\nアルコール感|3",
+      "levels_en": "Sweetness|3\nTartness|3\nStrength|3",
+      "mixed": "レモンジュース、はちみつ、ジン、ホワイトキュラソー",
+      "mixed_en": "Lemon juice, honey, gin, white curaçao",
+      "concept": "どんなに暗い夜でも、神の愛と希望は私たちのそばにある。そんな思いを込めて。",
+      "concept_en": "No matter how dark the night, God’s love and hope are right beside us. That is the thought behind this cocktail.",
+      "verse": "あなたがたは世の光です。",
+      "verse_en": "You are the light of the world.",
+      "verse_ref": "マタイの福音書 5章14節",
+      "verse_ref_en": "Matthew 5:14",
+      "meaning": "イエス・キリストは、弟子たちに「あなたがたは世の光です」と語りました。これは、信じる者が神の愛をもって、周りの人々に希望をもたらす存在であることを示しています。まさに、闇のある世界に光をもたらすようにというメッセージです。\n\nこの言葉は、イエスが山の上で人々に語った「山上の説教」の中で使われました。",
+      "meaning_en": "Jesus told his disciples, “You are the light of the world.” It shows that those who believe are meant to bring hope to the people around them through God’s love. It is a message to bring light into a world that has darkness in it.\n\nJesus spoke these words in the “Sermon on the Mount,” when he taught the crowds on a mountainside.",
+      "recipe": "ジン|30ml\nレモンジュース|20ml\nはちみつシロップ|15ml\nホワイトキュラソー|10ml\n水|5ml",
+      "recipe_en": "Gin|30 ml\nLemon juice|20 ml\nHoney syrup|15 ml\nWhite curaçao|10 ml\nWater|5 ml",
+      "steps": "材料をシェーカーに入れる。\n氷を加えてしっかりシェイクする。\n冷やしたクープグラスに注ぐ。\nレモンピールを飾る。",
+      "steps_en": "Put the ingredients in a shaker.\nAdd ice and shake well.\nPour into a chilled coupe glass.\nGarnish with a lemon peel.",
+      "tips": "グラスはしっかり冷やしておくと、香りと口あたりが引き立ちます。\nグラスのふちに砂糖をつけると、写真のようなきらめきと甘さのアクセントになります。\nレモンピールは軽くひねって、香りの油をグラスの上にふりかけてから飾りましょう。",
+      "tips_en": "A well-chilled glass brings out the aroma and the smooth texture.\nA sugar rim adds sparkle, like in the photo, and a touch of sweetness.\nGive the lemon peel a light twist over the glass to release its oils before adding it as a garnish.",
+      "abv_note": "アルコール度数は使用するジンなどによって変わります。",
+      "abv_note_en": "The alcohol content depends on the gin and other spirits you use."
+    }
+  ],
+  "questions": [
+    {
+      "publish": "YES",
+      "id": "2026-12-2037",
+      "start": "2026-12-06",
+      "days": 14,
+      "question": "2037年に残っているのは、どんな人だと思いますか？",
+      "question_en": "What kind of people do you think will still be around in 2037?",
+      "note": "仕事でも、人生でも。あなたの考えを自由に書いてみてください。",
+      "note_en": "At work or in life. Feel free to share what you think."
+    }
+  ]
 }

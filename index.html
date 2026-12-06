@@ -754,6 +754,98 @@ html[lang="en"] .pzv-r{font-family:"Cormorant Garamond",serif;font-style:italic;
 
 .pz-go{align-self:flex-start;background:var(--ink);color:var(--bg);font-weight:900;padding:13px 26px;border-radius:99px}
 
+
+/* news */
+.news{background:var(--bg);padding:0 5vw}
+.nw-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;padding:28px 0;border-bottom:3px solid var(--line)}
+.nw-k{margin:0;font-family:Anton,sans-serif;letter-spacing:.2em;background:var(--ac);color:#fff;padding:4px 14px;border-radius:99px;font-size:.9rem}
+.nw-list{list-style:none;margin:0;padding:0}
+.nw-list li{display:flex;gap:14px;align-items:baseline;padding:6px 0;border-bottom:1px dashed rgba(128,128,128,.3)}
+.nw-list li:last-child{border-bottom:0}
+.nw-list time{flex:none;font-family:Anton,sans-serif;letter-spacing:.06em;opacity:.65;font-size:.9rem}
+.nw-list a{color:inherit;font-weight:700;text-decoration:none;line-height:1.7}
+.nw-list a:hover{text-decoration:underline;text-underline-offset:4px}
+.nw-arc summary{cursor:pointer;font-weight:900;font-size:.85rem;opacity:.75;margin-top:8px}
+@media (max-width:640px){.nw-in{grid-template-columns:1fr;gap:10px}.nw-k{justify-self:start}.nw-list li{flex-direction:column;gap:0}}
+/* bar */
+.bar{background:#120d0a;color:#f1e6d6}
+.bar-in{max-width:1100px;margin:auto;padding:9vh 5vw 11vh}
+.bar .sub{color:#f1e6d6}
+.ck{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4vw;align-items:start}
+.ck-img{position:sticky;top:90px;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.ck-img img{display:block;width:100%;height:auto}
+.ck-no{display:inline-block;font-family:Anton,sans-serif;letter-spacing:.16em;font-size:.85rem;color:#d4a95a;border:1px solid #d4a95a;padding:2px 12px;border-radius:99px}
+.ck h3{margin:12px 0 0;font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.2;color:#f6dfb0}
+.ck-en{margin:4px 0 0;font-family:Georgia,serif;font-style:italic;font-size:1.4rem;color:#d4a95a}
+.ck-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.ck-meta li{font-size:.82rem;font-weight:700;padding:4px 12px;border-radius:99px;background:rgba(212,169,90,.12);color:#e8cfa0}
+.ck h4{margin:28px 0 8px;font-family:"Shippori Mincho",serif;font-size:1.1rem;color:#d4a95a;letter-spacing:.06em}
+.ck p{margin:0 0 .8em;line-height:1.95;color:#e9dccb}
+.ck-lv{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;font-size:.9rem}
+.ck-lv i{font-style:normal;letter-spacing:4px;color:#d4a95a}
+.ck-lv i b{color:rgba(212,169,90,.25);font-weight:400}
+.ck-verse{margin:30px 0 0;padding:26px 24px;text-align:center;border:1px solid rgba(212,169,90,.5);border-radius:6px;background:linear-gradient(rgba(212,169,90,.08),rgba(212,169,90,.02))}
+.ck-verse p{margin:0;font-family:"Shippori Mincho",serif;font-size:clamp(1.3rem,3vw,1.8rem);color:#f6dfb0}
+.ck-verse small{display:block;margin-top:8px;color:#d4a95a;letter-spacing:.1em}
+.ck-btn{margin-top:28px;font:inherit;font-weight:900;padding:13px 28px;border-radius:99px;border:2px solid #d4a95a;background:transparent;color:#f6dfb0;cursor:pointer}
+.ck-btn[aria-expanded="true"]{background:#d4a95a;color:#120d0a}
+.ck-rc{margin-top:18px;padding:22px 24px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(212,169,90,.25)}
+.ck-rc[hidden]{display:none}
+.ck-rc table{width:100%;border-collapse:collapse;margin:0 0 6px}
+.ck-rc td{padding:7px 0;border-bottom:1px solid rgba(212,169,90,.2)}
+.ck-rc td:last-child{text-align:right;font-family:Georgia,serif}
+.ck-rc ol,.ck-rc ul{margin:0;padding-left:1.4em;color:#e9dccb;line-height:1.9}
+.ck-rc h4{margin-top:18px}
+.ck-note{margin:22px 0 0;font-size:.82rem;opacity:.7;line-height:1.7}
+.bar-old{margin-top:8vh}
+.bar-old h4{font-family:Anton,sans-serif;letter-spacing:.16em;color:#d4a95a;margin:0 0 14px}
+.bar-g{display:flex;flex-wrap:wrap;gap:14px}
+.bar-g button{display:flex;align-items:center;gap:12px;font:inherit;text-align:left;background:rgba(255,255,255,.05);border:1px solid rgba(212,169,90,.3);color:#f1e6d6;border-radius:14px;padding:8px 18px 8px 8px;cursor:pointer}
+.bar-g img{width:54px;height:54px;object-fit:cover;border-radius:10px}
+.bar-g button[aria-pressed="true"]{border-color:#d4a95a;background:rgba(212,169,90,.15)}
+@media (max-width:820px){.ck{grid-template-columns:1fr}.ck-img{position:static;max-width:440px}}
+/* question */
+.qn-card{border:3px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,44px)}
+.qn-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.qn-k{font-family:Anton,"Zen Kaku Gothic New",sans-serif;letter-spacing:.14em;color:var(--ac);margin:0}
+.qn-left{font-weight:900;font-size:.95rem;background:var(--ac);color:#fff;padding:6px 16px;border-radius:99px}
+.qn-left.closed{background:var(--line);color:var(--ink)}
+.qn-q{margin:14px 0 6px;font-weight:900;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.4}
+.qn-note{margin:0 0 4px;opacity:.8}
+.qn-per{font-size:.85rem;opacity:.6;margin:0}
+.qn-f{margin-top:24px}
+.qn-f textarea{width:100%;min-height:120px;font:inherit;padding:14px 16px;border:2px solid var(--line);border-radius:14px;background:transparent;color:inherit;resize:vertical}
+.qn-f textarea:focus{outline:none;border-color:var(--ac)}
+.qn-f .hp{position:absolute;left:-9999px}
+.qn-f .btn{margin-top:12px;border:0;font:inherit;font-weight:900;cursor:pointer}
+.qn-rule{font-size:.82rem;opacity:.75;line-height:1.75;margin:14px 0 0}
+.qn-msg{font-weight:900;margin:10px 0 0}
+.qn-msg.ok{color:#2e7d32}.qn-msg.ng{color:#c62828}
+.qn-ans h4{margin:36px 0 12px;font-weight:900}
+.qn-ans ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.qn-ans li{border-radius:16px;padding:16px 18px;background:rgba(128,128,128,.08);white-space:pre-wrap;word-break:break-word;line-height:1.8}
+.qn-ans li time{display:block;font-size:.75rem;opacity:.55;margin-top:6px}
+.qn-del{font:inherit;font-size:.72rem;font-weight:900;color:#c62828;border:1px solid #c62828;background:none;border-radius:99px;padding:0 10px;margin-left:8px;cursor:pointer}
+.qn-old{margin-top:6vh}
+.qn-old h4{font-family:Anton,"Zen Kaku Gothic New",sans-serif;letter-spacing:.12em;margin:0 0 12px}
+.qn-old details{border-top:2px solid var(--line);padding:14px 0}
+.qn-old summary{cursor:pointer;font-weight:900}
+.qn-old summary small{opacity:.6;margin-left:8px;font-weight:700}
+.qn-own{margin-top:20px;padding:14px 18px;border:2px dashed var(--ac);border-radius:14px;font-size:.9rem}
+.qn-own input{font:inherit;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:transparent;color:inherit}
+.qn-cd{display:flex;align-items:center;gap:12px;background:var(--ac);color:#fff;border-radius:18px;padding:10px 20px;box-shadow:0 10px 24px rgba(255,91,46,.3)}
+.qn-cd.soon{animation:qnpulse 1.6s ease-in-out infinite}
+@keyframes qnpulse{50%{box-shadow:0 0 0 8px rgba(255,91,46,.18),0 10px 24px rgba(255,91,46,.3)}}
+.qn-cd.closed{background:var(--line);color:var(--ink);box-shadow:none}
+.qn-cd-l{font-weight:900;font-size:.9rem;line-height:1.2}
+.qn-cd-n{font-weight:900;font-size:1.1rem;white-space:nowrap}
+.qn-cd-n b{font-family:Anton,sans-serif;font-weight:400;font-size:3rem;line-height:1;margin-right:4px}
+.qn-cd-t{font-weight:900;font-size:1.05rem}
+.qn-lb{display:block;font-weight:900;font-size:.9rem;margin:16px 0 6px}
+.qn-lb small{font-weight:700;opacity:.6;margin-left:6px}
+.qn-n{width:min(100%,360px);font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:transparent;color:inherit}
+.qn-n:focus{outline:none;border-color:var(--ac)}
+.qn-who{display:block;font-size:.85rem;margin-bottom:4px;color:var(--ac)}
 </style>
 </head>
 <body>
@@ -761,7 +853,7 @@ html[lang="en"] .pzv-r{font-family:"Cormorant Garamond",serif;font-style:italic;
 <form name="anonymous-question" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="question"><input name="topics"><input name="age"><input name="role"><input name="lang"><input name="at"></form>
 <form name="speaking-request" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="kind"><input name="name"><input name="email"><input name="org"><input name="people"><input name="date"><input name="place"><input name="size"><input name="talk_lang"><input name="message"><input name="context"><input name="lang"><input name="at"></form>
 <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input name="email"><input name="message"><input name="context"><input name="lang"><input name="at"></form>
-<a class="brand-mk" href="#" aria-label="Paddleout"><svg class="mk" viewBox="-70 -70 140 140" aria-hidden="true"><circle r="62" fill="#ff5b2e"/><g transform="rotate(-38)"><path d="M0 -52 C14 -31 15 10 10 40 Q0 48 -10 40 C-15 10 -14 -31 0 -52Z" fill="#141210"/><path d="M0 -44 V38" stroke="#ff5b2e" stroke-width="2.5"/></g><path d="M-50 26 Q-37.5 12 -25 26 T0 26 T25 26 T50 26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg></a><header class="top"><a class="brand" href="#" aria-label="Paddleout"><span class="a">Paddleout</span></a><nav><a href="#morning" data-i="nav_morning">Daily</a><a href="#weekly" data-i="nav_weekly">Weekly</a><a href="#drill" data-i="nav_drill">Drill</a><a href="#talk" data-i="nav_talk">Talk</a><a href="#puzzle" data-i="nav_pz">Puzzle</a><a href="#seminar" data-i="nav_sem">Seminar</a><a href="#qa">Q&amp;A</a><a href="#about" data-i="nav_about">About</a><a href="#global" data-i="nav_global">Global</a><a href="#books" data-i="nav_books">Books</a><a href="#connect" data-i="nav_cn">Connect</a><a href="#join" data-i="nav_join">Contact</a></nav></header>
+<a class="brand-mk" href="#" aria-label="Paddleout"><svg class="mk" viewBox="-70 -70 140 140" aria-hidden="true"><circle r="62" fill="#ff5b2e"/><g transform="rotate(-38)"><path d="M0 -52 C14 -31 15 10 10 40 Q0 48 -10 40 C-15 10 -14 -31 0 -52Z" fill="#141210"/><path d="M0 -44 V38" stroke="#ff5b2e" stroke-width="2.5"/></g><path d="M-50 26 Q-37.5 12 -25 26 T0 26 T25 26 T50 26" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg></a><header class="top"><a class="brand" href="#" aria-label="Paddleout"><span class="a">Paddleout</span></a><nav><a href="#morning" data-i="nav_morning">Daily</a><a href="#weekly" data-i="nav_weekly">Weekly</a><a href="#drill" data-i="nav_drill">Drill</a><a href="#talk" data-i="nav_talk">Talk</a><a href="#puzzle" data-i="nav_pz">Puzzle</a><a href="#seminar" data-i="nav_sem">Seminar</a><a href="#bar" data-i="nav_bar">Bar</a><a href="#question" data-i="nav_qn">Question</a><a href="#about" data-i="nav_about">About</a><a href="#global" data-i="nav_global">Global</a><a href="#books" data-i="nav_books">Books</a><a href="#connect" data-i="nav_cn">Connect</a><a href="#join" data-i="nav_join">Contact</a></nav></header>
 
 <div class="hero-wrap"><div class="cover full"><img src="img/hero.jpg" alt="A surfer carving through a breaking wave" style="object-position:40% 55%">
 <div class="hero-in">
@@ -771,6 +863,8 @@ html[lang="en"] .pzv-r{font-family:"Cormorant Garamond",serif;font-style:italic;
 <div class="shift"><span><em data-i="chip1a">Doubt</em><i>→</i><b data-i="chip1b">Conviction</b></span><span><em data-i="chip2a">Worry</em><i>→</i><b data-i="chip2b">Peace</b></span><span><em data-i="chip3a">Loneliness</em><i>→</i><b data-i="chip3b">Synergy</b></span><span><em data-i="chip4a">Passive</em><i>→</i><b data-i="chip4b">Proactive</b></span></div>
 </div>
 </div><div class="cheer" id="cheer"><button class="ch-btn" id="ch-btn" type="button" aria-describedby="ch-hint ch-tip"><svg class="ch-ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ch-c" d="M60,60 m-49,0 a49,49 0 1,1 98,0 a49,49 0 1,1 -98,0"/></defs><text><textPath href="#ch-c" textLength="306">SEND A CHEER ✦ GOD BLESS YOU ✦</textPath></text></svg><span class="ch-core"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M5 30 Q11.5 22 18 30 T31 30 T44 30" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M5 40 Q11.5 32 18 40 T31 40 T44 40" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity=".55"/><path d="M33 4 l2.6 6.4 6.4 2.6 -6.4 2.6 -2.6 6.4 -2.6 -6.4 -6.4 -2.6 6.4 -2.6z" fill="currentColor"/></svg></span><span class="sr" data-i="ch_btn">Send a cheer</span><span class="ch-pulse" aria-hidden="true"></span><span class="ch-call" aria-hidden="true"><b data-i="ch_call">TAP HERE!</b><svg class="ch-fat" viewBox="0 0 34 30" width="34" height="30"><path d="M0 9 H16 V2.5 a1.6 1.6 0 0 1 2.7-1.2 L32.4 13.8 a1.6 1.6 0 0 1 0 2.4 L18.7 28.7 a1.6 1.6 0 0 1-2.7-1.2 V21 H0 Z" fill="#fff"/></svg></span></button><div class="ch-tx"><p class="ch-n"><b id="ch-num">—</b> <span data-i="ch_unit">cheers sent</span></p><p class="ch-h" id="ch-hint" data-i="ch_hint">Tap to send a cheer</p></div><p class="ch-msg" id="ch-msg" role="status" aria-live="polite"></p><p class="ch-tip" id="ch-tip" role="tooltip" data-i="ch_tip">You can send one cheer a day. Come back tomorrow to send another!</p></div></div>
+
+<section class="news" id="news"><div class="nw-in"><p class="nw-k">NEWS</p><div class="nw-body"><ul class="nw-list" id="nw-list"></ul><details class="nw-arc" id="nw-arc" hidden><summary data-i="nw_arc">Past news</summary><ul class="nw-list" id="nw-old"></ul></details></div></div></section>
 
 <section id="morning">
 <div class="cover"><img src="img/morning.jpg" alt="A straw hat and iced drinks on an ocean-view bar" style="object-position:50% 65%"><h2 class="a">Morning<br>Session</h2></div>
@@ -790,14 +884,22 @@ html[lang="en"] .pzv-r{font-family:"Cormorant Garamond",serif;font-style:italic;
 
 <section id="puzzle">
 <div class="cover"><img src="img/break.jpg" alt="Someone walking two pugs along the beach at sunset" style="object-position:50% 62%"><h2 class="a">Break<br>Time</h2></div>
-<div class="wrap"><p class="sub" data-i="sub_pz">Take a short break from work. Spot what’s off in a Bible scene, and relax as you learn.</p><a class="pz-card" href="puzzle.html" id="pz-card"><div class="pz-img"><img src="img/puzzles/2026-12-samaria.jpg" alt="" loading="lazy"><span class="pz-sample" aria-hidden="true">SAMPLE</span><span class="pz-q" aria-hidden="true">?</span></div><div class="pz-tx"><p class="pz-k" data-i="pz_kick">Bible spot the difference</p><p class="pz-p" data-i="pz_p">聖書の名場面の絵の中に、どこか「おかしいところ」が隠れています。すぐに見つかるものから、なかなか見つからないものまでいろいろ。頭をやわらかくして、視点を変えながら、リラックスして探してみてください。見つけたら、その場面の聖書のお話もどうぞ。</p><dl class="pz-spec"><div><dt data-i="pz_lv">Difficulty</dt><dd data-i="pz_lvv">1 – 10</dd></div><div><dt data-i="pz_time">Time</dt><dd data-i="pz_timev">About 30 seconds to 10 minutes</dd></div></dl><span class="pz-go"><span data-i="pz_go">Try this puzzle</span> →</span></div></a></div><div class="pz-verse"><div class="pzv-in"><p class="pzv-k">THE WORD</p><p class="pzv-t" data-i="pz_verse">In the same way</p><p class="pzv-r"><span data-i="pz_vref">Mark 6:31</span></p><p class="pzv-n" data-i="pz_vnote"></p></div></div></section>
+<div class="wrap"><p class="sub" data-i="sub_pz">Take a short break from work. Spot what’s off in a Bible scene, and relax as you learn.</p><a class="pz-card" href="puzzle.html" id="pz-card"><div class="pz-img"><img src="img/puzzles/2026-12-samaria.jpg" alt="" loading="lazy"><span class="pz-sample" aria-hidden="true">SAMPLE</span><span class="pz-q" aria-hidden="true">?</span></div><div class="pz-tx"><p class="pz-k" data-i="pz_kick">Bible spot the difference</p><p class="pz-p" data-i="pz_p">聖書の名場面の絵の中に、どこか「おかしいところ」が隠れています。すぐに見つかるものから、なかなか見つからないものまでいろいろ。頭をやわらかくして、視点を変えながら、リラックスして探してみてください。見つけたら、その場面の聖書のお話もどうぞ。</p><dl class="pz-spec"><div><dt data-i="pz_lv">Difficulty</dt><dd data-i="pz_lvv">1 – 10</dd></div><div><dt data-i="pz_time">Time limit</dt><dd data-i="pz_timev">Set for each puzzle. Can you find them all in time?</dd></div></dl><span class="pz-go"><span data-i="pz_go">Try this puzzle</span> →</span></div></a></div><div class="pz-verse"><div class="pzv-in"><p class="pzv-k">THE WORD</p><p class="pzv-t" data-i="pz_verse">In the same way</p><p class="pzv-r"><span data-i="pz_vref">Mark 6:31</span></p><p class="pzv-n" data-i="pz_vnote"></p></div></div></section>
 
 <section class="sem" id="seminar">
 <div class="cover"><img src="img/seminar.jpg" alt="A man turning the pages of an old book" style="object-position:50% 70%"><h2 class="a">Work is<br>a Gift.</h2></div>
 <div class="sem-in" id="m-seminar"></div></section>
 
+<section class="bar" id="bar">
+<div class="cover"><img src="img/bar.jpg" alt="Downtown Los Angeles at night, with car lights streaming along the freeway" style="object-position:50% 45%"><h2 class="a">Night<br>Cap</h2></div>
+<div class="bar-in"><p class="sub" data-i="sub_bar">After work, in a quiet bar, a cocktail in hand and the Bible open. A quiet time for you.</p><div id="m-bar"></div><div class="bar-old" id="bar-old"></div></div></section>
 
-<section class="qa" id="qa">
+
+<section class="qn" id="question">
+<div class="cover"><img src="img/qa.jpg" alt="Friends playing guitar on the beach" style="object-position:50% 58%"><h2 class="a">Your<br>Answer</h2></div>
+<div class="wrap"><p class="sub" data-i="sub_qn">A question from the founder, every two weeks. Answer freely and anonymously.</p><div id="m-qn"></div><div id="qn-old"></div></div></section>
+
+<section class="qa" id="qa" hidden>
 <div class="cover"><img src="img/qa.jpg" alt="Friends playing guitar on the beach" style="object-position:50% 58%"><h2 class="a">Q&amp;A</h2></div>
 <div class="wrap">
 <p class="sub" data-i="sub_qa">Ask anything about work and life, anonymously.</p>
@@ -861,7 +963,7 @@ var DATA={settings:{}}; /* filled from content.json at boot */
 var DONUT="img/donut.jpg",CAP={};
 var S=DATA.settings||(DATA.settings={}),LANG='en',OLD={daily:[],weekly:[],videos:[],qa:[]},MU=[];
 var I={
-nav_morning:['Daily','Daily'],nav_weekly:['Weekly','Weekly'],nav_drill:['Drill','Drill'],nav_talk:['Talk','Talk'],nav_pz:['Puzzle','Puzzle'],sub_pz:['Take a short break from work. Spot what’s off in a Bible scene, and relax as you learn.','仕事の合間に、ちょっとひと息。聖書の名場面から「おかしいところ」を探して、頭の体操をしながら楽しく聖書にふれよう。'],pz_kick:['Bible spot the difference','聖書で間違い探し'],pz_p:['Somewhere in this famous Bible scene, a few things are a little off. Some are easy to spot, others are surprisingly hard. Keep an open mind, try looking from different angles, and relax as you search. Then discover the story behind the scene.','聖書の名場面の絵の中に、どこか「おかしいところ」が隠れています。すぐに見つかるものから、なかなか見つからないものまでいろいろ。頭をやわらかくして、視点を変えながら、リラックスして探してみてください。見つけたら、その場面の聖書のお話もどうぞ。'],pz_go:['Try this puzzle','間違い探しに挑戦する'],pz_lv:['Difficulty','難易度'],pz_lvv:['1 to 10 (varies by puzzle)','1〜10（問題によって変わります）'],pz_time:['Time','所要時間の目安'],pz_timev:['About 30 seconds to 10 minutes','30秒〜10分程度'],pz_verse:['Come with me\nby yourselves to a quiet place\nand get some rest.','さあ、あなたがただけで、\n寂しいところへ行って、\nしばらく休みなさい。'],pz_vref:['Mark 6:31','マルコの福音書 6章31節'],pz_vnote:['Jesus said this to his disciples when they were so busy they didn’t even have time to eat. Taking time to rest and refresh is part of living well.','出入りする人が多く、食事をする時間さえなかった弟子たちに、イエスがかけた言葉です。休んでリフレッシュすることも、よく生きることの大切な一部です。'],nav_join:['Contact','Contact'],nav_sem:['Seminar','Seminar'],cc_t:['Watch with subtitles in your language','字幕を自分の言語で見る方法'],cc_l:['Some videos are in English and some are in Japanese. Either way, YouTube can turn the speech into subtitles and translate them into your language automatically.','動画は英語のものと日本語のものがあります。どちらの場合も、YouTubeの字幕機能を使うと、話している内容を文字にして、好きな言語に自動で翻訳して表示できます。'],cc_pc:['On a computer','パソコンの場合'],cc_p1:['Play the video on YouTube and click the CC (subtitles) button at the bottom right of the player.','YouTubeで動画を再生し、画面右下の「CC（字幕）」ボタンを押します。'],cc_p2:['Click the gear icon (Settings), then Subtitles/CC.','歯車のアイコン（設定）を押し、「字幕」を選びます。'],cc_p3:['Choose Auto-translate, then pick your language.','「自動翻訳」を選び、表示したい言語（日本語・英語など）を選びます。'],cc_sp:['On a smartphone (YouTube app)','スマホの場合（YouTubeアプリ）'],cc_s1:['Open the video in the YouTube app and tap the video once to show the controls.','YouTubeアプリで動画を開き、動画を1回タップして操作ボタンを出します。'],cc_s2:['Tap the gear icon (or ⋮) at the top, then Captions.','上の歯車のアイコン（または「︙」）を押し、「字幕」を選びます。'],cc_s3:['Choose Auto-translate, then pick your language.','「自動翻訳」を選び、表示したい言語を選びます。'],cc_n:['The subtitles are generated and translated automatically by YouTube, so some wording may differ slightly from what is actually said. The menu names may also vary a little by device and app version.','字幕はYouTubeが自動で作成・翻訳するため、実際の言葉と少し違う表現になることがあります。メニューの名前は、端末やアプリのバージョンによって少し異なる場合があります。'],nav_cn:['Connect','Connect'],se_prog:['Program','プログラム'],se_ttl:['Seminar title','セミナー題名'],ev_when:['Date','日時'],ev_where:['Place','会場'],ev_fee:['Fee','参加費'],ev_cap:['Capacity','定員'],ev_join:['Register','参加を申し込む'],ev_lab:['Next seminar','Next seminar'],ej_hi:['Leave your details and we will send you the seminar information by email.','ご登録いただいた方に、セミナーのご案内をメールでお送りします。'],ej_ppl:['Number of people','参加人数'],ej_send:['Send','送信する'],ej_ok:['Thank you for registering. We will be in touch by email.','ご登録ありがとうございます。担当者よりメールでご案内します。'],ej_fb:['Almost there! Please send your registration by email to:','もう一歩です。次のアドレスにメールでお送りください。'],se_for:['Audience','対象'],se_len:['Length','講演時間'],se_lang:['Language','言語'],se_fmt:['Format','形式'],se_spk:['Speaker','講師'],se_tkjp:['Feel free to invite us to speak at your company, team or event.','会社やチーム、イベントの講師として、お気軽にお声がけください。'],se_reqk:['Speaking requests','講師のご依頼について'],se_req:['Request a talk','講演を依頼する'],se_pdf:['Download brochure','パンフレットをダウンロード'],se_pdfj:['Japanese PDF','日本語版 PDF'],se_pdfe:['English PDF','英語版 PDF'],se_pdfp:['Print it, or share it with your team.','印刷して配布したり、社内でのご検討にお使いください。'],se_spkmore:['About the speaker','講師について'],se_hi:['Tell us a little about your event, as far as you know it now. We will reply by email.','開催のご予定について、わかる範囲でお知らせください。担当者よりメールでご連絡します。'],se_org:['Company / organization','会社名・団体名'],se_date:['Preferred date(s)','ご希望の日時（候補）'],se_place:['Place (or online)','開催場所（オンラインも可）'],se_size:['Expected audience','想定参加人数'],se_lg:['Talk language','講演の言語'],se_msg:['Anything else?','ご要望・ご質問など'],se_l1:['Japanese','日本語'],se_l2:['English','英語'],se_l3:['Either','どちらでも'],se_send:['Send request','依頼を送信する'],se_ok:['Your request has been received. We will get back to you by email soon.','講演のご依頼を受け付けました。担当者よりメールでご連絡します。'],se_fb:['Almost there! Please send your request by email to:','もう一歩です。次のアドレスにメールでお送りください。'],
+nav_morning:['Daily','Daily'],nav_weekly:['Weekly','Weekly'],nav_drill:['Drill','Drill'],nav_talk:['Talk','Talk'],nav_pz:['Puzzle','Puzzle'],nav_bar:['Bar','Bar'],nav_qn:['Question','Question'],sub_qn:['A question from the founder, every two weeks. Answer freely and anonymously.','運営者からの質問に、匿名で自由に答えてください。質問は2週間ごとに変わります。'],nw_arc:['Past news','過去のお知らせ'],sub_bar:['After work, in a quiet bar, a cocktail in hand and the Bible open. A quiet time for you.','仕事が終わったら、落ち着いたバーで、カクテルを片手に聖書をひらく。そんな静かな時間を。'],bar_no:['No. {n}','第{n}作'],bar_taste:['Tasting notes','味の解説'],bar_mixed:['What’s in it','まぜたもの'],bar_concept:['The idea','カクテルのコンセプト'],bar_meaning:['The verse: meaning and background','聖書の言葉の意味とその背景'],bar_recipe:['Recipe','レシピ'],bar_hide:['Hide recipe','レシピを閉じる'],bar_steps:['How to make it','作り方'],bar_tips:['Finishing touches','仕上げのポイント'],bar_levels:['Flavor','味のイメージ'],bar_theme:['Theme','テーマ'],bar_color:['Color','色'],bar_glass:['Glass','グラス'],bar_note:['This is an imaginary cocktail created for this page. We don’t know exactly how it tastes. If you make it, please drink responsibly.','実在しない仮想のカクテルのため、実際にどのような味になるかはわかりません。作って楽しむ場合は、お酒は適量で。'],bar_arc:['Past cocktails','これまでのカクテル'],qn_q:['This time’s question','今回の質問'],qn_left:['{n} days left to answer','回答の締め切りまで、あと{n}日'],qn_until:['Closes in','締め切りまで あと'],qn_days:[' days','日'],qn_last:['Last day to answer!','今日が回答の最終日です！'],qn_closed:['This question is closed.','この質問は締め切りました。'],qn_ph:['Write your answer…','あなたの答えを自由に書いてください'],qn_send:['Post','投稿する'],qn_name:['Name','お名前（ニックネーム）'],qn_nameopt:['a nickname is fine, or leave it blank (shown as “Anonymous”)','ニックネームなどでもOK。空欄のままでも大丈夫です（「匿名」と表示されます）'],qn_anon:['Anonymous','匿名'],qn_your:['Your answer','あなたの答え'],qn_note:['Answers are shown on this page. You can use a nickname or leave the name blank. Please don’t mention or reply to other people’s answers. Answers that attack others, deny Christians or any religion, or that the founder judges inappropriate to publish will be removed.','投稿はこのページに公開されます。お名前はニックネームでも、空欄でもかまいません。ほかの方の回答への言及（返信や反論など）はご遠慮ください。誹謗中傷、クリスチャンや宗教を否定する内容、そのほか公開するのに適当でないと運営者が判断したものは削除します。'],qn_ok:['Thank you! Your answer has been posted.','投稿しました。ありがとうございます！'],qn_answers:['Everyone’s answers','みんなの回答'],qn_none:['No answers yet. Be the first!','まだ回答はありません。最初のひとことをどうぞ。'],qn_arc:['Past questions','これまでの質問'],qn_err:['Sorry, that didn’t go through. Please try again later.','送信できませんでした。時間をおいて、もう一度お試しください。'],qn_limit:['You’ve reached today’s limit. Please try again tomorrow.','今日はこれ以上投稿できません。また明日お願いします。'],qn_short:['Please write a little more.','もう少し書いてください。'],qn_period:['Open {a} – {b}','回答期間 {a}〜{b}'],qn_count:['{n} answers','{n}件の回答'],qn_show:['See answers','回答を見る'],sub_pz:['Take a short break from work. Spot what’s off in a Bible scene, and relax as you learn.','仕事の合間に、ちょっとひと息。聖書の名場面から「おかしいところ」を探して、頭の体操をしながら楽しく聖書にふれよう。'],pz_kick:['Bible spot the difference','聖書で間違い探し'],pz_p:['Somewhere in this famous Bible scene, a few things are a little off. Some are easy to spot, others are surprisingly hard. Keep an open mind, try looking from different angles, and relax as you search. Then discover the story behind the scene.','聖書の名場面の絵の中に、どこか「おかしいところ」が隠れています。すぐに見つかるものから、なかなか見つからないものまでいろいろ。頭をやわらかくして、視点を変えながら、リラックスして探してみてください。見つけたら、その場面の聖書のお話もどうぞ。'],pz_go:['Try this puzzle','間違い探しに挑戦する'],pz_lv:['Difficulty','難易度'],pz_lvv:['1 to 10 (varies by puzzle)','1〜10（問題によって変わります）'],pz_time:['Time limit','制限時間'],pz_timev:['Set for each puzzle. Can you find them all in time?','問題ごとに設定。制限時間内に見つけてみよう！'],pz_verse:['Come with me\nby yourselves to a quiet place\nand get some rest.','さあ、あなたがただけで、\n寂しいところへ行って、\nしばらく休みなさい。'],pz_vref:['Mark 6:31','マルコの福音書 6章31節'],pz_vnote:['Jesus said this to his disciples when they were so busy they didn’t even have time to eat. Taking time to rest and refresh is part of living well.','出入りする人が多く、食事をする時間さえなかった弟子たちに、イエスがかけた言葉です。休んでリフレッシュすることも、よく生きることの大切な一部です。'],nav_join:['Contact','Contact'],nav_sem:['Seminar','Seminar'],cc_t:['Watch with subtitles in your language','字幕を自分の言語で見る方法'],cc_l:['Some videos are in English and some are in Japanese. Either way, YouTube can turn the speech into subtitles and translate them into your language automatically.','動画は英語のものと日本語のものがあります。どちらの場合も、YouTubeの字幕機能を使うと、話している内容を文字にして、好きな言語に自動で翻訳して表示できます。'],cc_pc:['On a computer','パソコンの場合'],cc_p1:['Play the video on YouTube and click the CC (subtitles) button at the bottom right of the player.','YouTubeで動画を再生し、画面右下の「CC（字幕）」ボタンを押します。'],cc_p2:['Click the gear icon (Settings), then Subtitles/CC.','歯車のアイコン（設定）を押し、「字幕」を選びます。'],cc_p3:['Choose Auto-translate, then pick your language.','「自動翻訳」を選び、表示したい言語（日本語・英語など）を選びます。'],cc_sp:['On a smartphone (YouTube app)','スマホの場合（YouTubeアプリ）'],cc_s1:['Open the video in the YouTube app and tap the video once to show the controls.','YouTubeアプリで動画を開き、動画を1回タップして操作ボタンを出します。'],cc_s2:['Tap the gear icon (or ⋮) at the top, then Captions.','上の歯車のアイコン（または「︙」）を押し、「字幕」を選びます。'],cc_s3:['Choose Auto-translate, then pick your language.','「自動翻訳」を選び、表示したい言語を選びます。'],cc_n:['The subtitles are generated and translated automatically by YouTube, so some wording may differ slightly from what is actually said. The menu names may also vary a little by device and app version.','字幕はYouTubeが自動で作成・翻訳するため、実際の言葉と少し違う表現になることがあります。メニューの名前は、端末やアプリのバージョンによって少し異なる場合があります。'],nav_cn:['Connect','Connect'],se_prog:['Program','プログラム'],se_ttl:['Seminar title','セミナー題名'],ev_when:['Date','日時'],ev_where:['Place','会場'],ev_fee:['Fee','参加費'],ev_cap:['Capacity','定員'],ev_join:['Register','参加を申し込む'],ev_lab:['Next seminar','Next seminar'],ej_hi:['Leave your details and we will send you the seminar information by email.','ご登録いただいた方に、セミナーのご案内をメールでお送りします。'],ej_ppl:['Number of people','参加人数'],ej_send:['Send','送信する'],ej_ok:['Thank you for registering. We will be in touch by email.','ご登録ありがとうございます。担当者よりメールでご案内します。'],ej_fb:['Almost there! Please send your registration by email to:','もう一歩です。次のアドレスにメールでお送りください。'],se_for:['Audience','対象'],se_len:['Length','講演時間'],se_lang:['Language','言語'],se_fmt:['Format','形式'],se_spk:['Speaker','講師'],se_tkjp:['Feel free to invite us to speak at your company, team or event.','会社やチーム、イベントの講師として、お気軽にお声がけください。'],se_reqk:['Speaking requests','講師のご依頼について'],se_req:['Request a talk','講演を依頼する'],se_pdf:['Download brochure','パンフレットをダウンロード'],se_pdfj:['Japanese PDF','日本語版 PDF'],se_pdfe:['English PDF','英語版 PDF'],se_pdfp:['Print it, or share it with your team.','印刷して配布したり、社内でのご検討にお使いください。'],se_spkmore:['About the speaker','講師について'],se_hi:['Tell us a little about your event, as far as you know it now. We will reply by email.','開催のご予定について、わかる範囲でお知らせください。担当者よりメールでご連絡します。'],se_org:['Company / organization','会社名・団体名'],se_date:['Preferred date(s)','ご希望の日時（候補）'],se_place:['Place (or online)','開催場所（オンラインも可）'],se_size:['Expected audience','想定参加人数'],se_lg:['Talk language','講演の言語'],se_msg:['Anything else?','ご要望・ご質問など'],se_l1:['Japanese','日本語'],se_l2:['English','英語'],se_l3:['Either','どちらでも'],se_send:['Send request','依頼を送信する'],se_ok:['Your request has been received. We will get back to you by email soon.','講演のご依頼を受け付けました。担当者よりメールでご連絡します。'],se_fb:['Almost there! Please send your request by email to:','もう一歩です。次のアドレスにメールでお送りください。'],
 ig_follow:['Follow us on Instagram','Instagramをフォロー'],ch_btn:['Send a cheer','エールを送る'],ch_unit:['cheers sent','回のエール'],ch_hint:['Tap the button to send a cheer!','ボタンを押してエールを送ろう！'],ch_call:['CLICK HERE!','ここをクリック！'],ch_tip:['You can send one cheer a day. Come back tomorrow to send another!','エールは1日1回送れます。また明日も送ってくださいね！'],ch_thanks:['Thanks for your cheer! See you tomorrow.','エールをありがとう！また明日も'],langbtn:['日本語に変換','English'],
 chip1a:['Doubt','迷い'],chip1b:['Conviction','確信'],chip2a:['Worry','憂い'],chip2b:['Peace','安心'],chip3a:['Loneliness','孤独'],chip3b:['Synergy','シナジー'],chip4a:['Passive','受動'],chip4b:['Proactive','能動'],
 sub_morning:['A quick morning read for your commute: today’s insight.','毎朝、通勤中にサクッと読める、今日の気づき。'],
@@ -1128,7 +1230,62 @@ el.innerHTML='<p class="ab-k">'+tr('gl_kick')+'</p>'+'<p class="gl-lead">'+fmt(g
 document.addEventListener('click',function(e){var t=e.target.closest('[data-glread],[data-gldl]');if(!t)return;var g=DATA.impact||{};
 if(t.hasAttribute('data-glread')){e.preventDefault();openBookObj({file:g.reader,cover:g.photo||''});return}
 if(CAP.downloads){e.preventDefault();fetch(g.pdf).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(b){return save(g.pdf.split('/').pop(),b)}).catch(function(){window.open(g.pdf,'_blank')})}});
-function renderAll(){renderGlobal();applySettings();renderArticles();renderVideos();renderDrill();renderSeminar();renderConnect();renderQA();renderProfile();renderBooks();renderShare()}
+
+/* ---- news / bar / question ---- */
+function nl(t){return String(t||'').split('\n').map(function(x){return x.trim()}).filter(Boolean)}
+function ymd(d){var m=String(d||'').match(/^(\d{4})-(\d{2})-(\d{2})/);return m?m[1]+'.'+m[2]+'.'+m[3]:''}
+function trn(k,n){return tr(k).replace('{n}',n)}
+function renderNews(){var N=(DATA.news||[]).filter(vis),cur=N.filter(function(x){return !/^(yes|y|true|1)$/i.test(String(x.archive||'').trim())}),old=N.filter(function(x){return cur.indexOf(x)<0});
+ function li(x){var t=esc(x.title);return'<li><time>'+ymd(x.date)+'</time>'+(x.link?'<a href="'+esc(x.link)+'">'+t+'</a>':'<span>'+t+'</span>')+'</li>'}
+ $('news').hidden=!N.length;$('nw-list').innerHTML=cur.map(li).join('');$('nw-old').innerHTML=old.map(li).join('');$('nw-arc').hidden=!old.length;
+ if(!cur.length&&old.length)$('nw-arc').open=true}
+var BARI=0;
+function ckSub(c){var b=((BASE||DATA).cocktails||[]).filter(function(x){return x.id===c.id})[0]||c;return MODE==='en'?b.name:(b.name_en||'')}
+function renderBar(){var C=(DATA.cocktails||[]).filter(vis);$('bar').hidden=!C.length;if(!C.length)return;if(BARI>=C.length)BARI=0;var c=C[BARI];
+ var lv=nl(c.levels).map(function(l){var a=l.split('|'),n=Math.max(0,Math.min(5,+a[1]||0)),d='';for(var i=0;i<5;i++)d+=i<n?'●':'<b>●</b>';return'<span>'+esc(a[0])+'</span><i>'+d+'</i>'}).join('');
+ var rc=nl(c.recipe).map(function(l){var a=l.split('|');return'<tr><td>'+esc(a[0])+'</td><td>'+esc(a[1]||'')+'</td></tr>'}).join('');
+ $('m-bar').innerHTML='<article class="ck"><div class="ck-img"><img src="'+esc(c.image)+'" alt="'+esc(c.alt||c.name)+'" loading="lazy"></div><div>'
+ +'<span class="ck-no">'+trn('bar_no',c.no||C.length-BARI)+(BARI===0?' · LATEST':'')+'</span><h3>'+esc(c.name)+'</h3>'+'<p class="ck-en">'+esc(ckSub(c))+'</p>'
+ +'<ul class="ck-meta">'+(c.theme?'<li>'+tr('bar_theme')+'：'+esc(c.theme)+'</li>':'')+(c.color?'<li>'+tr('bar_color')+'：'+esc(c.color)+'</li>':'')+(c.glass?'<li>'+tr('bar_glass')+'：'+esc(c.glass)+'</li>':'')+'</ul>'
+ +(c.image_note?'<p style="margin-top:14px;font-style:italic;opacity:.85">— '+esc(c.image_note)+'</p>':'')
+ +'<h4>'+tr('bar_taste')+'</h4><p>'+esc(c.taste)+'</p>'+(lv?'<div class="ck-lv">'+lv+'</div>':'')
+ +'<h4>'+tr('bar_mixed')+'</h4><p>'+esc(c.mixed)+'</p>'
+ +'<h4>'+tr('bar_concept')+'</h4><p>'+esc(c.concept)+'</p>'
+ +(c.verse?'<div class="ck-verse"><p>「'+esc(c.verse)+'」</p><small>'+esc(c.verse_ref||'')+'</small></div>':'')
+ +'<h4>'+tr('bar_meaning')+'</h4>'+paras(c.meaning).map(function(x){return'<p>'+esc(x)+'</p>'}).join('')
+ +'<button type="button" class="ck-btn" id="ck-btn" aria-expanded="false">'+tr('bar_recipe')+' ↓</button><div class="ck-rc" id="ck-rc" hidden><table>'+rc+'</table>'+(c.abv_note?'<p class="ck-note" style="margin-top:6px">'+esc(c.abv_note)+'</p>':'')
+ +'<h4>'+tr('bar_steps')+'</h4><ol>'+nl(c.steps).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ol>'
+ +(c.tips?'<h4>'+tr('bar_tips')+'</h4><ul>'+nl(c.tips).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')+'</div>'
+ +'<p class="ck-note">※ '+tr('bar_note')+'</p></div></article>';
+ $('ck-btn').onclick=function(){var r=$('ck-rc'),o=r.hidden;r.hidden=!o;this.setAttribute('aria-expanded',o?'true':'false');this.textContent=o?tr('bar_hide')+' ↑':tr('bar_recipe')+' ↓'};
+ $('bar-old').innerHTML=C.length>1?'<h4>'+tr('bar_arc')+'</h4><div class="bar-g">'+C.map(function(x,i){return'<button type="button" data-bar="'+i+'" aria-pressed="'+(i===BARI?'true':'false')+'"><img src="'+esc(x.image)+'" alt=""><span><small>'+trn('bar_no',x.no||C.length-i)+'</small><br><b>'+esc(x.name)+'</b></span></button>'}).join('')+'</div>':'';
+ Array.prototype.forEach.call(document.querySelectorAll('[data-bar]'),function(b){b.onclick=function(){BARI=+b.dataset.bar;renderBar();$('bar').scrollIntoView({behavior:'smooth'})}})}
+var QKEY='',QOWN=/[?&]owner\b/.test(location.search);try{QKEY=sessionStorage.getItem('qn-key')||''}catch(x){}
+function qDates(q){var st=new Date(q.start+'T00:00:00'),days=+q.days||14,end=new Date(st.getTime()+days*86400000);return{st:st,end:end}}
+function dstr(d){return d.getFullYear()+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+('0'+d.getDate()).slice(-2)}
+function qAnsHTML(id,arr,open){if(!arr)return'<p style="opacity:.6">…</p>';if(!arr.length)return'<p style="opacity:.7">'+tr('qn_none')+'</p>';
+ return'<ul>'+arr.slice().reverse().map(function(a){return'<li><b class="qn-who">'+esc(a.name||tr('qn_anon'))+'</b>'+esc(a.text)+'<time>'+ymd(a.at)+(QKEY?'<button type="button" class="qn-del" data-qdel="'+esc(a.id)+'" data-q="'+esc(id)+'">'+(LANG==='ja'?'削除':'Remove')+'</button>':'')+'</time></li>'}).join('')+'</ul>'}
+var QANS={};
+function qLoad(id,el){fetch('/api/answers?q='+encodeURIComponent(id),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){QANS[id]=d.answers||[];el.innerHTML=qAnsHTML(id,QANS[id]);var c=document.querySelector('[data-qcount="'+id+'"]');if(c)c.textContent=trn('qn_count',QANS[id].length)}).catch(function(){QANS[id]=[];el.innerHTML=qAnsHTML(id,[])})}
+function renderQuestion(){var today=new Date();today.setHours(0,0,0,0);
+ var Q=(DATA.questions||[]).filter(vis).filter(function(q){return q.start&&new Date(q.start+'T00:00:00')<=today});$('question').hidden=!Q.length;if(!Q.length)return;
+ var q=Q[0],d=qDates(q),left=Math.round((d.end-today)/86400000),open=left>=0;
+ $('m-qn').innerHTML='<div class="qn-card"><div class="qn-top"><p class="qn-k">'+tr('qn_q')+'</p><div class="qn-cd'+(open?(left<=3?' soon':''):' closed')+'">'+(open?(left===0?'<b class="qn-cd-t">'+tr('qn_last')+'</b>':'<span class="qn-cd-l">'+tr('qn_until')+'</span><span class="qn-cd-n"><b>'+left+'</b>'+tr('qn_days')+'</span>'):'<b class="qn-cd-t">'+tr('qn_closed')+'</b>')+'</div></div>'
+ +'<p class="qn-q">'+esc(q.question)+'</p>'+(q.note?'<p class="qn-note">'+esc(q.note)+'</p>':'')+'<p class="qn-per">'+tr('qn_period').replace('{a}',dstr(d.st)).replace('{b}',dstr(d.end))+'</p>'
+ +(open?'<form class="qn-f" id="qn-f" novalidate><p class="hp"><label>website<input name="website" tabindex="-1" autocomplete="off"></label></p><label class="qn-lb" for="qn-n">'+tr('qn_name')+' <small>'+tr('qn_nameopt')+'</small></label><input id="qn-n" class="qn-n" maxlength="30" autocomplete="nickname" placeholder="'+esc(tr('qn_anon'))+'"><label class="qn-lb" for="qn-t">'+tr('qn_your')+'</label><textarea id="qn-t" maxlength="1500" placeholder="'+esc(tr('qn_ph'))+'"></textarea><button class="btn" type="submit">'+tr('qn_send')+'</button><p class="qn-rule">※ '+(MODE==='en'?tr('qn_note'):I.qn_note[1])+'</p><p class="qn-msg" id="qn-m"></p></form>':'')
+ +(QOWN?'<div class="qn-own" id="qn-own"></div>':'')
+ +'<div class="qn-ans"><h4>'+tr('qn_answers')+' <small data-qcount="'+esc(q.id)+'" style="opacity:.6;font-weight:700"></small></h4><div id="qn-a">'+qAnsHTML(q.id,QANS[q.id])+'</div></div></div>';
+ if(!QANS[q.id])qLoad(q.id,$('qn-a'));else{var c=document.querySelector('[data-qcount="'+q.id+'"]');if(c)c.textContent=trn('qn_count',QANS[q.id].length)}
+ var f=$('qn-f');if(f)f.onsubmit=function(e){e.preventDefault();var t=$('qn-t').value.trim(),m=$('qn-m'),b=f.querySelector('.btn');m.className='qn-msg';m.textContent='';if(t.length<2){m.className='qn-msg ng';m.textContent=tr('qn_short');return}b.disabled=true;
+  fetch('/api/answers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:q.id,text:t,name:$('qn-n').value.trim(),website:f.website.value})}).then(function(r){return r.json().then(function(j){if(!r.ok)throw j;return j})}).then(function(dd){QANS[q.id]=dd.answers;$('qn-a').innerHTML=qAnsHTML(q.id,dd.answers);document.querySelector('[data-qcount="'+q.id+'"]').textContent=trn('qn_count',dd.answers.length);$('qn-t').value='';m.className='qn-msg ok';m.textContent=tr('qn_ok');b.disabled=false})
+  .catch(function(err){b.disabled=false;m.className='qn-msg ng';m.textContent=err&&err.error==='limit'?tr('qn_limit'):err&&err.error==='too_short'?tr('qn_short'):err&&err.error==='closed'?tr('qn_closed'):tr('qn_err')})};
+ var ow=$('qn-own');if(ow){if(QKEY){ow.innerHTML=(LANG==='ja'?'運営者モード：回答の横の「削除」で非表示にできます。':'Owner mode: use “Remove” next to an answer to hide it.')}else{ow.innerHTML='<form id="qn-lg">'+(LANG==='ja'?'運営者ログイン ':'Owner login ')+'<input type="password" id="qn-k" autocomplete="current-password"> <button class="btn" type="submit" style="border:0;font:inherit;font-weight:900;cursor:pointer">OK</button> <span id="qn-ke" style="color:#c62828;font-weight:900"></span></form>';
+  $('qn-lg').onsubmit=function(e){e.preventDefault();var k=$('qn-k').value;fetch('/api/answers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({check:1,key:k})}).then(function(r){if(!r.ok)throw 0;QKEY=k;try{sessionStorage.setItem('qn-key',k)}catch(x){}renderQuestion()}).catch(function(){$('qn-ke').textContent=LANG==='ja'?'パスワードが違います':'Wrong password'})}}}
+ var old=Q.slice(1);$('qn-old').innerHTML=old.length?'<div class="qn-old"><h4>'+tr('qn_arc')+'</h4>'+old.map(function(o){var dd=qDates(o);return'<details data-qold="'+esc(o.id)+'"><summary>'+esc(o.question)+'<small>'+dstr(dd.st)+'〜'+dstr(dd.end)+'</small></summary><div class="qn-ans" id="qa-'+esc(o.id)+'"></div></details>'}).join('')+'</div>':'';
+ Array.prototype.forEach.call(document.querySelectorAll('[data-qold]'),function(dt){dt.addEventListener('toggle',function(){if(dt.open){var el=$('qa-'+dt.dataset.qold);el.innerHTML=qAnsHTML(dt.dataset.qold,QANS[dt.dataset.qold]);if(!QANS[dt.dataset.qold])qLoad(dt.dataset.qold,el)}})})}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-qdel]');if(!b)return;if(!confirm(LANG==='ja'?'この回答を削除しますか？':'Remove this answer?'))return;var id=b.dataset.q;
+ fetch('/api/answers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:QKEY,q:id,remove:b.dataset.qdel})}).then(function(r){return r.json()}).then(function(d){if(d.answers){QANS[id]=d.answers;renderQuestion()}})});
+function renderAll(){renderGlobal();renderNews();renderBar();renderQuestion();applySettings();renderArticles();renderVideos();renderDrill();renderSeminar();renderConnect();renderQA();renderProfile();renderBooks();renderShare()}
 function applyLang(){if(!BASE)BASE=DATA;DATA=MODE==='en'?enView(BASE):BASE;document.documentElement.lang=LANG;document.documentElement.setAttribute('data-mode',MODE);document.querySelectorAll('.langsw [data-mode]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.mode===MODE?'true':'false')});document.querySelectorAll('[data-i]').forEach(function(el){el.textContent=(MODE!=='en'&&el.closest('.ccg,.pz-p'))?I[el.dataset.i][1]:tr(el.dataset.i)});$('qt').placeholder=MODE==='en'?'What’s on your mind at work, or in life?':tr('f_ph');chips('tp',TOP);chips('ag',AGE);chips('rl',ROLE);renderAll()}
 /* ---- anonymous question form ---- */
 (function(){var t=$('qt'),c=$('qc');t.addEventListener('input',function(){c.textContent=t.value.length});
