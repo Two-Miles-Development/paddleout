@@ -43,7 +43,7 @@ non-technical, and show him what changed in plain words.
   is the lead shown on the page. `question` is an optional question to readers.
 - `news`: site announcements shown above the daily articles. **Newest at the top.**
   When Masa says to archive one, set `"archive": "YES"` (it moves to “過去のお知らせ”). `link` jumps to a section (e.g. `#bar`).
-- `cocktails` (Night Cap section `#bar`): **newest at the top**; older ones appear as “これまでのカクテル”.
+- `cocktails` (Night Cap section `#bar`): **newest at the top**; older ones appear in “カクテルリスト” (styled like a drink menu). The newest is labeled “今宵の一杯”.
   Fields: name, image (`img/cocktails/`), taste, levels (`name|1-5` per line), mixed, concept, verse, verse_ref,
   meaning, recipe (`ingredient|amount` per line), steps, tips, abv_note (+ `_en` for each). Always imaginary cocktails.
 - `questions` (“Your Answer” section `#question`, replaced the old Q&A, which is kept but hidden):
