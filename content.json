@@ -130,6 +130,17 @@
       "question": "",
       "title_en": "Living Today with Hope",
       "body_en": "I caught myself thinking negative thoughts. Hope really matters, doesn’t it? I want to live today with hope for the future."
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "「こうなりたい」を描く",
+      "body": "自分を見つめるばかりではなく、むしろ「こうなりたい」と言う希望を、しっかりとイメージしましょう！",
+      "question": "",
+      "title_en": "Picture Who You Want to Become",
+      "body_en": "Instead of only looking at yourself as you are, let’s clearly picture the hope of who you want to become!"
     }
   ],
   "videos": [
@@ -601,8 +612,8 @@
       "id": "2026-12-2037",
       "start": "2026-12-06",
       "days": 14,
-      "question": "2037年に残っているのは、どんな人だと思いますか？",
-      "question_en": "What kind of people do you think will still be around in 2037?",
+      "question": "2037年に残っているのは、どんな人だと思いますか？（希望をもって在り続けている人）",
+      "question_en": "What kind of people do you think will still be around in 2037? (People who keep going with hope)",
       "note": "仕事でも、人生でも。あなたの考えを自由に書いてみてください。",
       "note_en": "At work or in life. Feel free to share what you think."
     }
