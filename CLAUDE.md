@@ -85,7 +85,7 @@ them: **if you add or rename a field, update both places**.
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
 | `contacts` | `contact` | contact form, opened by the "Contact us" button |
-| `consults` | `consultation` | "Ask the founder" button in Your Answer (private question, emailed to the founder; one reply by email); `publish` = OK/NG: whether the sender allows the question and the founder's answer to be published without name/email) |
+| `consults` | `consultation` | "Ask the founder" button in Your Answer (question emailed to the founder; one reply by email; `publish` = OK/NG: whether the question and the founder's answer may be published, without name or email) |
 
 ## Rules
 
