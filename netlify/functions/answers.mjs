@@ -66,7 +66,9 @@ export default async (req, context) => {
   if (used >= MAX_PER_DAY) return reply({ error: "limit" }, 429);
   await s.set(capKey, String(used + 1));
   const name = String(b.name || "").replace(/\s+/g, " ").trim().slice(0, 30);
-  const a = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), name, text, at: new Date().toISOString() };
+  // Optional small icon: a JPEG made in the browser (about 96x96). Anything else is ignored.
+  const icon = typeof b.icon === "string" && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(b.icon) && b.icon.length < 40000 ? b.icon : "";
+  const a = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), name, icon, text, at: new Date().toISOString() };
   try { return reply({ ok: true, answers: await update(s, "q/" + b.q, (arr) => arr.concat([a]).slice(-1000)) }); }
   catch { return reply({ error: "busy" }, 503); }
 };
