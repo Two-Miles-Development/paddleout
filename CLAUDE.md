@@ -51,6 +51,8 @@ non-technical, and show him what changed in plain words.
   The remaining days are shown; older questions and their answers move to the archive automatically.
   Visitors' answers (optional name; blank = 匿名; optional small icon image) are stored by `netlify/functions/answers.mjs` (Netlify Blobs); the founder can
   remove answers on `index.html?owner` with the `OWNER_KEY` password.
+  Answers without an icon show the Paddleout logo. To give a posted answer a picture, put it in `img/answers/` and add
+  `icons` to the question: one `answer number|image path` per line (1 = first answer posted), e.g. `1|img/answers/2037-01.jpg`.
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
   When no video is published, the Talk section shows "Coming soon" (the subtitle guide stays).
 - `qa`: **newest at the top.** In `answer`, a paragraph starting with `> ` is a Bible
@@ -83,7 +85,7 @@ them: **if you add or rename a field, update both places**.
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
 | `contacts` | `contact` | contact form, opened by the "Contact us" button |
-| `consults` | `consultation` | "Ask the founder" button in Your Answer (private question, emailed to the founder; one reply by email) |
+| `consults` | `consultation` | "Ask the founder" button in Your Answer (private question, emailed to the founder; one reply by email); `publish` = OK/NG: whether the sender allows the question and the founder's answer to be published without name/email) |
 
 ## Rules
 

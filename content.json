@@ -647,7 +647,8 @@
       "question": "2037年に残っているのは、どんな人だと思いますか？（希望をもって在り続けている人）",
       "question_en": "What kind of people do you think will still be around in 2037? (People who keep going with hope)",
       "note": "仕事でも、人生でも。あなたの考えを自由に書いてみてください。",
-      "note_en": "At work or in life. Feel free to share what you think."
+      "note_en": "At work or in life. Feel free to share what you think.",
+      "icons": "1|img/answers/2037-01.jpg"
     }
   ]
 }
