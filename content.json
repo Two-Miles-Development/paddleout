@@ -70,17 +70,6 @@
       "kind": "daily",
       "label": "",
       "date": "",
-      "title": "便利な時代だからこそ",
-      "body": "便利な世の中になりました。多くの事にはすぐに答えが見つかります。我慢や共感などの人間力を失わない様にしなくては！",
-      "question": "",
-      "title_en": "Because Life Is So Convenient",
-      "body_en": "Life has become so convenient. For so many things, we can find an answer right away. That’s exactly why we must be careful not to lose our human qualities, like patience and empathy!"
-    },
-    {
-      "publish": "NO",
-      "kind": "daily",
-      "label": "",
-      "date": "",
       "title": "仕事を楽しむには",
       "body": "仕事をする必要がなく好きなように時間を使えるようになることはいいと思うけど何も創造的なことをすることがない人生は結構つまらないように思います。せっかくの仕事を楽しみながらするのはどうしたらいいかな？",
       "question": "",
@@ -141,6 +130,17 @@
       "question": "",
       "title_en": "Picture Who You Want to Become",
       "body_en": "Instead of only looking at yourself as you are, let’s clearly picture the hope of who you want to become!"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "便利な時代だからこそ",
+      "body": "便利な世の中になりました。多くの事にはすぐに答えが見つかります。我慢や共感などの人間力を失わない様にしなくては！",
+      "question": "",
+      "title_en": "Because Life Is So Convenient",
+      "body_en": "Life has become so convenient. For so many things, we can find an answer right away. That’s exactly why we must be careful not to lose our human qualities, like patience and empathy!"
     }
   ],
   "videos": [
@@ -497,6 +497,22 @@
     "notice_en": "Japanese speakers only. The meetup is held entirely in Japanese."
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-08",
+      "title": "Your Answer（運営者からの質問）に、運営者へ直接質問・相談できる「運営者に質問・相談する」ボタンを追加しました。",
+      "title_en": "Your Answer: a new “Ask the founder” button lets you send a question directly to the founder.",
+      "link": "#question"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-08",
+      "title": "Morning Session（日刊記事）に Day 8「便利な時代だからこそ」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 8, “Because Life Is So Convenient,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",

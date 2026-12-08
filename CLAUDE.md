@@ -49,7 +49,7 @@ non-technical, and show him what changed in plain words.
 - `questions` (“Your Answer” section `#question`, replaced the old Q&A, which is kept but hidden):
   a new question every two weeks, **newest at the top** with `start` (date) and `days` (14).
   The remaining days are shown; older questions and their answers move to the archive automatically.
-  Visitors' answers (optional name; blank = 匿名) are stored by `netlify/functions/answers.mjs` (Netlify Blobs); the founder can
+  Visitors' answers (optional name; blank = 匿名; optional small icon image) are stored by `netlify/functions/answers.mjs` (Netlify Blobs); the founder can
   remove answers on `index.html?owner` with the `OWNER_KEY` password.
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
   When no video is published, the Talk section shows "Coming soon" (the subtitle guide stays).
@@ -83,6 +83,7 @@ them: **if you add or rename a field, update both places**.
 | `questions` | `anonymous-question` | "Ask us" anonymous question form |
 | `talks` | `speaking-request` | "Request a talk" and seminar registration (`kind: join`) |
 | `contacts` | `contact` | contact form, opened by the "Contact us" button |
+| `consults` | `consultation` | "Ask the founder" button in Your Answer (private question, emailed to the founder; one reply by email) |
 
 ## Rules
 
