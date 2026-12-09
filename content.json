@@ -66,17 +66,6 @@
       "body_en": "In English, we sometimes use the word “harness.” It means to bring things together and put them to good use. As a leader, it’s so important to draw on each person’s strengths, pull all that power together, and point it in a good direction."
     },
     {
-      "publish": "NO",
-      "kind": "daily",
-      "label": "",
-      "date": "",
-      "title": "仕事を楽しむには",
-      "body": "仕事をする必要がなく好きなように時間を使えるようになることはいいと思うけど何も創造的なことをすることがない人生は結構つまらないように思います。せっかくの仕事を楽しみながらするのはどうしたらいいかな？",
-      "question": "",
-      "title_en": "How Can We Enjoy Our Work?",
-      "body_en": "Not having to work, and being free to spend your time however you like, sounds nice. But a life with nothing creative to do seems rather dull to me. Since we have work to do anyway, how can we enjoy it while we do it?"
-    },
-    {
       "publish": "YES",
       "kind": "daily",
       "label": "",
@@ -141,6 +130,17 @@
       "question": "",
       "title_en": "Because Life Is So Convenient",
       "body_en": "Life has become so convenient. For so many things, we can find an answer right away. That’s exactly why we must be careful not to lose our human qualities, like patience and empathy!"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "仕事を楽しむには",
+      "body": "仕事をする必要がなく、好きなように時間を使えるようになることはいいと思うけど、何も創造的なことをすることがない人生は、結構つまらないように思います。せっかくの仕事を、楽しみながらするにはどうしたらいいかな？",
+      "question": "",
+      "title_en": "How Can We Enjoy Our Work?",
+      "body_en": "Not having to work, and being free to spend your time however you like, sounds nice. But a life with nothing creative to do seems rather dull to me. Since we have work to do anyway, how can we enjoy it while we do it?"
     }
   ],
   "videos": [
@@ -500,6 +500,22 @@
     {
       "publish": "YES",
       "archive": "NO",
+      "date": "2026-12-10",
+      "title": "Night Cap に第3作「命の水」を追加しました。",
+      "title_en": "Night Cap: our third cocktail, “Living Water,” is here.",
+      "link": "#bar"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-10",
+      "title": "Morning Session（日刊記事）に Day 9「仕事を楽しむには」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 9, “How Can We Enjoy Our Work?,” is up.",
+      "link": "#morning"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
       "date": "2026-12-08",
       "title": "Your Answer（運営者からの質問）に、運営者へ直接質問・相談できる「運営者に質問・相談する」ボタンを追加しました。",
       "title_en": "Your Answer: a new “Ask the founder” button lets you send a question directly to the founder.",
@@ -555,6 +571,47 @@
     }
   ],
   "cocktails": [
+    {
+      "publish": "YES",
+      "id": "2026-12-living-water",
+      "no": 3,
+      "date": "2026-12-10",
+      "name": "命の水",
+      "name_en": "Living Water",
+      "image": "img/cocktails/2026-12-living-water.jpg",
+      "alt": "透明感のあるサファイアブルーのカクテルと、レモンピール、ローズマリー",
+      "alt_en": "A clear sapphire-blue cocktail with a lemon twist and rosemary",
+      "theme": "永遠の命・癒やし・心の渇き",
+      "theme_en": "Eternal life, healing and the thirst of the heart",
+      "color": "透明感のあるサファイアブルー",
+      "color_en": "Clear sapphire blue",
+      "glass": "マティーニグラス",
+      "glass_en": "Martini glass",
+      "image_note": "砂漠の中に現れた、決して枯れない泉",
+      "image_note_en": "A spring in the desert that never runs dry",
+      "taste": "最初にレモンの爽やかな酸味が広がり、ブルーキュラソーの柑橘の甘い香りが続きます。トニックウォーターのほのかな苦みが後味を引き締め、ジンの植物的な香りが余韻を残します。甘すぎず、すっきりとした清涼感のある一杯。まるで冷たい泉の水を飲んだような感覚を目指しました。",
+      "taste_en": "The fresh tartness of lemon comes first, followed by the sweet citrus aroma of blue curaçao. A gentle bitterness from the tonic water tightens the finish, and the botanical notes of gin linger. Not too sweet, clean and refreshing — like a drink of cold spring water.",
+      "levels": "甘さ|4\n酸味|4\nアルコール感|2",
+      "levels_en": "Sweetness|4\nTartness|4\nStrength|2",
+      "mixed": "ジン、ブルーキュラソー、レモンジュース、エルダーフラワーシロップ、トニックウォーター",
+      "mixed_en": "Gin, blue curaçao, lemon juice, elderflower syrup, tonic water",
+      "concept": "心の渇きを癒やし、永遠に尽きることのない「命の水」がテーマです。第1作は黄金色、第2作はルビーレッドでしたが、第3作では雰囲気を大きく変え、透明感のあるアクアブルーとクリスタルの輝きで、砂漠の泉のような清涼感と神秘的な美しさを表現しました。",
+      "concept_en": "The theme is “living water” that heals the thirst of the heart and never runs out. Our first cocktail was golden and the second ruby red; for the third we changed the mood completely, using clear aqua blue and a crystal sparkle to capture the cool freshness of a desert spring and a quiet, mysterious beauty.",
+      "verse": "わたしが与える水を飲む者は、決して渇くことがない。わたしが与える水はその人の内で泉となり、永遠の命に至る水がわき出る。",
+      "verse_en": "Whoever drinks the water I give them will never thirst. Indeed, the water I give them will become in them a spring of water welling up to eternal life.",
+      "verse_ref": "ヨハネによる福音書 4章14節",
+      "verse_ref_en": "John 4:14",
+      "meaning": "この言葉は、イエスがサマリアの女に語ったものです。彼女は井戸に水を汲みに来たところでイエスと出会い、「生きる水」について教えられました。\n\nイエスは、神の愛が永遠の命を与えることを示し、その愛を受け取る者は決して渇くことがないと約束しました。どんなに満たされているように見えても、心のどこかに渇きを抱えている私たちに、尽きることのない泉があることを伝えています。",
+      "meaning_en": "Jesus spoke these words to a Samaritan woman. She had come to the well to draw water, met Jesus there, and was taught about “living water.”\n\nJesus showed that God’s love gives eternal life, and promised that those who receive that love will never thirst. However full our lives may look, many of us carry a thirst somewhere in our hearts — and these words tell us there is a spring that never runs dry.",
+      "recipe": "ジン|30ml\nブルーキュラソー|10ml\nレモンジュース|15ml\nエルダーフラワーシロップ|10ml\nトニックウォーター|60ml",
+      "recipe_en": "Gin|30 ml\nBlue curaçao|10 ml\nLemon juice|15 ml\nElderflower syrup|10 ml\nTonic water|60 ml",
+      "steps": "シェーカーにジン、ブルーキュラソー、レモンジュース、シロップを入れる。\n氷を加えて軽くシェイクする。\n冷やしたマティーニグラスに注ぐ。\nトニックウォーターを静かに加える。\nレモンピールとローズマリーを飾る。",
+      "steps_en": "Put the gin, blue curaçao, lemon juice and syrup in a shaker.\nAdd ice and shake lightly.\nPour into a chilled martini glass.\nGently add the tonic water.\nGarnish with a lemon twist and rosemary.",
+      "tips": "トニックウォーターを加えた後は、炭酸が抜けないように軽く混ぜます。\nグラスはあらかじめ冷凍庫で冷やしておくと、泉の水のような冷たさが続きます。\nローズマリーは軽く手のひらでたたいてから飾ると、香りが立ちます。",
+      "tips_en": "After adding the tonic water, stir only lightly so the bubbles stay.\nChill the glass in the freezer beforehand, and the drink stays cold like spring water.\nGive the rosemary a light clap between your palms before garnishing to release its aroma.",
+      "abv_note": "アルコール度数は使用するジンによって変わります。",
+      "abv_note_en": "The alcohol content depends on the gin you use."
+    },
     {
       "publish": "YES",
       "id": "2026-12-cup-of-joy",
