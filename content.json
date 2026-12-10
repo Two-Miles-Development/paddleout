@@ -141,6 +141,17 @@
       "question": "",
       "title_en": "How Can We Enjoy Our Work?",
       "body_en": "Not having to work, and being free to spend your time however you like, sounds nice. But a life with nothing creative to do seems rather dull to me. Since we have work to do anyway, how can we enjoy it while we do it?"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "目標を持てば",
+      "body": "目標を持てれば希望が持てます。目標をもって生きていきましょう！",
+      "question": "",
+      "title_en": "When You Have a Goal",
+      "body_en": "When you have a goal, you can have hope. Let’s live with a goal!"
     }
   ],
   "videos": [
@@ -497,6 +508,14 @@
     "notice_en": "Japanese speakers only. The meetup is held entirely in Japanese."
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-11",
+      "title": "Morning Session（日刊記事）に Day 10「目標を持てば」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 10, “When You Have a Goal,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
