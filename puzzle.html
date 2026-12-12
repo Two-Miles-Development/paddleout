@@ -171,7 +171,7 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 <section class="arc" id="archive">
 <div class="wrap">
 <p class="k"><span class="ja">これまでの問題</span><span class="en">Past puzzles</span></p>
-<h2 class="a"><span>Archive</span> <span class="l">.</span></h2>
+<h2 class="a"><span>Archive</span></h2>
 <div class="arc-g" id="arc"></div>
 </div>
 </section>
@@ -209,7 +209,7 @@ function render(){
   +(lines(p.answers).length?'<p class="pz-cnt">'+both('間違いは全部で <b>'+lines(p.answers).length+'</b> 個','<b>'+lines(p.answers).length+'</b> things to find')+'</p>':'')
   +'<div class="tmr" id="tmr"><div class="tmr-l"><small>'+both('制限時間タイマー','TIMER')+'</small><b id="tmr-d">'+fmtT(TM.left)+'</b></div><div class="tmr-b"><button type="button" class="tmr-go" id="tmr-go">'+tmrLabel()+'</button><button type="button" class="tmr-rs" id="tmr-rs">'+both('リセット','Reset')+'</button></div><div class="tmr-bar"><i id="tmr-bar" style="width:'+(TM.total?TM.left/TM.total*100:100)+'%"></i></div></div>'
   +'<div class="frame" id="frame" role="button" tabindex="0" aria-label="'+esc(L==='en'?'Enlarge the picture':'絵を拡大する')+'"><img src="'+esc(p.image)+'" alt="'+esc(f(p,'alt'))+'"><div class="tout" id="tout"'+(TM.out?'':' hidden')+'><b>Time out!!</b><span>'+both('時間切れ！ 答えをチェックしてみよう','Time’s up! Check the answer')+'</span></div><span class="zoom">⤢ '+both('拡大して見る','Zoom in')+'</span></div>'
-  '<div class="meta"><div><small>'+both('難易度','DIFFICULTY')+'</small>'+stars(p.difficulty)+'<span>'+esc(p.difficulty)+' / 10</span></div>'+(f(p,'time')?'<div><small>'+both('制限時間','TIME LIMIT')+'</small><span>'+esc(f(p,'time'))+'</span></div>':'')+'</div>'
+  +'<div class="meta"><div><small>'+both('難易度','DIFFICULTY')+'</small>'+stars(p.difficulty)+'<span>'+esc(p.difficulty)+' / 10</span></div>'+(f(p,'time')?'<div><small>'+both('制限時間','TIME LIMIT')+'</small><span>'+esc(f(p,'time'))+'</span></div>':'')+'</div>'
   +'<div class="rv">'
   +card('h1','h1','ヒント 1','Hint 1',esc(f(p,'hint1')))
   +card('h2','h2','ヒント 2','Hint 2',esc(f(p,'hint2')))
