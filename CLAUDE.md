@@ -24,7 +24,7 @@ non-technical, and show him what changed in plain words.
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them. `limit_sec` sets the time limit; the puzzle page has a countdown timer that
-  shows “Time out!!” at 0.
+  shows “Time out!!” at 0. The number of things to find (counted from `answers`, one per line) is shown above the picture.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
