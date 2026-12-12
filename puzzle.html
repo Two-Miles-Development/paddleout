@@ -143,6 +143,8 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 .tout span{font-weight:900;font-size:1.05rem}
 @keyframes tpop{from{transform:scale(.4);opacity:0}}
 @media (max-width:600px){.tmr{grid-template-columns:1fr}.tmr-b{justify-content:flex-start}}
+.pz-cnt{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:999px;background:var(--ac,#ff5b2e);color:#fff;font-weight:900;font-size:1.05rem}.pz-cnt b{font-size:1.6em;margin:0 .15em;vertical-align:-.08em}
+.scene h4{margin:5vh 0 1.4vh;font-size:1.2rem;font-weight:900;color:#c2571f}.scene ol{margin:0 0 1.2em;padding-left:1.6em;line-height:1.9}.scene ol li{margin:4px 0}.learn-t p{margin:0 0 1em;line-height:1.95}.learn-t p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -170,7 +172,7 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 <section class="arc" id="archive">
 <div class="wrap">
 <p class="k"><span class="ja">これまでの問題</span><span class="en">Past puzzles</span></p>
-<h2 class="a"><span>Archive</span> <span class="l">.</span></h2>
+<h2 class="a"><span>Archive</span></h2>
 <div class="arc-g" id="arc"></div>
 </div>
 </section>
@@ -192,6 +194,8 @@ function tmrTick(){var last=Date.now();TM.h=setInterval(function(){var n=Date.no
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function f(p,k){var v=L==='en'?(p[k+'_en']||p[k]):p[k];return v||''}
 function lines(t){return String(t||'').split('\n').map(function(x){return x.trim()}).filter(Boolean)}
+/* paragraphs; "## " = subheading; a paragraph of "1. " lines = numbered list */
+function rich(t){return paras(t).map(function(x){if(/^##\s/.test(x))return'<h4>'+esc(x.replace(/^##\s*/,''))+'</h4>';var ls=x.split('\n').map(function(l){return l.trim()}).filter(Boolean);if(ls.every(function(l){return/^\d+[.．]\s*/.test(l)}))return'<ol>'+ls.map(function(l){return'<li>'+esc(l.replace(/^\d+[.．]\s*/,''))+'</li>'}).join('')+'</ol>';return'<p>'+esc(ls.join(''))+'</p>'}).join('')}
 function paras(t){return String(t||'').split(/\n\s*\n/).map(function(x){return x.trim()}).filter(Boolean)}
 function both(ja,en){return'<span class="ja">'+ja+'</span><span class="en">'+en+'</span>'}
 function stars(n){n=Math.max(0,Math.min(10,+n||0));var s='';for(var i=0;i<10;i++)s+=i<n?'★':'<i>★</i>';return'<span class="stars" aria-label="'+n+' / 10">'+s+'</span>'}
@@ -205,6 +209,7 @@ function render(){
   var ans='<p class="rv-warn">'+both('※ 答えが表示されます','Spoiler: this shows the answer')+'</p><ol>'+lines(f(p,'answers')).map(function(a){return'<li>'+esc(a)+'</li>'}).join('')+'</ol>';
   el.innerHTML='<section class="pz"><div class="wrap">'
   +'<div class="pz-head"><div><span class="pz-new'+(isNew?'':' pz-old')+'">'+both('第'+num(p)+'回','No. '+num(p))+(isNew?' <small>'+both('最新','LATEST')+'</small>':'')+'</span><h2>'+esc(f(p,'title'))+'</h2></div><span class="pz-date">'+esc(fmtDate(p.date))+'</span></div>'
+  +(lines(p.answers).length?'<p class="pz-cnt">'+both('間違いは全部で <b>'+lines(p.answers).length+'</b> 個','<b>'+lines(p.answers).length+'</b> things to find')+'</p>':'')
   +'<div class="tmr" id="tmr"><div class="tmr-l"><small>'+both('制限時間タイマー','TIMER')+'</small><b id="tmr-d">'+fmtT(TM.left)+'</b></div><div class="tmr-b"><button type="button" class="tmr-go" id="tmr-go">'+tmrLabel()+'</button><button type="button" class="tmr-rs" id="tmr-rs">'+both('リセット','Reset')+'</button></div><div class="tmr-bar"><i id="tmr-bar" style="width:'+(TM.total?TM.left/TM.total*100:100)+'%"></i></div></div>'
   +'<div class="frame" id="frame" role="button" tabindex="0" aria-label="'+esc(L==='en'?'Enlarge the picture':'絵を拡大する')+'"><img src="'+esc(p.image)+'" alt="'+esc(f(p,'alt'))+'"><div class="tout" id="tout"'+(TM.out?'':' hidden')+'><b>Time out!!</b><span>'+both('時間切れ！ 答えをチェックしてみよう','Time’s up! Check the answer')+'</span></div><span class="zoom">⤢ '+both('拡大して見る','Zoom in')+'</span></div>'
   +'<div class="meta"><div><small>'+both('難易度','DIFFICULTY')+'</small>'+stars(p.difficulty)+'<span>'+esc(p.difficulty)+' / 10</span></div>'+(f(p,'time')?'<div><small>'+both('制限時間','TIME LIMIT')+'</small><span>'+esc(f(p,'time'))+'</span></div>':'')+'</div>'
@@ -214,8 +219,8 @@ function render(){
   +card('ans','ans','答え','Answer',ans)
   +'</div></div></section>'
   +'<section class="scene"><div class="wrap"><div class="sc-grid"><div><p class="sc-ref">'+esc(f(p,'scene_ref'))+'</p><p class="k" style="color:var(--mute)">'+both('この場面は？','What’s happening here?')+'</p><h3>'+esc(f(p,'scene_title'))+'</h3></div>'
-  +'<div class="sc-body">'+paras(f(p,'scene')).map(function(x){return'<p>'+esc(x)+'</p>'}).join('')
-  +(lines(f(p,'lessons')).length?'<div class="learn"><p class="k">'+both('この物語から学べること','What we can learn')+'</p><ul>'+lines(f(p,'lessons')).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul></div>':'')
+  +'<div class="sc-body">'+rich(f(p,'scene'))
+  +(lines(f(p,'lessons')).length?'<div class="learn"><p class="k">'+both('この物語から学べること','What we can learn')+'</p>'+(/\n\s*\n/.test(f(p,'lessons'))?'<div class="learn-t">'+rich(f(p,'lessons'))+'</div>':'<ul>'+lines(f(p,'lessons')).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>')+'</div>':'')
   +'</div></div></div></section>';
   document.title='Paddleout | '+(L==='en'?'Bible spot the difference':'聖書で間違い探し')+' – '+f(p,'title');
   renderArc();
