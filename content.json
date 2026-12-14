@@ -174,6 +174,17 @@
       "question": "",
       "title_en": "Keep Rowing, and Raise Your Sail",
       "body_en": "The Bible\n“In their hearts humans plan their course, but the Lord establishes their steps.” — Proverbs 16:9\n\nPicture life and work as setting out to sea in a small boat. There are two ways to move it forward: rowing with your own strength alone, or rowing while also raising a sail and borrowing the power of the wind. Raising the sail does not mean “stopping rowing.” We make plans, we work hard, we pull on the oars. The question is whether we rely on our own strength alone, or also stay connected to a power beyond ourselves.\n\nRowing on your own strength\nMost of us have had seasons of rowing hard with our eyes fixed only on the destination. When we focus, we can accomplish a great deal. But all of our forward motion depends on our own arms. When our energy runs out, the boat stops, and we may sail right past the scenery and the people beside us without noticing.\n\nRaising the sail\nThe wind may carry us to islands we never planned to visit. It can look inefficient, yet an unplanned transfer, a chance meeting or a detour often turns out, looking back, to have been an important turning point. Jesus said, “The wind blows wherever it pleases” (John 3:8). If the One sending that wind knows us better than anyone and loves us, then even when we are carried somewhere unexpected, it becomes a journey toward the best place for us. Sharing our plans with God in prayer, accepting that unplanned events may have meaning, humbly taking advice from others: small attitudes like these become the sail that catches the wind.\n\nIs the destination right?\nWe reach the goal and feel empty. We look up and find the conversations with our family have disappeared. “What good is it for someone to gain the whole world, yet forfeit their soul?” (Mark 8:36). It matters to rest the oars now and then and ask again where we are heading.\n\nEven in the storm\nIllness, losing a job, parting from someone we love: some storms no amount of effort can fix. Yet every storm ends one day. If the sail is up, the wind carries the boat forward even when our arms are weak.\n\nWe make plans and pull on the oars with all our strength. At the same time, we raise the sail and stay ready to catch God’s wind. Is the sail up on your boat today?"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "希望にフォーカス",
+      "body": "世の中の雑音にとらわれずに希望にフォーカスするようにしたいね！",
+      "question": "",
+      "title_en": "Focus on Hope",
+      "body_en": "Let’s not get caught up in the noise of the world, and keep our focus on hope!"
     }
   ],
   "videos": [
@@ -561,6 +572,22 @@
       "publish": "YES",
       "archive": "NO",
       "date": "2026-12-14",
+      "title": "Morning Session（日刊記事）に Day 12「希望にフォーカス」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 12, “Focus on Hope,” is up.",
+      "link": "#morning"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-14",
+      "title": "Night Cap に第4作「谷間の慰め」を追加しました。",
+      "title_en": "Night Cap: our fourth creation, “Comfort in the Valley,” is up.",
+      "link": "#bar"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-14",
       "title": "Weekly Deep Dive（週刊記事）に Vol. 3「オールを漕ぎながら、帆を上げよう」を追加しました。",
       "title_en": "Weekly Deep Dive (weekly article): Vol. 3, “Keep Rowing, and Raise Your Sail,” is up.",
       "link": "#weekly"
@@ -663,6 +690,47 @@
     }
   ],
   "cocktails": [
+    {
+      "publish": "YES",
+      "id": "2026-12-comfort-in-the-valley",
+      "no": 4,
+      "date": "2026-12-14",
+      "name": "谷間の慰め",
+      "name_en": "Comfort in the Valley",
+      "image": "img/cocktails/2026-12-comfort-in-the-valley.jpg",
+      "alt": "ロックグラスに注がれた深い紫色のカクテルと、ブラックベリー、ローズマリー",
+      "alt_en": "A deep purple cocktail in a rocks glass with blackberries and rosemary",
+      "theme": "慰め・信頼・神の臨在",
+      "theme_en": "Comfort, trust and the presence of God",
+      "color": "深い紫、ワインレッド",
+      "color_en": "Deep purple and wine red",
+      "glass": "オールドファッションドグラス",
+      "glass_en": "Old fashioned glass",
+      "image_note": "暗い谷間に差し込む、消えることのない光",
+      "image_note_en": "A light that never goes out, shining into a dark valley",
+      "taste": "ブラックベリーとカシスの濃厚な果実味を中心にした、落ち着いた味わいです。最初はベリーの深い甘さ、続いてレモンの穏やかな酸味、最後にジンとローズマリーの植物的な香りが残ります。甘すぎず、少しビターで、静かな余韻を楽しめる大人のカクテルです。まるで深い森の中で、静かに一息つくような味わいを目指しました。",
+      "taste_en": "A calm, grown-up drink built around the rich fruit of blackberry and cassis. First comes the deep sweetness of berries, then the gentle tartness of lemon, and finally the botanical notes of gin and rosemary linger. Not too sweet, slightly bitter, with a quiet finish — like pausing to catch your breath deep in a forest.",
+      "levels": "甘さ|3\n酸味|2\nアルコール感|3",
+      "levels_en": "Sweetness|3\nTartness|2\nStrength|3",
+      "mixed": "ジン、クレーム・ド・カシス、ブルーベリーシロップ、レモンジュース、ソーダ",
+      "mixed_en": "Gin, crème de cassis, blueberry syrup, lemon juice, soda",
+      "concept": "孤独・恐れ・苦難、そしてどんな暗闇の中にも共にいてくださる神の存在がテーマです。ブラックベリーやカシスを思わせる深い紫色で「死の陰の谷」を表現しながらも、最後には光が感じられる一杯を目指しました。どんなに暗い谷を歩む時でも、神が共にいる。その慰めが、心に平安をもたらします。",
+      "concept_en": "The theme is loneliness, fear and hardship — and the God who is with us in any darkness. A deep purple, like blackberry and cassis, expresses “the valley of the shadow of death,” yet the drink aims to leave you sensing light at the end. However dark the valley we walk through, God is with us, and that comfort brings peace to the heart.",
+      "verse": "たとえ死の陰の谷を歩むとも、わたしは災いを恐れない。あなたがわたしと共にいてくださる。",
+      "verse_en": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me.",
+      "verse_ref": "詩編 23編4節",
+      "verse_ref_en": "Psalm 23:4",
+      "meaning": "この言葉は、ダビデが神への信頼を歌った詩編の一節です。人生には、苦しみや悲しみ、恐れに満ちた「死の陰の谷」と呼ばれる時があります。しかし、神が共にいてくださるなら、私たちは決して一人ではありません。\n\nこの言葉は、どんな困難の中でも、神の愛と導きがあることを教えています。",
+      "meaning_en": "These words come from a psalm in which David sings of his trust in God. Life has seasons we might call “the valley of the shadow of death” — times full of pain, sorrow and fear. But if God is with us, we are never alone.\n\nThese words teach us that God’s love and guidance are there in any hardship.",
+      "recipe": "ジン|30ml\nクレーム・ド・カシス|15ml\nブルーベリーシロップ|10ml\nレモンジュース|15ml\nソーダ|45ml",
+      "recipe_en": "Gin|30 ml\nCrème de cassis|15 ml\nBlueberry syrup|10 ml\nLemon juice|15 ml\nSoda|45 ml",
+      "steps": "シェーカーにジン、カシス、ブルーベリーシロップ、レモンジュースを入れる。\n氷を加えてシェイクする。\n大きな氷を入れたロックグラスに注ぐ。\nソーダを加えて軽く混ぜる。\nブラックベリーとローズマリーを飾る。",
+      "steps_en": "Put the gin, cassis, blueberry syrup and lemon juice in a shaker.\nAdd ice and shake.\nPour into a rocks glass with a large ice cube.\nAdd the soda and stir lightly.\nGarnish with blackberries and rosemary.",
+      "tips": "大きな透明の氷を使うことで、深い紫色がより美しく見えます。\nローズマリーは羊飼いの杖を連想させるように、まっすぐ立てて飾ります。",
+      "tips_en": "A large, clear ice cube makes the deep purple look even more beautiful.\nStand the rosemary straight up, like a shepherd’s staff.",
+      "abv_note": "アルコール度数は使用するジンによって変わります。",
+      "abv_note_en": "The alcohol content depends on the gin you use."
+    },
     {
       "publish": "YES",
       "id": "2026-12-living-water",
