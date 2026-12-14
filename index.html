@@ -826,8 +826,6 @@ html[lang] .pzv-in .pzv-r{font-family:Anton,"Zen Kaku Gothic New",sans-serif;fon
 .qn-rule{font-size:.82rem;opacity:.75;line-height:1.75;margin:14px 0 0}
 .qn-msg{font-weight:900;margin:10px 0 0}
 .core{position:relative;background:radial-gradient(120% 80% at 85% 0%,#1d3a5c 0%,#0f1b2b 55%,#0a121d 100%);color:#f4efe8;padding:14vh 0 13vh;overflow:hidden;border-top:6px solid var(--ac)}
-.core::after{content:'';position:absolute;left:0;right:0;bottom:0;height:90px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 40'%3E%3Cpath d='M0 20 Q50 0 100 20 T200 20 T300 20 T400 20' fill='none' stroke='%23f4efe8' stroke-opacity='.12' stroke-width='3'/%3E%3C/svg%3E") repeat-x bottom/400px 40px;animation:cowave 9s linear infinite;pointer-events:none}
-@keyframes cowave{to{background-position:400px bottom}}
 .co-in{position:relative;max-width:980px;margin:0 auto;padding:0 6vw}
 .co-k{display:inline-block;font-family:Anton,"Zen Kaku Gothic New",sans-serif;letter-spacing:.24em;font-size:clamp(.95rem,1.6vw,1.15rem);color:#fff;background:var(--ac);padding:8px 16px;border-radius:6px;margin:0 0 5vh}
 .co-t{margin:0;white-space:pre-line;font-weight:900;font-size:clamp(2.4rem,7.6vw,5.6rem);line-height:1.15;letter-spacing:-.005em}
@@ -851,8 +849,7 @@ html:not([data-mode="en"]) .co-t{line-height:1.35;font-size:clamp(1.8rem,7.4vw,4
 .co-flow li b{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-family:Anton,sans-serif;font-weight:400;font-size:.95rem}
 .co-flow li:last-child{background:var(--ac);border-color:var(--ac)}
 .co-flow li:last-child b{background:#fff;color:var(--ac)}
-.co-po{margin:4vh 0 0;font-family:Anton,sans-serif;font-size:clamp(3.4rem,12vw,7.5rem);line-height:1;color:var(--ac);letter-spacing:.01em;transform-origin:left bottom;animation:copo 2.8s ease-in-out infinite}
-@keyframes copo{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(1deg) translateX(6px)}}
+.co-po{margin:4vh 0 0;font-family:Anton,sans-serif;font-size:clamp(3.4rem,12vw,7.5rem);line-height:1;color:var(--ac);letter-spacing:.01em}
 .co-close{max-width:40em;margin:7vh 0 0;font-size:clamp(1.15rem,2.4vw,1.45rem);line-height:1.95;font-weight:900;white-space:pre-line}
 .co-v.co-v1{margin:0 0 6vh;padding:2px 0 2px 18px;border-top:0;border-left:3px solid var(--ac)}
 .co-lead p{margin:0 0 1.2em}.co-lead p:last-child{margin:0}
