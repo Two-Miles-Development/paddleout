@@ -765,6 +765,7 @@ html[lang] .pzv-in .pzv-r{font-family:Anton,"Zen Kaku Gothic New",sans-serif;fon
 .nw-list{list-style:none;margin:0;padding:0}
 .nw-list li{display:flex;gap:14px;align-items:baseline;padding:6px 0;border-bottom:1px dashed rgba(128,128,128,.3)}
 .nw-list li:last-child{border-bottom:0}
+.news:has(+ .core:not([hidden])) .nw-in{border-bottom:0}
 .nw-list time{flex:none;font-family:Anton,sans-serif;letter-spacing:.06em;opacity:.65;font-size:.9rem}
 .nw-list a{color:inherit;font-weight:700;text-decoration:none;line-height:1.7}
 .nw-list a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -945,8 +946,8 @@ html[lang="ja"] .dm-h{font-family:"Shippori Mincho",serif;font-style:normal;lett
 </div>
 </div><div class="cheer" id="cheer"><button class="ch-btn" id="ch-btn" type="button" aria-describedby="ch-hint ch-tip"><svg class="ch-ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ch-c" d="M60,60 m-49,0 a49,49 0 1,1 98,0 a49,49 0 1,1 -98,0"/></defs><text><textPath href="#ch-c" textLength="306">SEND A CHEER ✦ GOD BLESS YOU ✦</textPath></text></svg><span class="ch-core"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M4 21h8v22H4a1.5 1.5 0 0 1-1.5-1.5v-19A1.5 1.5 0 0 1 4 21z" fill="currentColor"/><path d="M15 21.5 23.5 5.2c3.4.2 5.6 3.1 4.9 6.4L27 19h12.2a4.2 4.2 0 0 1 4.1 5.1l-3.4 15.4A4.6 4.6 0 0 1 35.4 43H15z" fill="currentColor"/></svg></span><span class="sr" data-i="ch_btn">Send a cheer</span><span class="ch-pulse" aria-hidden="true"></span><span class="ch-call" aria-hidden="true"><b data-i="ch_call">TAP HERE!</b><svg class="ch-fat" viewBox="0 0 34 30" width="34" height="30"><path d="M0 9 H16 V2.5 a1.6 1.6 0 0 1 2.7-1.2 L32.4 13.8 a1.6 1.6 0 0 1 0 2.4 L18.7 28.7 a1.6 1.6 0 0 1-2.7-1.2 V21 H0 Z" fill="#fff"/></svg></span></button><div class="ch-tx"><p class="ch-n"><b id="ch-num">—</b> <span data-i="ch_unit">cheers sent</span></p><p class="ch-h" id="ch-hint" data-i="ch_hint">Tap to send a cheer</p></div><p class="ch-msg" id="ch-msg" role="status" aria-live="polite"></p><p class="ch-tip" id="ch-tip" role="tooltip" data-i="ch_tip">You can send one cheer a day. Come back tomorrow to send another!</p></div></div>
 
-<section class="core" id="core" hidden><div class="co-in" id="m-core"></div></section>
 <section class="news" id="news"><div class="nw-in"><p class="nw-k">NEWS</p><div class="nw-body"><ul class="nw-list" id="nw-list"></ul><details class="nw-arc" id="nw-arc" hidden><summary data-i="nw_arc">Past news</summary><ul class="nw-list" id="nw-old"></ul></details></div></div></section>
+<section class="core" id="core" hidden><div class="co-in" id="m-core"></div></section>
 
 <section id="morning">
 <div class="cover"><img src="img/morning.jpg" alt="A straw hat and iced drinks on an ocean-view bar" style="object-position:50% 65%"><h2 class="a">Morning<br>Session</h2></div>
