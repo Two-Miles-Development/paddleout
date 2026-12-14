@@ -41,6 +41,9 @@ non-technical, and show him what changed in plain words.
   `label` can stay empty (it becomes DAY 3 / VOL. 2 automatically).
   Paragraphs in `body` are separated by a blank line (`\n\n`); the first paragraph
   is the lead shown on the page. `question` is an optional question to readers.
+- `core` (“Paddleout が伝えたいこと”, `#core`, right under the hero, the most prominent block): the site's core message,
+  Masa's essay on rowing and raising the sail (Proverbs 16:9). `lead` is always shown; `body` (full text, `## ` = subheading)
+  opens with “全文を読む”; `points` = one per line.
 - `news`: site announcements shown above the daily articles. **Newest at the top.** Only the latest 3 show; older ones go to “過去のお知らせ” automatically.
   When Masa says to archive one, set `"archive": "YES"` (it moves to “過去のお知らせ”). `link` jumps to a section (e.g. `#bar`).
 - `cocktails` (Night Cap section `#bar`): **newest at the top**; older ones appear in “カクテルリスト” (styled like a drink menu). The newest is labeled “今宵の一杯”.
