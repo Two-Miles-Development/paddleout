@@ -518,6 +518,28 @@
     "catch_en": "Small groups, led by a facilitator.\nLots of people to meet.",
     "notice_en": "Japanese speakers only. The meetup is held entirely in Japanese."
   },
+  "core": {
+    "publish": "YES",
+    "kicker": "Paddleout が伝えたいこと",
+    "kicker_en": "Our core message",
+    "title": "オールだけでなく、\n**帆を広げよう。**",
+    "title_en": "Don’t just row.\n**Raise your sail.**",
+    "lead": "先が見えないこれからの時代。霧の中で行き先を決め、途中で折れてしまうかもしれないオールを握りしめて、自分ひとりの力で舟を漕ぎ続ける。そんなプレッシャーや恐怖、不安を抱えているビジネスパーソンは少なくありません。そして、最後の最後で神頼み……。",
+    "lead_en": "The road ahead is hard to see. In the fog, we pick a direction, grip an oar that might snap halfway, and keep rowing on our own strength alone. Many business people carry that kind of pressure, fear and anxiety. And then, at the very last moment, a desperate prayer…",
+    "body": "でも、舟にはオールだけでなく帆もあります。帆を広げ、風を信じ、その力を借りて、ときには風に身をまかせる。どんな状況でも、舟がどこに向かっても、いつも神様とつながっているという安心感。それが私たちの拠り所であり、軸です。",
+    "body_en": "But a boat has a sail as well as oars. Raise the sail, trust the wind, borrow its strength, and at times let it carry you. Whatever happens, wherever the boat is headed, there is the peace of always being connected to God. That is our anchor, our core.",
+    "flow": "拠り所（軸）がある\nだから、希望がもてる\nだから、試行錯誤を楽しめる\nだから、オールを漕ぐ意欲が湧く\nだから、しっかり前進できる",
+    "flow_en": "We have an anchor, a core\nSo we can have hope\nSo we can enjoy the trial and error\nSo we want to row\nSo we move steadily forward",
+    "close": "軸をもつだけで、自然治癒力が湧いてくるように、「希望 ➨ 意欲」の力で、自ら未来を好転させることができる。それが Paddleout の伝えたいことです。",
+    "close_en": "Just by having a core, like the body’s natural power to heal, “hope ➨ motivation” lets us turn our own future for the better. That is what Paddleout is here to share.",
+    "verse": "わたしがあなたがたに対していだいている計画はわたしが知っている。……あなたがたに将来を与え、希望を与えようとするものである。",
+    "verse_en": "For I know the plans I have for you… to give you a future and a hope.",
+    "verse_ref": "エレミヤ書 29章11節",
+    "verse_ref_en": "Jeremiah 29:11",
+    "button": "週刊記事「将来と希望」を読む",
+    "button_en": "Read the weekly article: “A Future and a Hope”",
+    "article": "将来と希望"
+  },
   "news": [
     {
       "publish": "YES",
