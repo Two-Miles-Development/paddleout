@@ -185,6 +185,17 @@
       "question": "",
       "title_en": "Focus on Hope",
       "body_en": "Let’s not get caught up in the noise of the world, and keep our focus on hope!"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "来年の目標",
+      "body": "そろそろ来年の目標を考える時期ですね。\n来年はどこに向かって漕ぎ出そうか？どんな人と出会いたいか、など考えることは楽しいですね。",
+      "question": "",
+      "title_en": "Next Year’s Goals",
+      "body_en": "It’s about time to start thinking about next year’s goals.\nWhere will we paddle out to next year? What kind of people do we want to meet? Thinking about these things is fun, isn’t it?"
     }
   ],
   "videos": [
@@ -571,6 +582,14 @@
     {
       "publish": "YES",
       "archive": "NO",
+      "date": "2026-12-15",
+      "title": "Morning Session（日刊記事）に Day 13「来年の目標」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 13, “Next Year’s Goals,” is up.",
+      "link": "#morning"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
       "date": "2026-12-14",
       "title": "Morning Session（日刊記事）に Day 12「希望にフォーカス」を追加しました。",
       "title_en": "Morning Session (daily article): Day 12, “Focus on Hope,” is up.",
@@ -796,8 +815,8 @@
       "levels_en": "Sweetness|4\nTartness|3\nStrength|4",
       "mixed": "赤ワイン、ぶどうジュース、ザクロシロップ、レモンジュース、ソーダ",
       "mixed_en": "Red wine, grape juice, pomegranate syrup, lemon juice, soda",
-      "concept": "神の恵みによる喜びと祝福を、豊かなぶどうの味わいで表現しました。第1作の「希望の光」が黄金色の静かなカクテルだったのに対して、今回は祝福・喜び・豊かさを象徴する、深いルビー色の華やかな一杯です。",
-      "concept_en": "The joy and blessing of God’s grace, expressed through the rich flavor of grapes. Where our first cocktail, “Light of Hope,” was a quiet golden drink, this one is a vibrant deep-ruby glass that stands for blessing, joy and abundance.",
+      "concept": "神の恵みによる喜びと祝福を、豊かなぶどうの味わいで表現しました。祝福・喜び・豊かさを象徴する、深いルビー色の華やかな一杯です。",
+      "concept_en": "The joy and blessing of God’s grace, expressed through the rich flavor of grapes. A vibrant deep-ruby glass that stands for blessing, joy and abundance.",
       "verse": "イエスはこれを最初のしるしとしてガリラヤのカナで行い、ご自分の栄光を現された。それで、弟子たちはイエスを信じた。",
       "verse_en": "What Jesus did here in Cana of Galilee was the first of the signs through which he revealed his glory; and his disciples believed in him.",
       "verse_ref": "ヨハネの福音書 2章11節（2章1〜11節）",
