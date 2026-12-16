@@ -196,6 +196,17 @@
       "question": "",
       "title_en": "Next Year’s Goals",
       "body_en": "It’s about time to start thinking about next year’s goals.\nWhere will we paddle out to next year? What kind of people do we want to meet? Thinking about these things is fun, isn’t it?"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "神様のささやき",
+      "body": "忙しさや問題は大きな叫び声を上げて私たちの注目をあげようと迫ります。\nそれに対して「心配しなくてもいいよ」と神様はささやきます。\nほとんどの問題や心配は後になれば大したことではない。忙しさも整理して一つずつやっていけば大したことじゃない。",
+      "question": "",
+      "title_en": "God’s Whisper",
+      "body_en": "Busyness and problems shout loudly, pressing for our attention.\nIn contrast, God whispers, “You don’t need to worry.”\nMost problems and worries turn out to be no big deal later on. Busyness, too, is no big deal if we sort things out and take them one at a time."
     }
   ],
   "videos": [
@@ -561,8 +572,8 @@
     "verse_ref_en": "Proverbs 16:9",
     "title": "先が見えない時代こそ、\n**帆を上げよう。**",
     "title_en": "When the way ahead is unclear,\n**raise your sail.**",
-    "lead": "仕事がなくなるかもしれない。積み上げてきた知識や技術が、通用しなくなるかもしれない。どこに向かえばいいのか、何をしたらいいのかわからない。生きがいや、自分の存在意義さえ見失いそうになる——。私たちは今、そんな先の見えにくい時代へと漕ぎ出そうとしています。\n\n人生や仕事を、小さな舟で沖へ漕ぎ出していくことにたとえてみましょう。舟を進める方法は二つあります。自分の力だけで漕ぐ方法と、漕ぐと同時に帆を上げ、風の力を借りる方法です。\n\n帆を上げることは「漕ぐのをやめること」ではありません。私たちは計画を立て、努力し、オールを動かします。聖書の箴言（16章9節）も、人が自分の道を考え計ることを否定してはいません。そのうえで、自分の力だけに頼って進むのか、それとも自分を超えた力にもつながって進むのか。",
-    "lead_en": "Your job might disappear. The knowledge and skills you have built up might stop being enough. You may not know where to head, or what to do next. You may even feel close to losing your sense of purpose, or of why you matter at all. That is the kind of hard-to-see era we are now paddling out into.\n\nPicture life and work as setting out to sea in a small boat. There are two ways to move it forward: rowing with your own strength alone, or rowing while also raising a sail and borrowing the power of the wind.\n\nRaising the sail does not mean “stopping rowing.” We make plans, we work hard, we pull on the oars. The Bible’s Proverbs (16:9) doesn’t deny that people plan their own way. The question is whether we move forward relying on our own strength alone, or while also being connected to a power beyond ourselves.",
+    "lead": "仕事がなくなるかもしれない。積み上げてきた知識や技術が、通用しなくなるかもしれない。どこに向かえばいいのか、何をしたらいいのかわからない。生きがいや、自分の存在意義さえ見失いそうになる——。私たちは今、そんな先の見えにくい時代へと漕ぎ出そうとしています。\n\n人生や仕事を、小さな舟で沖へ漕ぎ出していくことにたとえてみましょう。舟を進める方法は二つあります。自分の力だけで漕ぐ方法と、漕ぐと同時に帆を上げ、風の力を借りる方法です。\n\n帆を上げることは「漕ぐのをやめること」ではありません。私たちは計画を立て、努力し、オールを動かします。聖書の箴言（16章9節）も、人が自分の道を考え計ることを否定してはいません。そのうえで、自分の力だけに頼って進むのか、それとも自分を超えた力にもつながって進むのか⋯",
+    "lead_en": "Your job might disappear. The knowledge and skills you have built up might stop being enough. You may not know where to head, or what to do next. You may even feel close to losing your sense of purpose, or of why you matter at all. That is the kind of hard-to-see era we are now paddling out into.\n\nPicture life and work as setting out to sea in a small boat. There are two ways to move it forward: rowing with your own strength alone, or rowing while also raising a sail and borrowing the power of the wind.\n\nRaising the sail does not mean “stopping rowing.” We make plans, we work hard, we pull on the oars. The Bible’s Proverbs (16:9) doesn’t deny that people plan their own way. The question is whether we move forward relying on our own strength alone, or while also being connected to a power beyond ourselves…",
     "points_k": "帆を上げていれば",
     "points_k_en": "With your sail up",
     "points": "計画どおりにいかなくても、思いがけない出会いや新しい道に心を開いて進める\n向かう先を見失っても、軌道修正ができる\n自分の価値を、能力や成果だけで測らなくてよくなる\n嵐で漕げなくなっても、前に進み続けられる",
@@ -579,6 +590,14 @@
     "more_q_en": "What does raising the sail actually look like? What if the destination is wrong? What if a storm leaves you unable to row?"
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-16",
+      "title": "Morning Session（日刊記事）に Day 14「神様のささやき」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 14, “God’s Whisper,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
