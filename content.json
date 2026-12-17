@@ -207,6 +207,17 @@
       "question": "",
       "title_en": "God’s Whisper",
       "body_en": "Busyness and problems shout loudly, pressing for our attention.\nIn contrast, God whispers, “You don’t need to worry.”\nMost problems and worries turn out to be no big deal later on. Busyness, too, is no big deal if we sort things out and take them one at a time."
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "岩の上に家を建てる",
+      "body": "何かしっかりとしたものにつながって生きて行くことは大事ですね。聖書には岩の上に家を建てろ、と言っています。砂の上の家は嵐が来たら流されてしまいます。",
+      "question": "",
+      "title_en": "Build Your House on the Rock",
+      "body_en": "It matters to live connected to something solid. The Bible tells us to build our house on the rock. A house built on sand gets washed away when the storm comes."
     }
   ],
   "videos": [
@@ -586,10 +597,26 @@
     "close_en": "We plan our course in our hearts and pull on the oars with all our strength. And there is One who guides our steps. Even when the way ahead is unclear, an anchor that never moves gives us a steady core. With that core, we can hold on to hope wherever we are headed. So let’s set out again today with hope in our hearts.\nPaddle out!",
     "more_close": "閉じる",
     "more_close_en": "Close",
-    "more_q": "帆を上げるとは、具体的にどういうことなのか。目指す場所が間違っていたら？ 嵐で漕げなくなったら？",
+    "more_q": "帆を上げるとは具体的にどういうことなのか。目指す場所が間違っていたら？ 嵐で漕げなくなったら？",
     "more_q_en": "What does raising the sail actually look like? What if the destination is wrong? What if a storm leaves you unable to row?"
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-17",
+      "title": "Break Time（間違い探し）に第5回「バベルの塔の建設現場」を追加しました。",
+      "title_en": "Break Time (spot the difference): Puzzle No. 5, “Building the Tower of Babel,” is up.",
+      "link": "#puzzle"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-17",
+      "title": "Morning Session（日刊記事）に Day 15「岩の上に家を建てる」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 15, “Build Your House on the Rock,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
