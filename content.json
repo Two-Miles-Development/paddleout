@@ -218,6 +218,17 @@
       "question": "",
       "title_en": "Build Your House on the Rock",
       "body_en": "It matters to live connected to something solid. The Bible tells us to build our house on the rock. A house built on sand gets washed away when the storm comes."
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "謙遜とは",
+      "body": "「謙遜とは自分のことを取るに足りないものとして考えるのではなく他人のことを自分の事よりも考えることである -Humility is not to think less of you but to think of you less.」",
+      "question": "",
+      "title_en": "What Humility Is",
+      "body_en": "“Humility is not thinking less of yourself, but thinking of yourself less.”"
     }
   ],
   "videos": [
@@ -601,6 +612,14 @@
     "more_q_en": "What does raising the sail actually look like? What if the destination is wrong? What if a storm leaves you unable to row?"
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-18",
+      "title": "Morning Session（日刊記事）に Day 16「謙遜とは」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 16, “What Humility Is,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
