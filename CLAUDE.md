@@ -25,6 +25,7 @@ non-technical, and show him what changed in plain words.
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them. `limit_sec` sets the time limit; the puzzle page has a countdown timer that
   shows “Time out!!” at 0. The number of things to find (counted from `answers`, one per line) is shown above the picture.
+  After starting the timer, 「全部見つけた！」 stops it and shows the time with share buttons (X, LINE, Facebook, copy; the phone share menu where available).
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
@@ -58,7 +59,9 @@ non-technical, and show him what changed in plain words.
   `icons` to the question: one `answer number|image path` per line (1 = first answer posted), e.g. `1|img/answers/2037-01.jpg`.
   To take an answer off the page without the owner password, add `hide` to the question: answer numbers (or ids), one per line.
   `hide_before` (UTC time, e.g. `2026-12-08T23:30:00Z`) hides every answer posted before then.
-  It stays in Netlify Blobs until removed on `index.html?owner`. The old answer of `2026-12-2037` is hidden with `hide_before` (Masa's request).
+  It stays in Netlify Blobs until removed on `index.html?owner`.
+  `owner_answer` (+ `_en`, paragraphs separated by a blank line) is the founder's own answer; it shows with the
+  visitors' answers in “Past questions & answers / 過去の質問と回答” (after a newer question starts; shown above ASK THE FOUNDER). Deploy previews show the live answers when the preview has none of its own. The old answer of `2026-12-2037` is hidden with `hide_before` (Masa's request).
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
   When no video is published, the Talk section shows "Coming soon" (the subtitle guide stays).
 - `qa`: **newest at the top.** In `answer`, a paragraph starting with `> ` is a Bible

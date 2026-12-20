@@ -43,7 +43,12 @@ export default async (req, context) => {
   if (req.method === "GET") {
     const q = new URL(req.url).searchParams.get("q");
     if (!validId(q)) return reply({ error: "bad_question" }, 400);
-    return reply({ answers: (await s.get("q/" + q, { type: "json" })) || [] });
+    let list = (await s.get("q/" + q, { type: "json" })) || [];
+    // Deploy previews keep their own test answers; when a preview has none, show the live answers (read only).
+    if (!live && !list.length) {
+      try { list = (await getStore({ name: "answers", consistency: "strong" }).get("q/" + q, { type: "json" })) || []; } catch {}
+    }
+    return reply({ answers: list });
   }
   if (req.method !== "POST") return reply({ error: "method_not_allowed" }, 405);
   let b = {};
