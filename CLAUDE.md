@@ -58,7 +58,9 @@ non-technical, and show him what changed in plain words.
   `icons` to the question: one `answer number|image path` per line (1 = first answer posted), e.g. `1|img/answers/2037-01.jpg`.
   To take an answer off the page without the owner password, add `hide` to the question: answer numbers (or ids), one per line.
   `hide_before` (UTC time, e.g. `2026-12-08T23:30:00Z`) hides every answer posted before then.
-  It stays in Netlify Blobs until removed on `index.html?owner`. The old answer of `2026-12-2037` is hidden with `hide_before` (Masa's request).
+  It stays in Netlify Blobs until removed on `index.html?owner`.
+  `owner_answer` (+ `_en`, paragraphs separated by a blank line) is the founder's own answer; it shows with the
+  visitors' answers when the question is in “これまでの質問” (after a newer question starts). The old answer of `2026-12-2037` is hidden with `hide_before` (Masa's request).
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
   When no video is published, the Talk section shows "Coming soon" (the subtitle guide stays).
 - `qa`: **newest at the top.** In `answer`, a paragraph starting with `> ` is a Bible
