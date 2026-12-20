@@ -209,7 +209,7 @@ function tmrCanDone(){return TM.done==null&&!TM.out&&(TM.run||TM.left<TM.total)}
 function jaT(n){n=Math.round(n);var m=Math.floor(n/60),x=n%60;return(m?m+'分':'')+x+'秒'}
 function enT(n){n=Math.round(n);var m=Math.floor(n/60),x=n%60;return(m?m+' min ':'')+x+' sec'}
 function shareURL(p){return'https://paddleout.life/puzzle.html?p='+encodeURIComponent(p.id)}
-function shareText(p){var t=TM.done;return L==='en'?'I found everything in Bible Spot the Difference No. '+num(p)+', “'+f(p,'title')+'”, in '+enT(t)+'! How fast can you find them? #Paddleout':'聖書で間違い探し 第'+num(p)+'回「'+f(p,'title')+'」、'+jaT(t)+'で全部見つけた！ あなたは何秒で見つけられる？ #Paddleout'}
+function shareText(p){var t=TM.done;return L==='en'?'Give “Bible Spot the Difference” a try! (I found them all in '+enT(t)+'.)':'「聖書で間違い探し」にトライしてみてください（私は'+jaT(t)+'で全部見つけました）'}
 function doneHTML(p){if(TM.done==null||!p)return'';var u=shareURL(p),t=shareText(p);
  return'<div class="done"><p class="done-k">'+both('おめでとうございます！','CONGRATULATIONS!')+'</p><p class="done-t">'+both('全部見つけた！','Found them all!')+'<b>'+both(jaT(TM.done),enT(TM.done))+'</b></p><p class="done-s">'+both('結果をシェアして、友だちや同僚にも挑戦してもらおう！','Share your time and challenge your friends and colleagues!')+'</p><div class="done-b">'
  +(navigator.share?'<button type="button" class="sh sh-n" id="sh-n">'+both('シェアする','Share')+'</button>':'')
