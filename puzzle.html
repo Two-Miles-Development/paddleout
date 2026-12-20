@@ -12,6 +12,13 @@ gtag('js',new Date());gtag('config','G-JSS8DPC0CZ');})();
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Paddleout | 聖書で間違い探し</title>
 <meta name="description" content="仕事の合間に、頭の体操でひと息。聖書の名場面の絵から「おかしいところ」を探しながら、楽しく聖書にふれる Paddleout の間違い探し。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paddleout">
+<meta property="og:title" content="聖書で間違い探し | Paddleout">
+<meta property="og:description" content="仕事の合間に、頭の体操でひと息。聖書の名場面の絵から「おかしいところ」を探そう。何秒で全部見つけられる？">
+<meta property="og:url" content="https://paddleout.life/puzzle.html">
+<meta property="og:image" content="https://paddleout.life/img/puzzles/2026-12-jericho.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-70%20-70%20140%20140%22%3E%3Ccircle%20r%3D%2262%22%20fill%3D%22%23ff5b2e%22/%3E%3Cg%20transform%3D%22rotate%28-38%29%22%3E%3Cpath%20d%3D%22M0%20-52%20C14%20-31%2015%2010%2010%2040%20Q0%2048%20-10%2040%20C-15%2010%20-14%20-31%200%20-52Z%22%20fill%3D%22%23141210%22/%3E%3Cpath%20d%3D%22M0%20-44%20V38%22%20stroke%3D%22%23ff5b2e%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cpath%20d%3D%22M-50%2026%20Q-37.5%2012%20-25%2026%20T0%2026%20T25%2026%20T50%2026%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -131,6 +138,16 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 .tmr-b button{font:inherit;font-weight:900;border:0;border-radius:99px;padding:12px 26px;cursor:pointer}
 .tmr-go{background:var(--ac);color:#fff;font-size:1.05rem}
 .tmr-rs{background:rgba(255,255,255,.14);color:#fff}
+.tmr-ok{background:var(--sun);color:var(--ink);font-size:1.05rem}
+.tmr-ok[hidden]{display:none}
+.done{margin:0 0 18px;padding:clamp(20px,4vw,30px);border-radius:20px;background:linear-gradient(135deg,var(--ac),#ff8a3d);color:#fff;text-align:center;box-shadow:0 14px 34px rgba(255,91,46,.3);animation:tpop .6s cubic-bezier(.2,1.6,.4,1)}
+.done-k{margin:0;font-family:Anton,sans-serif;letter-spacing:.2em;font-size:.9rem;opacity:.9}
+.done-t{margin:6px 0 4px;font-weight:900;font-size:clamp(1.3rem,3.6vw,1.7rem)}
+.done-t b{display:block;font-family:Anton,"Zen Kaku Gothic New",sans-serif;font-weight:400;font-size:clamp(2.8rem,10vw,4.6rem);line-height:1.1;color:var(--sun);text-shadow:0 4px 18px rgba(0,0,0,.2)}
+.done-s{margin:4px 0 16px;font-weight:700}
+.done-b{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.sh{font:inherit;font-weight:900;border:0;border-radius:99px;padding:11px 22px;cursor:pointer;text-decoration:none;color:#fff;background:rgba(20,18,16,.85)}
+.sh-n{background:#fff;color:var(--ac)}.sh-l{background:#06c755}.sh-f{background:#1877f2}.sh-c{background:rgba(255,255,255,.22)}
 .tmr-bar{grid-column:1/-1;height:6px;border-radius:99px;background:rgba(255,255,255,.15);overflow:hidden}
 .tmr-bar i{display:block;height:100%;background:var(--sun);border-radius:99px;transition:width .2s linear}
 .tmr.run .tmr-go{background:#fff;color:var(--ink)}
@@ -185,11 +202,23 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 (function(){
 var $=function(id){return document.getElementById(id)};
 var L='ja',P=[],cur=null;
-var TM={id:null,total:90,left:90,run:false,out:false,h:null};
+var TM={id:null,total:90,left:90,run:false,out:false,h:null,done:null};
 function fmtT(n){n=Math.max(0,Math.ceil(n));return Math.floor(n/60)+':'+('0'+n%60).slice(-2)}
 function tmrLabel(){return TM.run?both('一時停止','Pause'):(TM.left<TM.total&&!TM.out?both('再開','Resume'):both('スタート','Start'))}
-function tmrSet(p){clearInterval(TM.h);TM.id=p.id;TM.total=+p.limit_sec||90;TM.left=TM.total;TM.run=false;TM.out=false}
-function tmrPaint(){var d=document.getElementById('tmr-d');if(!d)return;d.textContent=fmtT(TM.left);document.getElementById('tmr-bar').style.width=(TM.left/TM.total*100)+'%';var t=document.getElementById('tmr');t.classList.toggle('run',TM.run);t.classList.toggle('low',TM.left<=10&&TM.left>0);t.classList.toggle('out',TM.out);document.getElementById('tmr-go').innerHTML=tmrLabel();document.getElementById('tout').hidden=!TM.out}
+function tmrCanDone(){return TM.done==null&&!TM.out&&(TM.run||TM.left<TM.total)}
+function jaT(n){n=Math.round(n);var m=Math.floor(n/60),x=n%60;return(m?m+'分':'')+x+'秒'}
+function enT(n){n=Math.round(n);var m=Math.floor(n/60),x=n%60;return(m?m+' min ':'')+x+' sec'}
+function shareURL(p){return'https://paddleout.life/puzzle.html?p='+encodeURIComponent(p.id)}
+function shareText(p){var t=TM.done;return L==='en'?'I found everything in Bible Spot the Difference No. '+num(p)+', “'+f(p,'title')+'”, in '+enT(t)+'! How fast can you find them? #Paddleout':'聖書で間違い探し 第'+num(p)+'回「'+f(p,'title')+'」、'+jaT(t)+'で全部見つけた！ あなたは何秒で見つけられる？ #Paddleout'}
+function doneHTML(p){if(TM.done==null||!p)return'';var u=shareURL(p),t=shareText(p);
+ return'<div class="done"><p class="done-k">'+both('おめでとうございます！','CONGRATULATIONS!')+'</p><p class="done-t">'+both('全部見つけた！','Found them all!')+'<b>'+both(jaT(TM.done),enT(TM.done))+'</b></p><p class="done-s">'+both('結果をシェアして、友だちや同僚にも挑戦してもらおう！','Share your time and challenge your friends and colleagues!')+'</p><div class="done-b">'
+ +(navigator.share?'<button type="button" class="sh sh-n" id="sh-n">'+both('シェアする','Share')+'</button>':'')
+ +'<a class="sh sh-x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(u)+'">X</a>'
+ +'<a class="sh sh-l" target="_blank" rel="noopener" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(u)+'&text='+encodeURIComponent(t)+'">LINE</a>'
+ +'<a class="sh sh-f" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u)+'">Facebook</a>'
+ +'<button type="button" class="sh sh-c" id="sh-c">'+both('文章をコピー','Copy text')+'</button></div></div>'}
+function tmrSet(p){clearInterval(TM.h);TM.id=p.id;TM.total=+p.limit_sec||90;TM.left=TM.total;TM.run=false;TM.out=false;TM.done=null}
+function tmrPaint(){var d=document.getElementById('tmr-d');if(!d)return;d.textContent=fmtT(TM.left);document.getElementById('tmr-bar').style.width=(TM.left/TM.total*100)+'%';var t=document.getElementById('tmr');t.classList.toggle('run',TM.run);t.classList.toggle('low',TM.left<=10&&TM.left>0);t.classList.toggle('out',TM.out);document.getElementById('tmr-go').innerHTML=tmrLabel();document.getElementById('tout').hidden=!TM.out;var ok=document.getElementById('tmr-ok');if(ok)ok.hidden=!tmrCanDone()}
 function tmrTick(){var last=Date.now();TM.h=setInterval(function(){var n=Date.now();TM.left-=(n-last)/1000;last=n;if(TM.left<=0){TM.left=0;TM.run=false;TM.out=true;clearInterval(TM.h)}tmrPaint()},200)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function f(p,k){var v=L==='en'?(p[k+'_en']||p[k]):p[k];return v||''}
@@ -210,7 +239,7 @@ function render(){
   el.innerHTML='<section class="pz"><div class="wrap">'
   +'<div class="pz-head"><div><span class="pz-new'+(isNew?'':' pz-old')+'">'+both('第'+num(p)+'回','No. '+num(p))+(isNew?' <small>'+both('最新','LATEST')+'</small>':'')+'</span><h2>'+esc(f(p,'title'))+'</h2></div><span class="pz-date">'+esc(fmtDate(p.date))+'</span></div>'
   +(lines(p.answers).length?'<p class="pz-cnt">'+both('間違いは全部で <b>'+lines(p.answers).length+'</b> 個','<b>'+lines(p.answers).length+'</b> things to find')+'</p>':'')
-  +'<div class="tmr" id="tmr"><div class="tmr-l"><small>'+both('制限時間タイマー','TIMER')+'</small><b id="tmr-d">'+fmtT(TM.left)+'</b></div><div class="tmr-b"><button type="button" class="tmr-go" id="tmr-go">'+tmrLabel()+'</button><button type="button" class="tmr-rs" id="tmr-rs">'+both('リセット','Reset')+'</button></div><div class="tmr-bar"><i id="tmr-bar" style="width:'+(TM.total?TM.left/TM.total*100:100)+'%"></i></div></div>'
+  +'<div class="tmr" id="tmr"><div class="tmr-l"><small>'+both('制限時間タイマー','TIMER')+'</small><b id="tmr-d">'+fmtT(TM.left)+'</b></div><div class="tmr-b"><button type="button" class="tmr-go" id="tmr-go">'+tmrLabel()+'</button><button type="button" class="tmr-ok" id="tmr-ok"'+(tmrCanDone()?'':' hidden')+'>'+both('全部見つけた！','Found them all!')+'</button><button type="button" class="tmr-rs" id="tmr-rs">'+both('リセット','Reset')+'</button></div><div class="tmr-bar"><i id="tmr-bar" style="width:'+(TM.total?TM.left/TM.total*100:100)+'%"></i></div></div><div id="done">'+doneHTML(p)+'</div>'
   +'<div class="frame" id="frame" role="button" tabindex="0" aria-label="'+esc(L==='en'?'Enlarge the picture':'絵を拡大する')+'"><img src="'+esc(p.image)+'" alt="'+esc(f(p,'alt'))+'"><div class="tout" id="tout"'+(TM.out?'':' hidden')+'><b>Time out!!</b><span>'+both('時間切れ！ 答えをチェックしてみよう','Time’s up! Check the answer')+'</span></div><span class="zoom">⤢ '+both('拡大して見る','Zoom in')+'</span></div>'
   +'<div class="meta"><div><small>'+both('難易度','DIFFICULTY')+'</small>'+stars(p.difficulty)+'<span>'+esc(p.difficulty)+' / 10</span></div>'+(f(p,'time')?'<div><small>'+both('制限時間','TIME LIMIT')+'</small><span>'+esc(f(p,'time'))+'</span></div>':'')+'</div>'
   +'<div class="rv">'
@@ -229,7 +258,10 @@ function renderArc(){
   var old=P.filter(function(x){return x!==cur});
   $('arc').innerHTML=old.length?old.map(function(p){var i=P.indexOf(p);return'<a class="arc-i" href="?p='+encodeURIComponent(p.id)+'" data-id="'+esc(p.id)+'"><img src="'+esc(p.image)+'" alt="" loading="lazy"><div><small>'+both('第'+num(p)+'回','No. '+num(p))+(i===0?' · '+both('最新','LATEST'):'')+' · '+esc(fmtDate(p.date))+'</small><b>'+esc(f(p,'title'))+'</b></div></a>'}).join(''):'<p class="arc-empty">'+both('過去の問題は、次回から少しずつ増えていきます。','Past puzzles will appear here as new ones are added.')+'</p>';
 }
-document.addEventListener('click',function(e){if(e.target.closest('#tmr-go')){if(TM.out){tmrSet(cur)}if(TM.run){TM.run=false;clearInterval(TM.h)}else{TM.run=true;TM.out=false;tmrTick()}tmrPaint();return}if(e.target.closest('#tmr-rs')){tmrSet(cur);tmrPaint()}});
+document.addEventListener('click',function(e){if(e.target.closest('#tmr-go')){if(TM.out){tmrSet(cur)}if(TM.run){TM.run=false;clearInterval(TM.h)}else{TM.run=true;TM.out=false;tmrTick()}tmrPaint();return}if(e.target.closest('#tmr-rs')){tmrSet(cur);tmrPaint();document.getElementById('done').innerHTML=''}
+ if(e.target.closest('#tmr-ok')){if(!tmrCanDone())return;TM.run=false;clearInterval(TM.h);TM.done=Math.max(1,TM.total-TM.left);tmrPaint();var dn=document.getElementById('done');dn.innerHTML=doneHTML(cur);dn.scrollIntoView({behavior:'smooth',block:'center'});return}
+ if(e.target.closest('#sh-n')){navigator.share({text:shareText(cur),url:shareURL(cur)}).catch(function(){});return}
+ if(e.target.closest('#sh-c')){var b=e.target.closest('#sh-c'),tx=shareText(cur)+' '+shareURL(cur);try{navigator.clipboard.writeText(tx).then(function(){b.textContent=L==='en'?'Copied!':'コピーしました'},function(){b.textContent='×'})}catch(x){b.textContent='×'}}});
 function pick(id){cur=P.filter(function(x){return x.id===id})[0]||P[0];render()}
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-rv]');if(b){var c=b.querySelector('.rv-c'),o=c.hidden;c.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.querySelector('.rv-t i').innerHTML=o?both('閉じる','Hide'):both('タップで表示','Tap to show');return}

@@ -25,6 +25,7 @@ non-technical, and show him what changed in plain words.
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them. `limit_sec` sets the time limit; the puzzle page has a countdown timer that
   shows “Time out!!” at 0. The number of things to find (counted from `answers`, one per line) is shown above the picture.
+  After starting the timer, 「全部見つけた！」 stops it and shows the time with share buttons (X, LINE, Facebook, copy; the phone share menu where available).
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
