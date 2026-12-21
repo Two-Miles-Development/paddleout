@@ -240,6 +240,17 @@
       "question": "",
       "title_en": "A Future and a Hope",
       "body_en": "The Bible\n“For I know the plans I have for you, declares the Lord, plans for welfare and not for evil, to give you a future and a hope.” — Jeremiah 29:11\n\nThis is one of my favorite verses in the Bible. The prophet Jeremiah wrote these words in a letter to the people of Judah who had been carried off into exile in Babylon. It teaches me that, whatever our situation, what matters is to hold on to hope and to live fully right where we have been placed.\n\nLive positively, whatever your situation\nFirst come the words “I know.” Even when we find ourselves in circumstances that bring us down, everything is within God’s plan. The exile looked like defeat, but the people’s situation never slipped out of God’s hands. For us, too, a hard season does not mean God has forgotten us. A bad quarter, a lost customer, a shift in the market: each is just one chapter of the story, not the whole of it. A leader who stays steady and keeps the direction clear grows the same attitude in the team.\n\nAim for peace (shalom) in your heart and in your team\nThe Hebrew word “shalom” means more than the absence of conflict. It is wholeness and fullness in right relationship with God, with people and with the world. It describes a “complete state” in which relationships and work function as they are meant to. In business terms, it is a healthy company: sound finances, trust with employees, customers and partners, and a good reputation in the community. It is not a promise of easy profit. More often, it is the picture of lasting prosperity, built as character is formed.\n\nGod’s heart toward us is this kind of “complete well-being.” It is not a promise of comfort or wealth. More often, it is a promise that God is at work for our good in the deepest sense, shaping our character along the way. In other words: seek God rather than immediate comfort.\n\nHope often comes through waiting\nThe Jewish exile lasted seventy years. Many of those who first heard this letter died without seeing the return; it was their children and grandchildren who came home. Biblical hope does not always come true right away. Even while we wait, holding on to goals for tomorrow and to our trust in God (God is always good!) is the source of hope.\n\nHope grows out of faithful daily steps\nWhat the Bible teaches here is very ordinary. The verses just before this one tell the people, whatever their situation, to build houses, plant gardens, marry, raise children, and pray for the city. Hope does not mean putting life on hold until things get better. It means living well where God has placed us, doing good, and seeking God with all our heart. Daily faithfulness is how we live out hope. Even while you wait, keep running your business well.\n\nThe hope the Bible speaks of rests on the reality of a God who loves us. Hope without God can only lean on luck or on our own strength, and sooner or later both run out. The hope we have in God is held up by the One who knows us, has good plans for us, and will never abandon us. Let’s do our business, too, trusting in what never changes!"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "責任を持つ自由",
+      "body": "私達は責任を持つ自由を持っています。そして責任を状況や周りの人になすりつけることもできます。\n責任を持つ人は魅力的ですね。",
+      "question": "",
+      "title_en": "The Freedom to Take Responsibility",
+      "body_en": "We have the freedom to take responsibility. We can also push it off onto our circumstances or the people around us.\nPeople who take responsibility are attractive, aren’t they?"
     }
   ],
   "videos": [
@@ -626,6 +637,22 @@
     {
       "publish": "YES",
       "archive": "NO",
+      "date": "2026-12-21",
+      "title": "Night Cap に第5作「愛は決して滅びない」を追加しました。",
+      "title_en": "Night Cap: our fifth creation, “Love Never Fails,” is up.",
+      "link": "#bar"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-21",
+      "title": "Morning Session（日刊記事）に Day 18「責任を持つ自由」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 18, “The Freedom to Take Responsibility,” is up.",
+      "link": "#morning"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
       "date": "2026-12-20",
       "title": "Your Answer 第1回の質問に、運営者の回答を追加しました（「ARCHIVE」でみなさんの回答とあわせて読むことができます）。第2回の質問も始まりました。",
       "title_en": "Your Answer: the founder’s answer to the first question is up (read it with everyone’s answers in the ARCHIVE). The second question has started.",
@@ -809,6 +836,47 @@
     }
   ],
   "cocktails": [
+    {
+      "publish": "YES",
+      "id": "2026-12-love-never-fails",
+      "no": 5,
+      "date": "2026-12-21",
+      "name": "愛は決して滅びない",
+      "name_en": "Love Never Fails",
+      "image": "img/cocktails/2026-12-love-never-fails.jpg",
+      "alt": "クープグラスに注がれた淡いローズピンクのカクテルと、バラの花びら、かすみ草",
+      "alt_en": "A pale rose-pink cocktail in a coupe glass with rose petals and baby’s breath",
+      "theme": "愛・忍耐・思いやり・永遠",
+      "theme_en": "Love, patience, kindness and eternity",
+      "color": "淡いローズピンク",
+      "color_en": "Pale rose pink",
+      "glass": "クープグラス",
+      "glass_en": "Coupe glass",
+      "image_note": "永遠に咲き続ける一輪のバラ",
+      "image_note_en": "A single rose that blooms forever",
+      "taste": "バラの華やかな香りと、ライチの優しい甘さが特徴です。クランベリーの甘酸っぱさが味に奥行きを与え、シャンパンの繊細な泡が口の中に広がります。最初は華やかで、後味は上品で軽やか。強く主張するのではなく、飲み終わった後にも優しい香りが残るカクテルです。まさに、相手を包み込むような愛を表現しています。",
+      "taste_en": "Its hallmarks are the bright fragrance of rose and the gentle sweetness of lychee. The sweet-tart cranberry adds depth, and the fine bubbles of champagne spread across the palate. Bright at first, with an elegant, light finish. Rather than making a bold statement, it leaves a gentle fragrance after the last sip — a love that wraps around the other person.",
+      "levels": "甘さ|4\n酸味|3\nアルコール感|3",
+      "levels_en": "Sweetness|4\nTartness|3\nStrength|3",
+      "mixed": "ローズリキュール、ライチリキュール、クランベリージュース、レモンジュース、シャンパン",
+      "mixed_en": "Rose liqueur, lychee liqueur, cranberry juice, lemon juice, champagne",
+      "concept": "聖書の中でも特に美しい「愛の章」がテーマです。愛とは、ただ好きになることだけではありません。忍耐すること、相手を思いやること、見返りを求めず大切にすること。そんな深い愛を、淡いローズピンクと白を基調にした、優雅で繊細な一杯にしました。柔らかく、花のような香りを持つカクテルです。",
+      "concept_en": "The theme is the Bible’s beautiful “love chapter.” Love is more than simply liking someone. It is being patient, caring for the other person, and cherishing them without expecting anything in return. We expressed that deep love in an elegant, delicate drink built on pale rose pink and white — soft, with a floral fragrance.",
+      "verse": "愛は忍耐強い。愛は情け深い。",
+      "verse_en": "Love is patient, love is kind.",
+      "verse_ref": "コリントの信徒への手紙一 13章4節",
+      "verse_ref_en": "1 Corinthians 13:4",
+      "meaning": "この言葉は、パウロがコリントの教会にあてた手紙の中で語った「愛の章」にあります。ここでの愛は、神が私たちに示された無条件の愛であり、他者を思いやり、支え、赦し、決して見捨てない愛です。\n\nこのカクテルは、その永遠の愛を、バラの香りとやさしい甘さで表現しています。",
+      "meaning_en": "These words come from the “love chapter” in Paul’s letter to the church in Corinth. The love here is the unconditional love God has shown us — a love that cares for others, supports them, forgives them, and never gives up on them.\n\nThis cocktail expresses that everlasting love through the fragrance of roses and a gentle sweetness.",
+      "recipe": "ローズリキュール|15ml\nライチリキュール|15ml\nクランベリージュース|20ml\nレモンジュース|5ml\nシャンパン|60ml",
+      "recipe_en": "Rose liqueur|15 ml\nLychee liqueur|15 ml\nCranberry juice|20 ml\nLemon juice|5 ml\nChampagne|60 ml",
+      "steps": "シャンパン以外の材料をシェーカーに入れる。\n氷を加えて軽くシェイクする。\n冷やしたクープグラスに注ぐ。\nシャンパンを静かに注ぐ。\nバラの花びらを一枚浮かべる。",
+      "steps_en": "Put everything except the champagne in a shaker.\nAdd ice and shake lightly.\nPour into a chilled coupe glass.\nGently top with the champagne.\nFloat a single rose petal on top.",
+      "tips": "食用として安全なエディブルフラワーを使用してください。観賞用のバラは農薬などの問題があるため使用しません。",
+      "tips_en": "Use edible flowers that are safe to eat. Don’t use ornamental roses, as they may have been treated with pesticides.",
+      "abv_note": "アルコール度数は使用するリキュールやシャンパンによって変わります。",
+      "abv_note_en": "The alcohol content depends on the liqueurs and champagne you use."
+    },
     {
       "publish": "YES",
       "id": "2026-12-comfort-in-the-valley",
