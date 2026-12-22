@@ -251,6 +251,17 @@
       "question": "",
       "title_en": "The Freedom to Take Responsibility",
       "body_en": "We have the freedom to take responsibility. We can also push it off onto our circumstances or the people around us.\nPeople who take responsibility are attractive, aren’t they?"
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "健全なバウンダリー",
+      "body": "健全なバウンダリー(境界線)を見つけるのは難しいですね。その為にもアドバイスをしてくれる人がいてくれるといいね。",
+      "question": "",
+      "title_en": "Healthy Boundaries",
+      "body_en": "Finding healthy boundaries is hard, isn’t it? That’s why it helps to have someone who can give us advice."
     }
   ],
   "videos": [
@@ -634,6 +645,14 @@
     "more_q_en": "What does raising the sail actually look like? What if the destination is wrong? What if a storm leaves you unable to row?"
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-22",
+      "title": "Morning Session（日刊記事）に Day 19「健全なバウンダリー」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 19, “Healthy Boundaries,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
