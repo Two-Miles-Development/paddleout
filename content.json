@@ -262,6 +262,17 @@
       "question": "",
       "title_en": "Healthy Boundaries",
       "body_en": "Finding healthy boundaries is hard, isn’t it? That’s why it helps to have someone who can give us advice."
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "与える季節",
+      "body": "いい季節ですね。街の飾り付けもきれいだし楽しみましょう！\nただこの時期に孤独を感じているかもしれない人への思いやりも忘れない様に。\nIt's the season for giving!",
+      "question": "",
+      "title_en": "The Season for Giving",
+      "body_en": "What a wonderful season! The decorations around town are beautiful, so let’s enjoy it!\nBut let’s not forget to be kind to those who may be feeling lonely at this time of year.\nIt’s the season for giving!"
     }
   ],
   "videos": [
@@ -645,6 +656,22 @@
     "more_q_en": "What does raising the sail actually look like? What if the destination is wrong? What if a storm leaves you unable to row?"
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-23",
+      "title": "Break Time（間違い探し）に第6回「ガリラヤ湖の嵐」を追加しました。",
+      "title_en": "Break Time (spot the difference): Puzzle No. 6, “The Storm on the Sea of Galilee,” is up.",
+      "link": "#puzzle"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-23",
+      "title": "Morning Session（日刊記事）に Day 20「与える季節」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 20, “The Season for Giving,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
