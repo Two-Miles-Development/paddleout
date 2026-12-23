@@ -147,6 +147,9 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 .done-s{margin:4px 0 16px;font-weight:700}
 .done-b{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .sh{font:inherit;font-weight:900;border:0;border-radius:99px;padding:11px 22px;cursor:pointer;text-decoration:none;color:#fff;background:rgba(20,18,16,.85)}
+.sh-ig{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font:inherit;font-weight:900;font-size:1.05rem;border:0;border-radius:99px;padding:13px 26px;cursor:pointer;color:#fff;background:linear-gradient(45deg,#f9a03f,#e1306c 45%,#833ab4);box-shadow:0 8px 20px rgba(131,58,180,.3)}
+.sh-ig:disabled{opacity:.6}
+.ig-msg{margin:10px 0 0;font-weight:700;font-size:.9rem}.ig-msg:empty{display:none}
 .sh-n{background:#fff;color:var(--ac)}.sh-l{background:#06c755}.sh-f{background:#1877f2}.sh-c{background:rgba(255,255,255,.22)}
 .tmr-bar{grid-column:1/-1;height:6px;border-radius:99px;background:rgba(255,255,255,.15);overflow:hidden}
 .tmr-bar i{display:block;height:100%;background:var(--sun);border-radius:99px;transition:width .2s linear}
@@ -216,7 +219,22 @@ function doneHTML(p){if(TM.done==null||!p)return'';var u=shareURL(p),t=shareText
  +'<a class="sh sh-x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(u)+'">X</a>'
  +'<a class="sh sh-l" target="_blank" rel="noopener" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(u)+'&text='+encodeURIComponent(t)+'">LINE</a>'
  +'<a class="sh sh-f" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u)+'">Facebook</a>'
- +'<button type="button" class="sh sh-c" id="sh-c">'+both('文章をコピー','Copy text')+'</button></div></div>'}
+ +'<button type="button" class="sh sh-c" id="sh-c">'+both('文章をコピー','Copy text')+'</button></div>'
+ +'<button type="button" class="sh-ig" id="sh-ig"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>'+both('Instagram 用の画像を作る','Make an image for Instagram')+'</button><p class="ig-msg" id="ig-msg"></p></div>'}
+function wrapT(g,t,max){var out=[],line='';Array.from(t).forEach(function(ch){if(g.measureText(line+ch).width>max&&line){out.push(line);line=ch}else line+=ch});if(line)out.push(line);return out}
+function igCard(p){return new Promise(function(ok,ng){var W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;var g=c.getContext('2d'),im=new Image();
+ im.onload=function(){var ff='"Zen Kaku Gothic New",sans-serif';Promise.all([document.fonts.load('80px Anton'),document.fonts.load('900 60px "Zen Kaku Gothic New"')]).catch(function(){}).then(function(){
+  var gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#0e5a6b');gr.addColorStop(1,'#082a37');g.fillStyle=gr;g.fillRect(0,0,W,H);
+  g.textAlign='center';g.fillStyle='#ff5b2e';g.font='44px Anton';g.fillText('BIBLE SPOT THE DIFFERENCE',W/2,190);
+  g.fillStyle='#f4efe8';g.font='900 64px '+ff;var tt=L==='en'?'No. '+num(p)+' '+f(p,'title'):'第'+num(p)+'回「'+f(p,'title')+'」';wrapT(g,tt,960).slice(0,2).forEach(function(l,i){g.fillText(l,W/2,290+i*82)});
+  var iw=960,ih=Math.round(im.height*iw/im.width),y=430;g.save();g.beginPath();if(g.roundRect)g.roundRect(60,y,iw,ih,36);else g.rect(60,y,iw,ih);g.clip();g.drawImage(im,60,y,iw,ih);g.restore();
+  y+=ih+120;g.fillStyle='#f4efe8';g.font='900 54px '+ff;g.fillText(L==='en'?'I found them all in':'私は',W/2,y);
+  g.fillStyle='#ffd23f';var segs=(L==='en'?enT(TM.done).replace(' min',' MIN').replace(' sec',' SEC'):jaT(TM.done)).match(/\d+|[^\d]+/g).map(function(x){return{t:x,f:/\d/.test(x)?'190px Anton':(L==='en'?'90px Anton':'900 90px '+ff)}}),tw=0;segs.forEach(function(x){g.font=x.f;x.w=g.measureText(x.t).width;tw+=x.w});var sx=W/2-tw/2;g.textAlign='left';segs.forEach(function(x){g.font=x.f;g.fillText(x.t,sx,y+200);sx+=x.w});g.textAlign='center';
+  g.fillStyle='#f4efe8';g.font='900 54px '+ff;g.fillText(L==='en'?'Can you beat my time?':'で全部見つけました！',W/2,y+290);
+  g.font='700 44px '+ff;g.globalAlpha=.85;g.fillText(L==='en'?'Give it a try:':'あなたもトライしてみてください',W/2,H-220);g.globalAlpha=1;
+  g.fillStyle='#ff5b2e';g.font='64px Anton';g.fillText('PADDLEOUT.LIFE/PUZZLE',W/2,H-130);
+  c.toBlob(function(b){b?ok(b):ng()},'image/png')})};
+ im.onerror=ng;im.src=p.image})}
 function tmrSet(p){clearInterval(TM.h);TM.id=p.id;TM.total=+p.limit_sec||90;TM.left=TM.total;TM.run=false;TM.out=false;TM.done=null}
 function tmrPaint(){var d=document.getElementById('tmr-d');if(!d)return;d.textContent=fmtT(TM.left);document.getElementById('tmr-bar').style.width=(TM.left/TM.total*100)+'%';var t=document.getElementById('tmr');t.classList.toggle('run',TM.run);t.classList.toggle('low',TM.left<=10&&TM.left>0);t.classList.toggle('out',TM.out);document.getElementById('tmr-go').innerHTML=tmrLabel();document.getElementById('tout').hidden=!TM.out;var ok=document.getElementById('tmr-ok');if(ok)ok.hidden=!tmrCanDone()}
 function tmrTick(){var last=Date.now();TM.h=setInterval(function(){var n=Date.now();TM.left-=(n-last)/1000;last=n;if(TM.left<=0){TM.left=0;TM.run=false;TM.out=true;clearInterval(TM.h)}tmrPaint()},200)}
@@ -261,6 +279,9 @@ function renderArc(){
 document.addEventListener('click',function(e){if(e.target.closest('#tmr-go')){if(TM.out){tmrSet(cur)}if(TM.run){TM.run=false;clearInterval(TM.h)}else{TM.run=true;TM.out=false;tmrTick()}tmrPaint();return}if(e.target.closest('#tmr-rs')){tmrSet(cur);tmrPaint();document.getElementById('done').innerHTML=''}
  if(e.target.closest('#tmr-ok')){if(!tmrCanDone())return;TM.run=false;clearInterval(TM.h);TM.done=Math.max(1,TM.total-TM.left);tmrPaint();var dn=document.getElementById('done');dn.innerHTML=doneHTML(cur);dn.scrollIntoView({behavior:'smooth',block:'center'});return}
  if(e.target.closest('#sh-n')){navigator.share({text:shareText(cur),url:shareURL(cur)}).catch(function(){});return}
+ if(e.target.closest('#sh-ig')){var bt=e.target.closest('#sh-ig'),msg=document.getElementById('ig-msg');bt.disabled=true;igCard(cur).then(function(b){bt.disabled=false;var file=new File([b],'paddleout-puzzle.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],text:shareText(cur)+' '+shareURL(cur)}).catch(function(){});msg.textContent=L==='en'?'Choose Instagram in the share menu (Stories, Feed or Messages).':'シェア画面で Instagram を選んでください（ストーリーズ・投稿・メッセージ）。'}
+  else{var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='paddleout-puzzle.png';document.body.appendChild(a);a.click();a.remove();msg.textContent=L==='en'?'The image has been saved. Post it from the Instagram app.':'画像を保存しました。Instagram アプリから投稿してください。'}}).catch(function(){bt.disabled=false;msg.textContent=L==='en'?'Sorry, the image could not be made.':'画像を作れませんでした。'});return}
  if(e.target.closest('#sh-c')){var b=e.target.closest('#sh-c'),tx=shareText(cur)+' '+shareURL(cur);try{navigator.clipboard.writeText(tx).then(function(){b.textContent=L==='en'?'Copied!':'コピーしました'},function(){b.textContent='×'})}catch(x){b.textContent='×'}}});
 function pick(id){cur=P.filter(function(x){return x.id===id})[0]||P[0];render()}
 document.addEventListener('click',function(e){
