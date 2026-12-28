@@ -1383,7 +1383,7 @@ function renderBar(){var C=(DATA.cocktails||[]).filter(vis);$('bar').hidden=!C.l
  +'<h4>'+tr('bar_mixed')+'</h4><p>'+esc(c.mixed)+'</p>'
  +'<h4>'+tr('bar_concept')+'</h4><p>'+esc(c.concept)+'</p>'
  +(c.verse?'<div class="ck-verse"><p>「'+esc(c.verse)+'」</p><small>'+esc(c.verse_ref||'')+'</small></div>':'')
- +'<h4>'+tr('bar_meaning')+'</h4>'+paras(c.meaning).map(function(x){return'<p>'+esc(x)+'</p>'}).join('')
+ +'<h4>'+tr('bar_meaning')+'</h4>'+paras(c.meaning).map(function(x){return'<p>'+fmt(x)+'</p>'}).join('')
  +'<button type="button" class="ck-btn" id="ck-btn" aria-expanded="false">'+tr('bar_recipe')+' ↓</button><div class="ck-rc" id="ck-rc" hidden><table>'+rc+'</table>'+(c.abv_note?'<p class="ck-note" style="margin-top:6px">'+esc(c.abv_note)+'</p>':'')
  +'<h4>'+tr('bar_steps')+'</h4><ol>'+nl(c.steps).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ol>'
  +(c.tips?'<h4>'+tr('bar_tips')+'</h4><ul>'+nl(c.tips).map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>':'')+'</div>'
