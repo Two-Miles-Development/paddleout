@@ -296,6 +296,17 @@
       "title_en": "The Parable of the Talents: Lessons for Business and Leadership",
       "body_en": "The Bible\n“Well done, good and faithful servant! You have been faithful with a few things; I will put you in charge of many things.” — Matthew 25:21\n\nBefore setting off on a long journey, a master entrusted his property to three servants, each according to his ability: five talents to the first, two to the second, and one to the third. A single talent was a huge sum, about twenty years of a laborer’s wages. The first two put the money to work and each doubled it. But the third, afraid of his demanding master, dug a hole and hid his talent in the ground. When the master returned, he praised the first two with the very same words, “Well done, good and faithful servant,” and gave them even greater responsibility. The third handed back his one talent untouched, and the master rebuked him — not because he had lost the money, but because he had done nothing with it (Matthew 25:14–30).\n\nAll of us are leaders in some role or field. At the very least, we are responsible for leading ourselves. Here are four lessons for leaders from this parable.\n\nStewards, not owners\nWhat the servants managed was not their own. Leaders, too, receive budgets, teams and trust as something entrusted to them by God. The question is how we put it to use.\n\nFaithfulness is measured by effort, not size\nThe servant entrusted with two talents was praised with exactly the same words as the one given five. We, too, should judge people not by how much they were given, but by what they did with it.\n\nFear is the costliest strategy\nThe third servant didn’t steal or waste anything; he simply played it safe. In business, doing nothing out of fear of failure often costs more than a well-considered attempt that doesn’t work out. Small failures, piled up over time, are what matter.\n\nTrust grows with results\n“You have been faithful with a few things; I will put you in charge of many things.” People who take initiative with what they have are given greater responsibility. And leaders can deliberately open the way for others to grow by handing over real authority and rewarding those who use it well.",
       "question_en": ""
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "歩けるって素晴らしい",
+      "body": "先日怪我をした足がだんだんと良くなってきました。歩けるって素晴らしいことですね。今週どれだけ良くなるか楽しみです。",
+      "question": "",
+      "title_en": "How Wonderful It Is to Walk",
+      "body_en": "The foot I hurt the other day is gradually getting better. Being able to walk is a wonderful thing, isn’t it? I’m looking forward to seeing how much better it gets this week."
     }
   ],
   "videos": [
@@ -682,6 +693,22 @@
     {
       "publish": "YES",
       "archive": "NO",
+      "date": "2026-12-28",
+      "title": "Night Cap に第6作「荒野のマナ」を追加しました。",
+      "title_en": "Night Cap: our sixth creation, “Manna in the Wilderness,” is up.",
+      "link": "#bar"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-28",
+      "title": "Morning Session（日刊記事）に Day 22「歩けるって素晴らしい」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 22, “How Wonderful It Is to Walk,” is up.",
+      "link": "#morning"
+    },
+    {
+      "publish": "YES",
+      "archive": "NO",
       "date": "2026-12-27",
       "title": "Weekly Deep Dive（週刊記事）に Vol. 5「タラントのたとえ：ビジネスとリーダーシップの教訓」を追加しました。",
       "title_en": "Weekly Deep Dive (weekly article): Vol. 5, “The Parable of the Talents: Lessons for Business and Leadership,” is up.",
@@ -929,6 +956,47 @@
     }
   ],
   "cocktails": [
+    {
+      "publish": "YES",
+      "id": "2026-12-manna",
+      "no": 6,
+      "date": "2026-12-28",
+      "name": "荒野のマナ",
+      "name_en": "Manna in the Wilderness",
+      "image": "img/cocktails/2026-12-manna.jpg",
+      "alt": "ハニーゴールドのカクテルと、ハニカム、ローズマリー、パンとはちみつ",
+      "alt_en": "A honey-gold cocktail with honeycomb and rosemary, beside bread and honey",
+      "theme": "神の恵み・日々の糧・信頼・感謝",
+      "theme_en": "God’s grace, daily bread, trust and gratitude",
+      "color": "深みのあるハニーゴールド",
+      "color_en": "Deep honey gold",
+      "glass": "ゴブレット",
+      "glass_en": "Goblet",
+      "image_note": "荒野の朝、砂の上に静かに降りた天からの贈り物",
+      "image_note_en": "A gift from heaven, settled quietly on the sand on a wilderness morning",
+      "taste": "はちみつの自然な甘さと、アーモンドの香ばしさが特徴です。ウイスキーの樽の香りが奥行きを与え、レモンの酸味が甘さを引き締めます。最後にシナモンの温かい香りが残り、まるで焼きたてのパンとはちみつを味わっているような安心感があります。華やかさよりも、温かさと満足感を大切にした一杯です。",
+      "taste_en": "Its hallmarks are the natural sweetness of honey and the toasty aroma of almond. The barrel notes of whiskey add depth, and the tartness of lemon keeps the sweetness in check. A warm hint of cinnamon lingers at the end, as comforting as freshly baked bread with honey. A drink that values warmth and satisfaction over flash.",
+      "levels": "甘さ|4\n酸味|2\nアルコール感|3",
+      "levels_en": "Sweetness|4\nTartness|2\nStrength|3",
+      "mixed": "バーボンウイスキー、アマレット、はちみつシロップ、レモンジュース、シナモン",
+      "mixed_en": "Bourbon whiskey, amaretto, honey syrup, lemon juice, cinnamon",
+      "concept": "イスラエルの民が荒野を旅したときに神から与えられた不思議な食べ物「マナ」がテーマです。黄金色、はちみつ、ナッツ、穀物の香りを組み合わせ、荒野の朝日に照らされたマナを表現しました。グラスは、素朴で温かみのあるゴブレットを選びました。荒野においても、神の恵みは決して尽きません。",
+      "concept_en": "The theme is manna, the mysterious food God gave the Israelites as they traveled through the wilderness. Golden color and the aromas of honey, nuts and grain capture manna lit by the morning sun in the desert, served in a simple, warm goblet. Even in the wilderness, God’s grace never runs out.",
+      "verse": "わたしはあなたたちのために、天からパンを降らせる。",
+      "verse_en": "I will rain down bread from heaven for you.",
+      "verse_ref": "出エジプト記 16章4節",
+      "verse_ref_en": "Exodus 16:4",
+      "meaning": "イスラエルの民は、エジプトを脱出した後、荒野を旅していました。食べ物も水もなく、民は神に不満を抱き、モーセに嘆きました。すると神は、天から「マナ」と呼ばれる食べ物を降らせ、彼らを養われました。\n\nこの出来事は、神のあわれみと供給の約束を示し、どんな状況でも神が必要を満たしてくださることを教えています。",
+      "meaning_en": "After escaping from Egypt, the Israelites traveled through the wilderness. With no food or water, they grumbled against God and complained to Moses. Then God rained down a food called “manna” from heaven and fed them.\n\nThis story shows God’s mercy and his promise to provide, and teaches us that in any situation, God meets our needs.",
+      "recipe": "バーボンウイスキー|30ml\nアマレット|15ml\nはちみつシロップ|15ml\nレモンジュース|10ml\n水|5ml\nシナモン|少々",
+      "recipe_en": "Bourbon whiskey|30 ml\nAmaretto|15 ml\nHoney syrup|15 ml\nLemon juice|10 ml\nWater|5 ml\nCinnamon|a pinch",
+      "steps": "はちみつと水を混ぜてシロップを作る。\nシェーカーに全材料を入れる。\n氷を加えてしっかりシェイクする。\n冷やしたゴブレットに注ぐ。\nシナモンを軽く振り、食用のハニカム（蜂の巣状のはちみつ菓子）を飾る。",
+      "steps_en": "Mix honey and water to make the syrup.\nPut all the ingredients in a shaker.\nAdd ice and shake well.\nPour into a chilled goblet.\nDust lightly with cinnamon and garnish with edible honeycomb.",
+      "tips": "グラスの縁にはちみつを少し垂らし、黄金色の液体がゆっくり流れるように仕上げます。",
+      "tips_en": "Let a little honey drip from the rim of the glass so the golden liquid slowly runs down.",
+      "abv_note": "アルコール度数は使用するウイスキーによって変わります。",
+      "abv_note_en": "The alcohol content depends on the whiskey you use."
+    },
     {
       "publish": "YES",
       "id": "2026-12-love-never-fails",
