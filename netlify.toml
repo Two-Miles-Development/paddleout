@@ -1,8 +1,10 @@
 # Netlify settings for paddleout.life
-# Plain static site: no build step, Netlify publishes the repo as-is.
+# Static site. The only build step makes one page per article, cocktail and puzzle
+# (daily/N/, weekly/N/, cocktail/N/, puzzle/<id>/) and the sitemap, from content.json and puzzles.json.
 
 [build]
   publish = "."
+  command = "node scripts/build-pages.mjs"
 
 # Server code for the cheer counter (see netlify/functions/cheer.mjs)
 [functions]
@@ -37,6 +39,12 @@
 
 [[redirects]]
   from = "/netlify/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
   to = "/404"
   status = 404
   force = true

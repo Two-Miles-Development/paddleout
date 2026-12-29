@@ -211,7 +211,7 @@ function tmrLabel(){return TM.run?both('一時停止','Pause'):(TM.left<TM.total
 function tmrCanDone(){return TM.done==null&&!TM.out&&(TM.run||TM.left<TM.total)}
 function jaT(n){n=Math.round(n);var m=Math.floor(n/60),x=n%60;return(m?m+'分':'')+x+'秒'}
 function enT(n){n=Math.round(n);var m=Math.floor(n/60),x=n%60;return(m?m+' min ':'')+x+' sec'}
-function shareURL(p){return'https://paddleout.life/puzzle.html?p='+encodeURIComponent(p.id)}
+function shareURL(p){return'https://paddleout.life/puzzle/'+encodeURIComponent(p.id)+'/'}
 function shareText(p){var t=TM.done;return L==='en'?'Give “Bible Spot the Difference” a try! (I found them all in '+enT(t)+'.)':'「聖書で間違い探し」にトライしてみてください（私は'+jaT(t)+'で全部見つけました）'}
 function doneHTML(p){if(TM.done==null||!p)return'';var u=shareURL(p),t=shareText(p);
  return'<div class="done"><p class="done-k">'+both('おめでとうございます！','CONGRATULATIONS!')+'</p><p class="done-t">'+both('全部見つけた！','Found them all!')+'<b>'+both(jaT(TM.done),enT(TM.done))+'</b></p><p class="done-s">'+both('結果をシェアして、友だちや同僚にも挑戦してもらおう！','Share your time and challenge your friends and colleagues!')+'</p><div class="done-b">'
@@ -286,7 +286,7 @@ document.addEventListener('click',function(e){if(e.target.closest('#tmr-go')){if
 function pick(id){cur=P.filter(function(x){return x.id===id})[0]||P[0];render()}
 document.addEventListener('click',function(e){
   var b=e.target.closest('[data-rv]');if(b){var c=b.querySelector('.rv-c'),o=c.hidden;c.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.querySelector('.rv-t i').innerHTML=o?both('閉じる','Hide'):both('タップで表示','Tap to show');return}
-  var a=e.target.closest('.arc-i');if(a){e.preventDefault();var id=a.dataset.id;history.pushState(null,'',P.indexOf(P.filter(function(x){return x.id===id})[0])===0?location.pathname:'?p='+encodeURIComponent(id));pick(id);window.scrollTo({top:$('main').offsetTop-10,behavior:'smooth'});return}
+  var a=e.target.closest('.arc-i');if(a){e.preventDefault();var id=a.dataset.id;if(window.PZ_ONE){location.href='/puzzle/'+encodeURIComponent(id)+'/';return}history.pushState(null,'',P.indexOf(P.filter(function(x){return x.id===id})[0])===0?location.pathname:'?p='+encodeURIComponent(id));pick(id);window.scrollTo({top:$('main').offsetTop-10,behavior:'smooth'});return}
   if(e.target.closest('#frame'))openZoom();
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeZoom();if((e.key==='Enter'||e.key===' ')&&document.activeElement&&document.activeElement.id==='frame'){e.preventDefault();openZoom()}});
@@ -301,7 +301,7 @@ document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener
 var saved='';try{saved=localStorage.getItem('pz-lang')||''}catch(e){}
 fetch('puzzles.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   P=(d.puzzles||[]).filter(function(x){return String(x.publish||'YES').toUpperCase()!=='NO'&&x.image});
-  var m=location.search.match(/[?&]p=([^&]+)/);cur=(m&&P.filter(function(x){return x.id===decodeURIComponent(m[1])})[0])||P[0];
+  var m=location.search.match(/[?&]p=([^&]+)/),want=window.PZ_ONE||(m&&decodeURIComponent(m[1]));cur=(want&&P.filter(function(x){return x.id===want})[0])||P[0];
   setLang(saved||'ja');
 }).catch(function(){$('main').innerHTML='<p class="err-load">'+both('問題を読み込めませんでした。時間をおいて、もう一度お試しください。','Sorry, the puzzle could not be loaded. Please try again later.')+'</p>'});
 })();

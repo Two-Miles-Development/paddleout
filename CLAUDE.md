@@ -26,6 +26,10 @@ non-technical, and show him what changed in plain words.
   until the visitor taps them. `limit_sec` sets the time limit; the puzzle page has a countdown timer that
   shows “Time out!!” at 0. The number of things to find (counted from `answers`, one per line) is shown above the picture.
   After starting the timer, 「全部見つけた！」 stops it and shows the time with share buttons (X, LINE, Facebook, copy; the phone share menu where available), plus 「Instagram 用の画像を作る」: a 1080×1920 story image of the picture and the time (phone share menu, or a download on computers).
+- One page per article, cocktail and puzzle (`/daily/N/`, `/weekly/N/`, `/cocktail/N/`, `/puzzle/<id>/`) is made on every
+  Netlify deploy by `scripts/build-pages.mjs` from `content.json` / `puzzles.json` (also rewrites `sitemap.xml` on Netlify).
+  These folders are not in the repo; nothing to edit by hand. The page is `index.html` showing only that item (`window.PO_ONE`),
+  with share buttons and older/newer links; the home page links to it ("記事ページ・シェア"). N = DAY/VOL./cocktail number.
 - `img/` photos, `files/` PDFs, `books/*.json` booklet text (read in the on-page reader).
 
 ## content.json conventions
