@@ -307,6 +307,17 @@
       "question": "",
       "title_en": "How Wonderful It Is to Walk",
       "body_en": "The foot I hurt the other day is gradually getting better. Being able to walk is a wonderful thing, isn’t it? I’m looking forward to seeing how much better it gets this week."
+    },
+    {
+      "publish": "YES",
+      "kind": "daily",
+      "label": "",
+      "date": "",
+      "title": "継続は力なり",
+      "body": "1日でできる事はあまりないけど継続することにより10年くらい経てばある程度の事は成し遂げられるね。",
+      "question": "",
+      "title_en": "Keep Going",
+      "body_en": "There isn’t much you can do in a single day, but if you keep at it, in about ten years you can accomplish quite a lot."
     }
   ],
   "videos": [
@@ -690,6 +701,14 @@
     "more_q_en": "What does raising the sail actually look like? What if the destination is wrong? What if a storm leaves you unable to row?"
   },
   "news": [
+    {
+      "publish": "YES",
+      "archive": "NO",
+      "date": "2026-12-29",
+      "title": "Morning Session（日刊記事）に Day 23「継続は力なり」を追加しました。",
+      "title_en": "Morning Session (daily article): Day 23, “Keep Going,” is up.",
+      "link": "#morning"
+    },
     {
       "publish": "YES",
       "archive": "NO",
