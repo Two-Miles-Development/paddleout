@@ -1,1 +1,7 @@
 node_modules/
+
+# Made by scripts/build-pages.mjs on each deploy
+/daily/
+/weekly/
+/cocktail/
+/puzzle/
