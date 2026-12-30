@@ -19,7 +19,7 @@ non-technical, and show him what changed in plain words.
   computer has "reduce motion" turned on. Masa asked for this; don't add reduced-motion off-switches back.
 - `puzzle.html` + `puzzles.json` — Bible spot-the-difference page ("find what's off"; a short brain
   break for business people). Linked from the "Break Time" section (`#puzzle`) on the main page,
-  which shows the newest puzzle (top of `puzzles.json`) like the cocktail of the night, linking to its own page `/puzzle/<id>/`, with older puzzles listed below.
+  which shows the whole newest puzzle (top of `puzzles.json`: timer, picture, hints, answer, story, share) by embedding `puzzle.html?p=<id>&embed=1&lang=ja|en` (embed mode hides the puzzle page's own header, hero, archive and footer, and reports its height to the home page). Below it: a link to the puzzle's own page `/puzzle/<id>/` and the older puzzles. Labels there are Japanese unless English is chosen.
   The puzzle page has the same Google Analytics tag as `index.html`. To add a new puzzle: put the picture (without any answer panel) in
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden

@@ -3,7 +3,7 @@
 <head>
 <!-- Google Analytics (G-JSS8DPC0CZ). Loads only on the live site, so previews are not counted. -->
 <script>
-(function(){var h=location.hostname;if(h!=='paddleout.life' && h!=='www.paddleout.life')return;
+(function(){var h=location.hostname;if(h!=='paddleout.life' && h!=='www.paddleout.life')return;if(/[?&]embed/.test(location.search))return;
 var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-JSS8DPC0CZ';document.head.appendChild(s);
 window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
 gtag('js',new Date());gtag('config','G-JSS8DPC0CZ');})();
@@ -166,6 +166,13 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 @media (max-width:600px){.tmr{grid-template-columns:1fr}.tmr-b{justify-content:flex-start}}
 .pz-cnt{display:inline-block;margin:0 0 14px;padding:8px 18px;border-radius:999px;background:var(--ac,#ff5b2e);color:#fff;font-weight:900;font-size:1.05rem}.pz-cnt b{font-size:1.6em;margin:0 .15em;vertical-align:-.08em}
 .scene h4{margin:5vh 0 1.4vh;font-size:1.2rem;font-weight:900;color:#c2571f}.scene ol{margin:0 0 1.2em;padding-left:1.6em;line-height:1.9}.scene ol li{margin:4px 0}.learn-t p{margin:0 0 1em;line-height:1.95}.learn-t p:last-child{margin-bottom:0}
+/* ?embed: shown inside the Break Time section of the home page (only the puzzle itself) */
+html.emb body{background:transparent}
+html.emb header.top,html.emb .hero,html.emb #archive,html.emb footer{display:none!important}
+/* inside the frame, vh would follow the frame's own height, so fixed spacing is used instead */
+html.emb .pz{padding:0 0 24px}html.emb .wrap{padding:0}html.emb .pz-head{margin:0 0 20px}html.emb .meta{margin:20px 0 0}html.emb .rv{margin:24px 0 0}
+html.emb .scene{margin-top:32px;border-radius:22px;padding:48px 0}html.emb .scene .wrap{padding:0 clamp(18px,4vw,44px)}html.emb .learn{margin:32px 0 0}html.emb .scene h4{margin:32px 0 10px}
+html.emb .pz-shr{padding:48px 0 8px}html.emb .err-load{padding:60px 5vw}
 </style>
 </head>
 <body>
@@ -204,6 +211,8 @@ footer a{color:var(--ac);font-weight:900;text-decoration:none}
 
 <script>
 (function(){
+var EMB=/[?&]embed/.test(location.search);if(EMB){document.documentElement.classList.add('emb');
+ var tell=function(){parent.postMessage({pzh:document.documentElement.scrollHeight},'*')};if(window.ResizeObserver)new ResizeObserver(tell).observe(document.body);window.addEventListener('load',tell);setInterval(tell,1500)}
 var $=function(id){return document.getElementById(id)};
 var L='ja',P=[],cur=null;
 var TM={id:null,total:90,left:90,run:false,out:false,h:null,done:null};
@@ -311,9 +320,9 @@ $('zv-img').addEventListener('click',function(e){e.stopPropagation();$('zv').cla
 $('zv-x').addEventListener('click',closeZoom);
 $('zv').addEventListener('click',function(e){if(e.target===this)closeZoom()});
 window.addEventListener('popstate',function(){var m=location.search.match(/[?&]p=([^&]+)/);pick(m?decodeURIComponent(m[1]):'')});
-function setLang(l){L=l==='en'?'en':'ja';document.documentElement.lang=L;document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===L?'true':'false')});try{localStorage.setItem('pz-lang',L)}catch(e){}render()}
+function setLang(l){L=l==='en'?'en':'ja';document.documentElement.lang=L;document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===L?'true':'false')});if(!EMB)try{localStorage.setItem('pz-lang',L)}catch(e){}render()}
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
-var saved='';try{saved=localStorage.getItem('pz-lang')||''}catch(e){}
+var saved='';try{saved=localStorage.getItem('pz-lang')||''}catch(e){}var lm=location.search.match(/[?&]lang=(ja|en)/);if(lm)saved=lm[1];
 fetch('puzzles.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   P=(d.puzzles||[]).filter(function(x){return String(x.publish||'YES').toUpperCase()!=='NO'&&x.image});
   var m=location.search.match(/[?&]p=([^&]+)/),want=window.PZ_ONE||(m&&decodeURIComponent(m[1]));cur=(want&&P.filter(function(x){return x.id===want})[0])||P[0];
