@@ -19,13 +19,13 @@ non-technical, and show him what changed in plain words.
   computer has "reduce motion" turned on. Masa asked for this; don't add reduced-motion off-switches back.
 - `puzzle.html` + `puzzles.json` — Bible spot-the-difference page ("find what's off"; a short brain
   break for business people). Linked from the "Break Time" section (`#puzzle`) on the main page,
-  which always shows the first puzzle's picture as a fixed SAMPLE (it does not change with new puzzles).
+  which shows the newest puzzle (top of `puzzles.json`) like the cocktail of the night, linking to its own page `/puzzle/<id>/`, with older puzzles listed below.
   The puzzle page has the same Google Analytics tag as `index.html`. To add a new puzzle: put the picture (without any answer panel) in
   `img/puzzles/`, then add a new entry at the TOP of `puzzles.json` (Japanese + `_en`). The top one is
   "this time's puzzle"; older ones automatically appear in the archive. Hints and answers stay hidden
   until the visitor taps them. `limit_sec` sets the time limit; the puzzle page has a countdown timer that
   shows “Time out!!” at 0. The number of things to find (counted from `answers`, one per line) is shown above the picture.
-  After starting the timer, 「全部見つけた！」 stops it and shows the time with share buttons (X, LINE, Facebook, copy; the phone share menu where available), plus 「Instagram 用の画像を作る」: a 1080×1920 story image of the picture and the time (phone share menu, or a download on computers).
+  After starting the timer, 「全部見つけた！」 stops it and shows the time with share buttons (X, LINE, Facebook, copy; the phone share menu where available), plus 「Instagram 用の画像を作る」: a 1080×1920 story image of the picture and the time (phone share menu, or a download on computers). Below the story, every puzzle page also has 「この間違い探しをシェア」 (X, LINE, Facebook, copy, Instagram invite image with the number of things to find).
 - One page per article, cocktail and puzzle (`/daily/N/`, `/weekly/N/`, `/cocktail/N/`, `/puzzle/<id>/`) is made on every
   Netlify deploy by `scripts/build-pages.mjs` from `content.json` / `puzzles.json` (also rewrites `sitemap.xml` on Netlify).
   These folders are not in the repo; nothing to edit by hand. The page is `index.html` showing only that item (`window.PO_ONE`),
@@ -67,7 +67,7 @@ non-technical, and show him what changed in plain words.
   `owner_answer` (+ `_en`, paragraphs separated by a blank line) is the founder's own answer; it shows with the
   visitors' answers in “Past questions & answers / 過去の質問と回答” (after a newer question starts; shown above ASK THE FOUNDER). Deploy previews show the live answers when the preview has none of its own. The old answer of `2026-12-2037` is hidden with `hide_before` (Masa's request).
 - `videos`: paste a YouTube URL in `youtube_url`. Newest at the end.
-  When no video is published, the Talk section shows "Coming soon" (the subtitle guide stays).
+  When no video is published, the Talk section shows "Coming soon" (the guide to watching dubbed in your language stays; texts `cc_*` in `index.html`).
 - `qa`: **newest at the top.** In `answer`, a paragraph starting with `> ` is a Bible
   quote (next line `— Book chapter`), a paragraph starting with `## ` is a subheading.
 - `drill_info`: the first published entry is "this month's drill".
